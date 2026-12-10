@@ -1,4 +1,6 @@
-export type FixedDepositStatusCode = 0 | 1;
+import type { TransactionDbRow } from "@/lib/supabase/transaction_rows";
+export type FixedDepositStatusCode = 0 | 1 | "active" | "matured" | "redeemed" | "unknown";
+export type FixedDepositActivity = { row: TransactionDbRow; bank_code: string; amount_micro: number };
 
 export type FixedDepositRecord = {
   id: number;
@@ -12,12 +14,13 @@ export type FixedDepositRecord = {
   maturity_date: string;
   interest_earned_major: number | null;
   status: FixedDepositStatusCode;
+  status_date?: string;
 };
 
 export type FixedDepositTableRow = FixedDepositRecord & {
   principal_sen: number;
   interest_earned_sen: number | null;
-  status_label: "Active" | "Matured";
+  status_label: "Active" | "Matured" | "Redeemed" | "Unknown";
   days_left: number | string;
 };
 
@@ -27,6 +30,9 @@ export type FixedDepositLoadResult = {
   rows: FixedDepositRecord[];
   bank_codes: string[];
   empty_from_supabase: boolean;
+  error?: string;
+  activity?: FixedDepositActivity[];
+  activity_error?: string;
 };
 
 export type FixedDepositSummary = {
@@ -38,4 +44,6 @@ export type FixedDepositSummary = {
   next_maturity_principal_major: number | null;
   next_maturity_days_left: number | string | null;
   total_interest_earned_major: number;
+  incomplete?: boolean;
+  interest_pending?: boolean;
 };

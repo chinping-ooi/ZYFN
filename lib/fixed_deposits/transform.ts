@@ -18,7 +18,7 @@ function days_until_maturity(maturity_date: string): number {
 }
 
 function to_table_row(row: FixedDepositRecord): FixedDepositTableRow {
-  const active = row.status === 1;
+  const active = row.status === 1 || row.status === "active";
   return {
     ...row,
     principal_sen: major_to_minor(row.principal_major),
@@ -26,7 +26,8 @@ function to_table_row(row: FixedDepositRecord): FixedDepositTableRow {
       row.interest_earned_major === null
         ? null
         : major_to_minor(row.interest_earned_major),
-    status_label: active ? "Active" : "Matured",
+    status_label: active ? "Active" : row.status === "unknown" ? "Unknown"
+      : row.status === "redeemed" ? "Redeemed" : "Matured",
     days_left: active
       ? format_days_left(days_until_maturity(row.maturity_date))
       : "—",

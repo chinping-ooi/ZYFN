@@ -5,7 +5,7 @@ import { FixedDepositSummaryCards } from "@/components/fixed_deposit_summary";
 import { FixedDepositDataTable } from "@/components/data_table/fixed_deposit_data_table";
 import type { FixedDepositDataRow } from "@/components/data_table/fixed_deposit_columns";
 import type { FixedDepositLoadResult } from "@/lib/fixed_deposits/types";
-import { summarize_fixed_deposits } from "@/lib/fixed_deposits/summary";
+import { summarize_fd_activity } from "@/lib/fixed_deposits/summary";
 import { to_table_rows } from "@/lib/fixed_deposits/transform";
 import {
   bank_code_to_label,
@@ -42,7 +42,9 @@ export function FixedDepositPageView({
   const { month, month_options } = useFixedDepositMonth(bank_rows);
   useWorkspaceMonthOptions(month_options);
   const visible_rows = filter_fixed_deposits_by_month(bank_rows, month);
-  const summary = summarize_fixed_deposits(visible_rows);
+  const activity = (load.activity ?? []).filter((a) => !bank_code || a.bank_code === bank_code);
+  const summary = summarize_fd_activity(bank_rows, activity, month,
+    load.configured && !load.error && !load.activity_error && load.activity !== undefined);
   const table_rows = to_table_rows(visible_rows) as FixedDepositDataRow[];
 
   const source_note =
@@ -86,11 +88,7 @@ export function FixedDepositPageView({
           className="mb-5 rounded-[3px] border border-[#decea9] bg-[#faf6ec] px-4 py-3 text-sm text-[#805e23]"
           role="status"
         >
-          No fixed deposits were returned. Row Level Security is enabled on{" "}
-          <code className="text-xs">zyfn_accounts</code> and{" "}
-          <code className="text-xs">zyfn_fixed_deposits</code> — add a{" "}
-          <code className="text-xs">SELECT</code> policy for the publishable
-          role (see deployment notes) before live data appears.
+          {load.error ?? "No fixed deposits have been imported for this account."}
         </aside>
       ) : null}
 

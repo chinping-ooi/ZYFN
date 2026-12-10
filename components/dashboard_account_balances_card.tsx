@@ -3,7 +3,7 @@
 import { Eye, EyeOff } from "lucide-react";
 import { useMemo } from "react";
 import type { DashboardBalanceRow } from "@/lib/dashboard/dashboard_balances";
-import { sum_dashboard_balance_rows_sen } from "@/lib/dashboard/dashboard_balances";
+import { dashboard_assets_summary } from "@/lib/dashboard/dashboard_balances";
 import {
   CardSummaryFooter,
   CardSummaryFooterMetric,
@@ -43,15 +43,17 @@ export function DashboardAccountBalancesCard({
   rows,
   className = "",
   column_fill = false,
+  month_label,
 }: {
   rows: DashboardBalanceRow[];
   className?: string;
   /** lg dashboard: grow in column; footer stays at card bottom. */
   column_fill?: boolean;
+  month_label?: string;
 }) {
   const { amounts_hidden, toggle_amounts_hidden } = use_hide_amounts();
-  const total_sen = useMemo(
-    () => sum_dashboard_balance_rows_sen(rows),
+  const total = useMemo(
+    () => dashboard_assets_summary(rows),
     [rows],
   );
 
@@ -76,7 +78,7 @@ export function DashboardAccountBalancesCard({
       <CardHead
         compact
         title="Account balances"
-        subtitle="Savings, wallet, and active fixed deposits"
+        subtitle={`Savings, wallet, and active fixed deposits${month_label ? ` · ${month_label}` : ""}`}
         align="center"
         aside={
           <AmountsVisibilityToggle
@@ -93,12 +95,23 @@ export function DashboardAccountBalancesCard({
           >
             <div className="min-w-0 flex-1 text-xs font-semibold leading-tight md:text-sm">
               {account.name}
+              {account.available === false || account.incomplete ? (
+                <span className="ml-2 text-[11px] font-normal text-zyfn-muted">
+                  {account.id === "fixed_deposits" ? "Pending transactions" : "Missing monthly data"}
+                </span>
+              ) : null}
+              {account.available !== false && !account.incomplete && account.provisional ? (
+                <span className="ml-2 text-[11px] font-normal text-zyfn-muted">Provisional</span>
+              ) : null}
             </div>
             <div className="shrink-0 text-right text-xs font-semibold tabular-nums md:text-sm">
-              <MaskedAmount
-                amounts_hidden={amounts_hidden}
-                amount_sen={account.balance_sen}
-              />
+              {account.available === false ? (
+                <span title={account.id === "fixed_deposits" ? "FD transaction history incomplete" : "No monthly balance supplied"}>
+                  <MaskedAmount amounts_hidden={amounts_hidden} amount_sen={0} />
+                </span>
+              ) : (
+                <MaskedAmount amounts_hidden={amounts_hidden} amount_sen={account.balance_sen} />
+              )}
             </div>
           </div>
         ))}
@@ -107,10 +120,12 @@ export function DashboardAccountBalancesCard({
         <CardSummaryFooterMetric
           label="Total assets"
           value={
-            <MaskedAmount
+            total.amount_sen === null ? <span title={`Incomplete: ${total.missing.join(", ")}`}>Pending data</span> : <span>
+              <MaskedAmount
               amounts_hidden={amounts_hidden}
-              amount_sen={total_sen}
-            />
+              amount_sen={total.amount_sen}
+              />{total.provisional ? <span className="ml-1 text-[11px]">Provisional</span> : null}
+            </span>
           }
         />
       </CardSummaryFooter>

@@ -26,6 +26,10 @@ export function cash_flow_exclusion_reason(
   const type = normalise_type(row.txn_type);
 
   if (is_fd_category_text(row.txn_type)) return "fixed_deposit_txn_type";
+  if (type === "transfer" || type === "reload" || type === "card charge" ||
+      type === "transfer to wallet" || type === "receive from wallet" ||
+      type === "go+ cash in" || type === "go+ cash out") return "transfer";
+  if (type === "interest") return null;
   if (has_fixed_deposit_link(row.fixed_deposit_id)) return "fixed_deposit_id";
 
   if (has_pair_ref(row.pair_ref)) return "pair_ref";

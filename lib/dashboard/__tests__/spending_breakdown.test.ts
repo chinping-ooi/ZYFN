@@ -77,9 +77,9 @@ describe("spending_breakdown_for_month", () => {
 
     const labels = breakdown.map((b) => b.label);
     expect(labels).not.toContain("fd_placement");
-    expect(labels).toEqual(expect.arrayContaining(["purchase", "rental", "ptptn"]));
+    expect(labels).toEqual(expect.arrayContaining(["Purchase", "Rental", "PTPTN"]));
     expect(spending_total_sen(breakdown)).toBe(130_478);
-    expect(breakdown.find((b) => b.label === "purchase")?.pct).toBeCloseTo(
+    expect(breakdown.find((b) => b.label === "Purchase")?.pct).toBeCloseTo(
       (60_478 / 130_478) * 100,
       1,
     );
@@ -97,7 +97,7 @@ describe("spending_breakdown_for_month", () => {
       ],
       "2026-11",
     );
-    expect(breakdown.map((b) => b.label)).toEqual(["ptptn"]);
+    expect(breakdown.map((b) => b.label)).toEqual(["PTPTN"]);
     expect(spending_total_sen(breakdown)).toBe(5_000);
   });
 
@@ -113,7 +113,7 @@ describe("spending_breakdown_for_month", () => {
       ],
       "2026-11",
     );
-    expect(breakdown[0]?.label).toBe("ptptn");
+    expect(breakdown[0]?.label).toBe("PTPTN");
     expect(spending_total_sen(breakdown)).toBe(1_000);
   });
 
@@ -129,7 +129,7 @@ describe("spending_breakdown_for_month", () => {
       ],
       "2026-11",
     );
-    expect(breakdown.map((b) => b.label)).toEqual(["telco"]);
+    expect(breakdown.map((b) => b.label)).toEqual(["Telco"]);
     expect(spending_total_sen(breakdown)).toBe(4_000);
   });
 
@@ -149,7 +149,7 @@ describe("spending_breakdown_for_month", () => {
       ],
       "2026-11",
     );
-    expect(breakdown.map((b) => b.label)).toEqual(["purchase"]);
+    expect(breakdown.map((b) => b.label)).toEqual(["Purchase"]);
     expect(spending_total_sen(breakdown)).toBe(3_500);
   });
 
@@ -176,16 +176,16 @@ describe("spending_breakdown_for_month", () => {
       ],
       "2026-11",
     );
-    expect(breakdown.map((b) => b.label)).toEqual(["Payment"]);
+    expect(breakdown.map((b) => b.label)).toEqual(["Purchase"]);
     expect(spending_total_sen(breakdown)).toBe(2_200);
   });
 
-  it("still includes refund rows on credit cards", () => {
+  it("keeps refund credits in Income rather than Spending", () => {
     const breakdown = spending_breakdown_for_month(
       [
         statement(
           [
-            row("2026-11-12T04:00:00.000Z", 900, 1, "refund"),
+            row("2026-11-12T04:00:00.000Z", 900, 1, "refund", "in"),
             row("2026-11-12T12:00:00.000Z", 4_000, 2, "purchase"),
           ],
           "credit_card",
@@ -194,12 +194,12 @@ describe("spending_breakdown_for_month", () => {
       "2026-11",
     );
     expect(breakdown.map((b) => b.label)).toEqual(
-      expect.arrayContaining(["refund", "purchase"]),
+      ["Purchase"],
     );
-    expect(spending_total_sen(breakdown)).toBe(4_900);
+    expect(spending_total_sen(breakdown)).toBe(4_000);
   });
 
-  it("still includes unpaired transfer rows (no matched leg in data)", () => {
+  it("excludes classified transfers without requiring a matched counterpart", () => {
     const breakdown = spending_breakdown_for_month(
       [
         statement([
@@ -210,8 +210,8 @@ describe("spending_breakdown_for_month", () => {
       "2026-11",
     );
     expect(breakdown.map((b) => b.label)).toEqual(
-      expect.arrayContaining(["transfer", "interest"]),
+      ["Finance Charges"],
     );
-    expect(spending_total_sen(breakdown)).toBe(3_000);
+    expect(spending_total_sen(breakdown)).toBe(1_000);
   });
 });

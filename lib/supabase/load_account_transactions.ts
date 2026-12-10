@@ -10,11 +10,13 @@ import { create_supabase_data_client } from "@/lib/supabase/data_client";
 import { supabase_configured } from "@/lib/supabase/env";
 import { format_postgrest_error } from "@/lib/supabase/postgrest_error";
 import type { AccountStatementResult } from "@/lib/supabase/types";
+import { decimal_myr_to_sen } from "@/lib/supabase/decimal_to_sen";
+import { decimal_myr_to_micro } from "@/lib/supabase/decimal_to_micro";
 
 const PAGE_SIZE = 1000;
 
 const TXN_COLUMNS =
-  "id, txn_at, txn_type, description, direction, amount, balance_after, detail, fixed_deposit_id, pair_ref";
+  "id, txn_at:date, txn_type:type, description, direction, amount, balance_after:balance, detail, fixed_deposit_id:fd_id, sort_no";
 
 function account_id_param(id: number | string): number | string {
   if (typeof id === "number") return id;
@@ -44,9 +46,10 @@ async function resolve_account_id(
 
   const supabase = create_supabase_data_client();
   const { data: account, error: account_error } = await supabase
-    .from("zyfn_accounts")
-    .select("id, code")
-    .eq("code", account_code)
+    .from("zyfn_sub_accounts")
+    .select("id, code, account:zyfn_accounts!inner(ref)")
+    .eq("account.ref", account_code)
+    .eq("code", "savings")
     .maybeSingle();
 
   if (account_error) {
@@ -69,7 +72,7 @@ async function resolve_account_id(
         kind: "error",
         message: `No row in public.zyfn_accounts with code = '${account_code}'.`,
         details:
-          "Insert the account row or add a SELECT RLS policy on zyfn_accounts for the publishable role.",
+          "Check the seeded sub-account mapping and server database key.",
       },
     };
   }
@@ -101,7 +104,7 @@ async function load_account_transactions_impl(
     return {
       kind: "missing",
       message:
-        "Set NEXT_PUBLIC_SUPABASE_URL and NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY in .env.local to load transactions from Supabase.",
+        "Set NEXT_PUBLIC_SUPABASE_URL and server-only SUPABASE_SERVICE_ROLE_KEY in .env to load transactions from Supabase.",
     };
   }
 
@@ -121,9 +124,9 @@ async function load_account_transactions_impl(
       const { data: transactions, error: txn_error } = await supabase
         .from("zyfn_transactions")
         .select(TXN_COLUMNS)
-        .eq("account_id", resolved_id)
-        .order("txn_at", { ascending: false })
-        .order("id", { ascending: false })
+        .eq("sub_account_id", resolved_id)
+        .order("date", { ascending: false })
+        .order("sort_no", { ascending: false })
         .range(from, from + PAGE_SIZE - 1);
 
       if (txn_error) {
@@ -142,6 +145,15 @@ async function load_account_transactions_impl(
       from += PAGE_SIZE;
     }
 
+    const { data: checkpoints, error: balance_error } = await supabase
+      .from("zyfn_monthly_balances").select("month,balance_date,balance,status")
+      .eq("sub_account_id", resolved_id).order("month", { ascending: false });
+    if (balance_error) return { kind: "error", message: "Could not load monthly balances.",
+      details: format_postgrest_error(balance_error).message };
+    const monthly_balances: NonNullable<import("@/lib/supabase/types").AccountStatementFromDb["monthly_balances"]> =
+      (checkpoints ?? []).map((b) => ({ month: String(b.month).slice(0, 7),
+        balance_sen: decimal_myr_to_sen(b.balance), balance_micro: decimal_myr_to_micro(b.balance),
+        status: b.status === "final" ? "final" : "provisional" }));
     if (raw_rows.length === 0) {
       if (allow_empty) {
         return {
@@ -160,28 +172,36 @@ async function load_account_transactions_impl(
           total_out_micro: 0,
           closing_micro: 0,
           row_count: 0,
+          monthly_balances,
         };
       }
       return {
         kind: "error",
         message:
           `Supabase returned 0 transaction rows for ${account_label} ` +
-          `(account_id ${resolved_id}). With RLS enabled and no matching SELECT policy, ` +
-          "PostgREST returns an empty list without an error. Run " +
-          "sql/zyfn_transactions_publishable_select_rls.sql in the Supabase SQL editor.",
+          `(sub_account_id ${resolved_id}). Import the supplied transactions for this account.`,
         details: `account_ref=${account_ref}, account_id=${resolved_id}${
           resolved_code ? `, code=${resolved_code}` : ""
         }`,
       };
     }
 
-    const rows = raw_rows.map((row) => map_transaction_row(row, kind));
+    const by_month = new Map((checkpoints ?? []).map((b) => [String(b.month).slice(0, 7), b.balance as string | number]));
+    const rows = raw_rows.map((row) => {
+      const mapped = map_transaction_row(row, kind);
+      const balance = by_month.get(row.txn_at.slice(0, 7));
+      if (balance !== undefined) {
+        mapped.monthly_balance_sen = decimal_myr_to_sen(balance);
+        mapped.monthly_balance_micro = decimal_myr_to_micro(balance);
+      }
+      return mapped;
+    });
     const total_in_sen = rows.reduce((sum, row) => sum + row.in_sen, 0);
     const total_out_sen = rows.reduce((sum, row) => sum + row.out_sen, 0);
-    const closing_sen = rows[0]?.balance_sen ?? 0;
+    const closing_sen = rows[0]?.monthly_balance_sen ?? rows[0]?.balance_sen ?? 0;
     const total_in_micro = rows.reduce((sum, row) => sum + row.in_micro, 0);
     const total_out_micro = rows.reduce((sum, row) => sum + row.out_micro, 0);
-    const closing_micro = rows[0]?.balance_micro ?? 0;
+    const closing_micro = rows[0]?.monthly_balance_micro ?? rows[0]?.balance_micro ?? 0;
 
     return {
       kind: "data",
@@ -199,6 +219,7 @@ async function load_account_transactions_impl(
       total_out_micro,
       closing_micro,
       row_count: rows.length,
+      monthly_balances,
     };
   } catch (err) {
     const message = err instanceof Error ? err.message : "Unknown Supabase error";

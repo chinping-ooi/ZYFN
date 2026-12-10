@@ -50,7 +50,7 @@ async function load_tng_combined_transactions_impl(): Promise<AccountStatementRe
     return {
       kind: "missing",
       message:
-        "Set NEXT_PUBLIC_SUPABASE_URL and NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY in .env.local to load transactions from Supabase.",
+        "Set NEXT_PUBLIC_SUPABASE_URL and server-only SUPABASE_SERVICE_ROLE_KEY in .env to load transactions from Supabase.",
     };
   }
 
@@ -86,7 +86,7 @@ async function load_tng_combined_transactions_impl(): Promise<AccountStatementRe
       message:
         "Supabase returned 0 transaction rows for Touch 'n Go (eWallet + GO+).",
       details:
-        "Ensure both TNG accounts have data and publishable SELECT RLS on zyfn_transactions.",
+        "Ensure both TNG accounts have data and the server database key is configured.",
     };
   }
 

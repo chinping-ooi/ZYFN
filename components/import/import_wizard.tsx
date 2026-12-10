@@ -55,6 +55,7 @@ import type {
 } from "@/lib/import/types";
 import {
   extract_pdf_text_local,
+  PdfPasswordError,
   type PdfDocMeta,
 } from "@/lib/import/pdf_extract";
 import { pdf_upload_detection_warning } from "@/lib/import/pdf_upload_detection";
@@ -144,6 +145,8 @@ export function ImportWizard() {
   const [source_kind, set_source_kind] = useState<ImportSourceKind | null>(null);
   const [pdf_text_cache, set_pdf_text_cache] = useState<string | null>(null);
   const [pdf_meta_cache, set_pdf_meta_cache] = useState<PdfDocMeta | null>(null);
+  const [pdf_password, set_pdf_password] = useState("");
+  const [pdf_password_required, set_pdf_password_required] = useState(false);
   const [headers, set_headers] = useState<string[]>([]);
   const [mapping, set_mapping] = useState<SpreadsheetColumnMapping | null>(null);
   const [rows, set_rows] = useState<NormalizedImportRow[]>([]);
@@ -236,7 +239,7 @@ export function ImportWizard() {
   );
 
   const assign_file = useCallback(
-    async (f: File) => {
+    async (f: File, password = "") => {
       const kind = kind_from_filename(f.name);
       if (!kind) {
         set_error("Use .xlsx, .xls, .csv, or .pdf");
@@ -247,6 +250,10 @@ export function ImportWizard() {
       set_detected_upload_accounts([]);
       set_file(f);
       set_source_kind(kind);
+      if (f !== file || !pdf_password_required) {
+        set_pdf_password("");
+        set_pdf_password_required(false);
+      }
       set_pdf_text_cache(null);
       set_pdf_meta_cache(null);
       set_parse_warning(null);
@@ -263,7 +270,8 @@ export function ImportWizard() {
         try {
           const buffer = await f.arrayBuffer();
           const { text, ocr_pages: ocr, meta } =
-            await extract_pdf_text_local(buffer);
+            await extract_pdf_text_local(buffer, password || undefined);
+          set_pdf_password_required(false);
           set_pdf_text_cache(text);
           set_pdf_meta_cache(meta);
           set_ocr_pages(ocr);
@@ -354,7 +362,12 @@ export function ImportWizard() {
               ocr_pages: ocr,
             }),
           );
-        } catch {
+        } catch (err) {
+          if (err instanceof PdfPasswordError) {
+            set_pdf_password_required(true);
+            set_error(err.message);
+            return;
+          }
           set_upload_detection_warning(
             pdf_upload_detection_warning("", {
               detected_account_count: 0,
@@ -367,7 +380,7 @@ export function ImportWizard() {
         }
       }
     },
-    [account_ref],
+    [account_ref, file, pdf_password_required],
   );
 
   const run_dedupe = useCallback(
@@ -461,7 +474,10 @@ export function ImportWizard() {
         let text = pdf_text_cache;
         let ocr = ocr_pages;
         if (!text) {
-          const extracted = await extract_pdf_text_local(buffer);
+          const extracted = await extract_pdf_text_local(
+            buffer,
+            pdf_password || undefined,
+          );
           text = extracted.text;
           ocr = extracted.ocr_pages;
           set_pdf_text_cache(text);
@@ -524,6 +540,7 @@ export function ImportWizard() {
     run_dedupe,
     pdf_text_cache,
     pdf_meta_cache,
+    pdf_password,
     ocr_pages,
   ]);
 
@@ -682,6 +699,8 @@ export function ImportWizard() {
     set_file(null);
     set_pdf_text_cache(null);
     set_pdf_meta_cache(null);
+    set_pdf_password("");
+    set_pdf_password_required(false);
     set_account_ref("");
     set_rows([]);
     set_result(null);
@@ -706,6 +725,8 @@ export function ImportWizard() {
     set_source_kind(null);
     set_pdf_text_cache(null);
     set_pdf_meta_cache(null);
+    set_pdf_password("");
+    set_pdf_password_required(false);
     set_parse_warning(null);
     set_upload_detection_warning(null);
     set_detecting(false);
@@ -970,27 +991,75 @@ export function ImportWizard() {
                     ) : null}
                   </div>
                 ) : file && start_upload_error ? (
-                  <div
-                    className="mt-2 flex h-28 flex-col items-center justify-center gap-2 rounded-[3px] border border-dashed border-[#e0abab] bg-[#fffbfb] px-4 text-center"
-                    aria-labelledby="import-file-label"
-                  >
-                    <p className="text-[13px] text-zyfn-red" role="alert">
-                      {error}
-                    </p>
-                    <label
-                      htmlFor={file_input_id}
-                      className="cursor-pointer text-[13px] font-medium text-sky-700 hover:underline"
+                  pdf_password_required && source_kind === "pdf" ? (
+                    <div
+                      className="mt-2 rounded-[3px] border border-[#e0abab] bg-[#fffbfb] p-4"
+                      aria-labelledby="import-file-label"
                     >
-                      Choose another file
-                    </label>
-                    <button
-                      type="button"
-                      className="text-[12px] text-zyfn-muted underline-offset-2 hover:underline"
-                      onClick={clear_file}
+                      <p className="text-[13px] text-zyfn-red" role="alert">
+                        {error}
+                      </p>
+                      <label
+                        htmlFor="import-pdf-password"
+                        className="mt-3 block text-[13px] font-medium text-slate-700"
+                      >
+                        PDF password
+                      </label>
+                      <input
+                        id="import-pdf-password"
+                        type="password"
+                        autoComplete="off"
+                        className="mt-1 h-10 w-full rounded-[3px] border border-zyfn-line bg-white px-3 text-[13px]"
+                        value={pdf_password}
+                        onChange={(event) => set_pdf_password(event.target.value)}
+                      />
+                      <div className="mt-3 flex flex-wrap items-center gap-3">
+                        <button
+                          type="button"
+                          className="inline-flex h-9 items-center rounded-[3px] border border-zyfn-navy bg-zyfn-navy px-3 text-[12px] font-medium text-white disabled:cursor-not-allowed disabled:opacity-50"
+                          disabled={!pdf_password || upload_locked}
+                          onClick={() => void assign_file(file, pdf_password)}
+                        >
+                          Unlock and read PDF
+                        </button>
+                        <label
+                          htmlFor={file_input_id}
+                          className="cursor-pointer text-[13px] font-medium text-sky-700 hover:underline"
+                        >
+                          Choose another file
+                        </label>
+                        <button
+                          type="button"
+                          className="text-[12px] text-zyfn-muted underline-offset-2 hover:underline"
+                          onClick={clear_file}
+                        >
+                          Remove file
+                        </button>
+                      </div>
+                    </div>
+                  ) : (
+                    <div
+                      className="mt-2 flex h-28 flex-col items-center justify-center gap-2 rounded-[3px] border border-dashed border-[#e0abab] bg-[#fffbfb] px-4 text-center"
+                      aria-labelledby="import-file-label"
                     >
-                      Remove file
-                    </button>
-                  </div>
+                      <p className="text-[13px] text-zyfn-red" role="alert">
+                        {error}
+                      </p>
+                      <label
+                        htmlFor={file_input_id}
+                        className="cursor-pointer text-[13px] font-medium text-sky-700 hover:underline"
+                      >
+                        Choose another file
+                      </label>
+                      <button
+                        type="button"
+                        className="text-[12px] text-zyfn-muted underline-offset-2 hover:underline"
+                        onClick={clear_file}
+                      >
+                        Remove file
+                      </button>
+                    </div>
+                  )
                 ) : file ? (
                   <div
                     className="mt-2 flex h-14 items-center gap-3 rounded-[3px] border border-zyfn-line bg-white px-3"

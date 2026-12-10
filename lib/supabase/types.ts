@@ -30,6 +30,12 @@ export type AccountStatementFromDb = {
   total_out_micro: MicroAmount;
   closing_micro: MicroAmount;
   row_count: number;
+  monthly_balances?: {
+    month: string;
+    balance_sen: number;
+    balance_micro: number;
+    status: "final" | "provisional";
+  }[];
 };
 
 export type AccountStatementResult =

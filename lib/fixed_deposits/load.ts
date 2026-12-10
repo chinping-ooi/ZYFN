@@ -11,6 +11,8 @@ import type {
 import { create_supabase_data_client } from "@/lib/supabase/data_client";
 import { cache } from "react";
 import { supabase_configured } from "@/lib/supabase/env";
+import { format_postgrest_error } from "@/lib/supabase/postgrest_error";
+import { load_fd_activity } from "@/lib/fixed_deposits/load_activity";
 
 type SupabaseFdRow = {
   id: number;
@@ -21,7 +23,8 @@ type SupabaseFdRow = {
   start_date: string;
   maturity_date: string;
   interest_earned: number | string | null;
-  status: number;
+  status: FixedDepositRecord["status"];
+  status_date?: string;
   account: {
     code: string;
     institution: string | null;
@@ -51,7 +54,8 @@ function map_row(row: SupabaseFdRow): FixedDepositRecord {
       row.interest_earned === null || row.interest_earned === undefined
         ? null
         : num(row.interest_earned),
-    status: row.status === 1 ? 1 : 0,
+    status: row.status,
+    status_date: row.status_date,
   };
 }
 
@@ -81,18 +85,17 @@ async function load_fixed_deposits_impl(
       .select(
         `
         id,
-        account_id,
+        account_id:sub_account_id,
         receipt_no,
         principal,
-        interest_rate,
+        interest_rate:rate,
         start_date,
         maturity_date,
-        interest_earned,
+        interest_earned:interest,
         status,
-        account:zyfn_accounts!inner (
-          code,
-          institution,
-          account_name
+        status_date,
+        sub:zyfn_sub_accounts!inner (
+          account:zyfn_accounts!inner (code:ref, institution:bank, account_name:name)
         )
       `,
       )
@@ -106,26 +109,19 @@ async function load_fixed_deposits_impl(
         rows: [],
         bank_codes: DEFAULT_FD_BANK_CODES,
         empty_from_supabase: true,
+        error: format_postgrest_error(error).message,
       };
     }
 
-    let rows = (data ?? []).map((row) =>
-      map_row(row as unknown as SupabaseFdRow),
+    const all_rows = (data ?? []).map((row) =>
+      map_row({ ...row, account: (row as unknown as {sub: {account: SupabaseFdRow["account"]}}).sub?.account } as unknown as SupabaseFdRow),
     );
-    if (filter_code) {
-      rows = rows.filter((r) => r.bank_code === filter_code);
-    }
-
-    const codes_result = await supabase
-      .from("zyfn_fixed_deposits")
-      .select("account:zyfn_accounts!inner (code)")
-      .limit(500);
+    const rows = filter_code ? all_rows.filter((r) => r.bank_code === filter_code) : all_rows;
 
     const bank_codes = ordered_bank_codes(
-      (codes_result.data ?? [])
-        .map((r) => (r as { account?: { code?: string } }).account?.code)
-        .filter((c): c is string => Boolean(c)),
+      (data ?? []).map((r) => (r as unknown as {sub: {account: {code: string}}}).sub.account.code),
     );
+    const activity = await load_fd_activity(all_rows);
 
     return {
       source: "supabase",
@@ -134,6 +130,7 @@ async function load_fixed_deposits_impl(
       bank_codes:
         bank_codes.length > 0 ? bank_codes : DEFAULT_FD_BANK_CODES,
       empty_from_supabase: rows.length === 0,
+      ...activity,
     };
   } catch (error) {
     console.error(error);
@@ -143,6 +140,7 @@ async function load_fixed_deposits_impl(
       rows: [],
       bank_codes: DEFAULT_FD_BANK_CODES,
       empty_from_supabase: true,
+      error: "Could not load fixed deposits. Check the server database configuration in .env.",
     };
   }
 }

@@ -5,7 +5,6 @@ import { DashboardView } from "@/components/dashboard_view";
 import { SupabaseStatusPanel } from "@/components/supabase_status_panel";
 import { load_dashboard } from "@/lib/dashboard/load_dashboard";
 import { load_fixed_deposits } from "@/lib/fixed_deposits/load";
-import { summarize_fixed_deposits } from "@/lib/fixed_deposits/summary";
 import { latest_transaction_date_across } from "@/lib/last_updated";
 
 export const dynamic = "force-dynamic";
@@ -15,7 +14,6 @@ export default async function DashboardPage() {
     load_dashboard(),
     load_fixed_deposits(),
   ]);
-  const fd_summary = summarize_fixed_deposits(fd_load.rows);
   const last_updated =
     result.kind === "data"
       ? latest_transaction_date_across(result.statements)
@@ -32,7 +30,8 @@ export default async function DashboardPage() {
         <Suspense fallback={<DashboardLoadingContent />}>
           <DashboardView
             metrics={result.metrics}
-            fd_summary={fd_summary}
+            fixed_deposits={fd_load.rows}
+            fd_unavailable={!fd_load.configured || !!fd_load.error}
             statements={result.statements}
           />
         </Suspense>

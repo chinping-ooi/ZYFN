@@ -11,6 +11,8 @@ export function display_cell<T extends Record<string, unknown>>(
   row: T,
   column: DataTableColumn<T>,
 ): string {
+  if (column.key === "txn_type" && typeof row.type_label === "string") return row.type_label;
+  if (row.balance_missing && ["balance_sen", "balance_micro"].includes(column.key)) return "";
   const value = row[column.key];
   if (value === null || value === undefined) return "";
   if (typeof value === "string" && value.trim() === "") return "";

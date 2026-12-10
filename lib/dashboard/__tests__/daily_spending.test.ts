@@ -95,14 +95,14 @@ describe("daily_spending_for_month", () => {
     expect(data.month_total_sen).toBe(0);
   });
 
-  it("counts paired own-account transfers when they have an out amount", () => {
+  it("excludes paired own-account transfers from spending", () => {
     const month = "2026-11";
     const transfer = {
       ...row("2026-11-08T04:00:00.000Z", 3_000, 1, "transfer"),
       pair_ref: "pair-abc",
     };
     const data = daily_spending_for_month([statement([transfer])], month);
-    expect(data.spending_sen[7]).toBe(3_000);
+    expect(data.spending_sen[7]).toBe(0);
   });
 
   it("excludes card bill pay from savings and the matching credit on the card", () => {

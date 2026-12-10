@@ -28,7 +28,7 @@ export function cash_flow_spending_sen(
   }
   if (account_kind === "credit_card") {
     if (row.out_sen > 0) return row.out_sen;
-    if (row.in_sen > 0 && !is_card_ledger_payment(row)) {
+    if (!row.pocket_from_schema && row.in_sen > 0 && !is_card_ledger_payment(row)) {
       return row.in_sen;
     }
     return 0;

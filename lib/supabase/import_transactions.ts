@@ -54,18 +54,17 @@ export async function dedupe_import_rows(
   if (!bounds) return rows;
 
   const supabase = create_supabase_data_client();
-  const { data, error } = await supabase
-    .from("zyfn_transactions")
-    .select(institution.TXN_SELECT_FOR_DEDUPE)
-    .eq("account_id", account_id)
-    .gte("txn_at", `${bounds.min}T00:00:00Z`)
-    .lte("txn_at", `${bounds.max}T23:59:59.999Z`);
-
-  if (error) {
-    const formatted = format_postgrest_error(error);
-    throw new Error(
-      `Could not load existing transactions for dedupe: ${formatted.message}`,
-    );
+  const data: TxnRowFromDedupeSelect[] = [];
+  for (let from = 0; ; from += 1000) {
+    const { data: page, error } = await supabase
+      .from("zyfn_transactions")
+      .select("id,txn_at:date,direction,amount,balance_after:balance,description,detail")
+      .eq("sub_account_id", account_id)
+      .gte("date", bounds.min).lte("date", bounds.max)
+      .order("id", { ascending: true }).range(from, from + 999);
+    if (error) throw new Error(`Could not load existing transactions for dedupe: ${format_postgrest_error(error).message}`);
+    data.push(...(page ?? []) as unknown as TxnRowFromDedupeSelect[]);
+    if ((page?.length ?? 0) < 1000) break;
   }
 
   const existing: ExistingTxnForDedupe[] = (
@@ -111,7 +110,7 @@ export async function confirm_import_rows(input: {
       skipped_duplicates: 0,
       batch_id: null,
       error:
-        "Import insert requires SUPABASE_SERVICE_ROLE_KEY on the server (.env.local).",
+        "Import insert requires SUPABASE_SERVICE_ROLE_KEY on the server (.env).",
     };
   }
 
@@ -152,18 +151,30 @@ export async function confirm_import_rows(input: {
     };
   }
 
-  const payload = insert_rows.map((row) => ({
-    account_id: input.account_id,
-    txn_at: row.txn_at,
-    txn_type: row.txn_type || null,
+  const service = create_supabase_service_client();
+  // Reserve the next source order per date. A concurrent collision fails the whole insert
+  // under the database's unique constraint instead of overwriting an existing transaction.
+  const dates = [...new Set(insert_rows.map((r) => r.txn_at.slice(0, 10)))];
+  const { data: orders, error: order_error } = await service.from("zyfn_transactions")
+    .select("date,sort_no").eq("sub_account_id", input.account_id)
+    .in("date", dates).order("sort_no", { ascending: false }).limit(1);
+  if (order_error) return { inserted: 0, skipped_duplicates: skipped, batch_id: null,
+    error: "Could not determine transaction order; retry the import." };
+  let next_order = Number(orders?.[0]?.sort_no ?? 0);
+  const import_id = crypto.randomUUID();
+  const payload = insert_rows.map((row, index) => ({
+    sub_account_id: input.account_id,
+    date: row.txn_at.slice(0, 10),
+    sort_no: ++next_order,
+    import_key: `upload:${import_id}:${index}`,
+    type: row.txn_type || null,
     description: row.description,
     direction: row.direction,
     amount: row.amount_major,
-    balance_after: row.balance_after_major,
-    detail: row.detail || null,
+    balance: row.balance_after_major,
+    detail: row.detail || "",
   }));
 
-  const service = create_supabase_service_client();
   const { data: inserted, error: insert_error } = await service
     .from("zyfn_transactions")
     .insert(payload)
@@ -180,31 +191,9 @@ export async function confirm_import_rows(input: {
     };
   }
 
-  const { data: batch, error: batch_error } = await service
-    .from("zyfn_import_batches")
-    .insert({
-      account_id: input.account_id,
-      source_filename: input.source_filename,
-      source_kind: input.source_kind,
-      row_count: input.rows.length,
-      inserted_count: inserted?.length ?? 0,
-      skipped_duplicate_count: skipped,
-    })
-    .select("id")
-    .single();
-
-  if (batch_error) {
-    return {
-      inserted: inserted?.length ?? 0,
-      skipped_duplicates: skipped,
-      batch_id: null,
-      error: `Transactions inserted but batch log failed: ${batch_error.message}`,
-    };
-  }
-
   return {
     inserted: inserted?.length ?? 0,
     skipped_duplicates: skipped,
-    batch_id: batch?.id ?? null,
+    batch_id: null,
   };
 }

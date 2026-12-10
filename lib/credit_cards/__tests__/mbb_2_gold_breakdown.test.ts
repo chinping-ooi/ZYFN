@@ -30,6 +30,7 @@ describe("mbb_2_gold_card_breakdown", () => {
       sort_id: 1,
       date: "2026-10-20T00:00:00Z",
       in_sen: 100,
+      txn_type: "cc_payment",
       balance_sen: 900,
     }),
     row({
@@ -90,5 +91,15 @@ describe("mbb_2_gold_card_breakdown", () => {
       visa_sen: 900,
       amex_sen: 500,
     });
+  });
+  it("does not treat refunds as repayments or borrow a future month's balance", () => {
+    const rows = [row({date:"2026-11-01",sort_id:1,in_sen:500,txn_type:"refund",balance_sen:9000})];
+    const nov = mbb_2_gold_card_breakdown("2026-11",rows,[],rows,9000,0);
+    expect(nov[0].payments_sen).toBe(0);
+    const oct = mbb_2_gold_card_breakdown("2026-10",rows,[],rows,9000,0);
+    expect(oct[0].outstanding_sen).toBeNull();
+    expect(oct[2].outstanding_sen).toBeNull();
+    const missing = mbb_2_gold_card_breakdown("2026-11",[{...rows[0],balance_missing:true}],[],rows,0,0);
+    expect(missing[0].outstanding_sen).toBeNull();
   });
 });

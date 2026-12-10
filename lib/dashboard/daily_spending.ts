@@ -1,4 +1,4 @@
-import { kl_month_key } from "@/lib/datetime/kl_month_key";
+import { calculate_dashboard_month } from "@/lib/dashboard/calculate_month";
 import { micro_to_sen_display } from "@/lib/tng/money_micro";
 import type { TransactionDbRow } from "@/lib/supabase/transaction_rows";
 import type { MonthKey } from "@/lib/dashboard/metrics";
@@ -21,19 +21,6 @@ export type DailySpendingSeries = {
 
 export function daily_spending_txn_count_label(count: number): string {
   return count === 1 ? "1 txn" : `${count} txns`;
-}
-
-function days_in_month_key(month: MonthKey): number {
-  const [year, month_num] = month.split("-").map(Number);
-  return new Date(year, month_num, 0).getDate();
-}
-
-function kl_day_of_month(iso: string): number {
-  const parts = new Intl.DateTimeFormat("en-CA", {
-    timeZone: KL,
-    day: "numeric",
-  }).formatToParts(new Date(iso));
-  return Number(parts.find((p) => p.type === "day")?.value ?? "1");
 }
 
 /** Ledger out column for bank/wallet rows. */
@@ -87,8 +74,6 @@ export function daily_chart_money_out_sen(
   return row.out_sen > 0 ? row.out_sen : 0;
 }
 
-import { is_fixed_deposit_daily_chart_row } from "@/lib/dashboard/spending_donut_fd";
-
 export { is_fixed_deposit_daily_chart_row } from "@/lib/dashboard/spending_donut_fd";
 
 /**
@@ -98,45 +83,7 @@ export function daily_spending_for_month(
   statements: AccountStatementFromDb[],
   month: MonthKey,
 ): DailySpendingSeries {
-  const days_in_month = days_in_month_key(month);
-  const buckets = new Array<MinorAmount>(days_in_month).fill(0);
-  const txn_counts = new Array<number>(days_in_month).fill(0);
-
-  for (const statement of statements) {
-    const use_micro = statement.amount_scale === "micro";
-    for (const row of statement.rows) {
-      if (kl_month_key(row.date) !== month) continue;
-      if (is_fixed_deposit_daily_chart_row(row)) continue;
-      if (
-        is_credit_card_payment_daily_chart_row(row, statement.account_kind)
-      ) {
-        continue;
-      }
-      const spent = daily_chart_money_out_sen(
-        row,
-        statement.account_kind,
-        use_micro,
-      );
-      if (spent <= 0) continue;
-      const day_index = kl_day_of_month(row.date) - 1;
-      if (day_index < 0 || day_index >= days_in_month) continue;
-      buckets[day_index] += spent;
-      txn_counts[day_index] += 1;
-    }
-  }
-
-  const day_labels = Array.from({ length: days_in_month }, (_, i) =>
-    String(i + 1),
-  );
-  const month_total_sen = buckets.reduce((sum, v) => sum + v, 0);
-
-  return {
-    day_labels,
-    spending_sen: buckets,
-    txn_counts,
-    days_in_month,
-    month_total_sen,
-  };
+  return calculate_dashboard_month(statements, month).daily;
 }
 
 /** Long date for chart tooltips (KL calendar day). */

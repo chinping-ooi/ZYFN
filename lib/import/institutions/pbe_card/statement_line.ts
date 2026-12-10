@@ -38,7 +38,6 @@ function normalize_posting_date(value: string): string {
 }
 
 function parse_by_columns(
-  normalized: string,
   amount_major: string,
   is_credit: boolean,
   left: string,
@@ -79,7 +78,6 @@ function parse_by_columns(
 }
 
 function parse_compact_regex(
-  normalized: string,
   amount_major: string,
   is_credit: boolean,
   left: string,
@@ -115,7 +113,7 @@ export function parse_pbe_card_statement_line(line: string): PbeCardParsedLine |
   if (!left) return null;
 
   return (
-    parse_by_columns(normalized, amount_major, is_credit, left) ??
-    parse_compact_regex(normalized, amount_major, is_credit, left)
+    parse_by_columns(amount_major, is_credit, left) ??
+    parse_compact_regex(amount_major, is_credit, left)
   );
 }

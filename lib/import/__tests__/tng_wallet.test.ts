@@ -38,6 +38,21 @@ Date Status Transaction Type Reference Description Details Amount (RM) GO+ Balan
 `;
 
 describe("tng_wallet layout parser", () => {
+  it("keeps printed Payment/Receive/GO+ Cash In direction when balance steps are incomplete", () => {
+    const { rows } = parse_tng_wallet_statement(`
+TNG WALLET TRANSACTION HISTORY
+TNG WALLET TRANSACTION
+1/9/2026 Success Reload 8811223344 Sample RM10.00 RM10.00
+2/9/2026 Success Payment 8811223345 Merchant RM10.00 RM20.00
+3/9/2026 Success Receive from Wallet 8811223346 Sample RM5.00 RM15.00
+GO+ TRANSACTION
+1/9/2026 Success GO+ Daily Earnings 8811223347 Sample RM0.0012 RM100.00
+2/9/2026 Success GO+ Cash In 8811223348 Sample RM5.00 RM95.00
+`);
+    expect(rows.find((r) => r.txn_type === "Payment")?.direction).toBe("out");
+    expect(rows.find((r) => r.txn_type === "Receive from Wallet")?.direction).toBe("in");
+    expect(rows.find((r) => r.txn_type === "GO+ Cash In")?.direction).toBe("in");
+  });
   it("parses a single wallet reload row with inline RM pair", () => {
     const mini = `
 TNG WALLET TRANSACTION HISTORY

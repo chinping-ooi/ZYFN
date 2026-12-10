@@ -312,6 +312,7 @@ function type_direction_fallback(raw_type: string, description: string): "in" | 
     return "out";
   }
   if (type === "reload" || type.includes("receive")) return "in";
+  if (type === "card charge" || type === "card_txn_rev") return "in";
   const flow = classify_tng_direction(raw_type, description);
   if (flow === "in") return "in";
   return "out";
@@ -332,6 +333,11 @@ function direction_from_balance(
   tolerance_micro = 0,
 ): "in" | "out" {
   const fallback = type_direction_fallback(raw_type, description);
+  // Printed transaction types define the side. Missing/pocket balance steps must
+  // never turn Payment into a receipt or GO+ Cash In into a withdrawal.
+  if (/payment|reload|receive|refund|rfid|duitnow|go\+|ewallet cash out|transfer to wallet|card charge|card_txn_rev/i.test(raw_type)) {
+    return fallback;
+  }
   if (prev_balance === null) {
     const opening_in = balance_micro - amount_micro;
     const opening_out = balance_micro + amount_micro;
@@ -361,7 +367,7 @@ function row_affects_totals(success: boolean, raw_type: string): boolean {
   return true;
 }
 
-function parse_rfid_txn_at(date_iso: string, inner: string[]): string | null {
+function parse_rfid_txn_at(inner: string[]): string | null {
   for (const line of inner) {
     const match = line.match(RFID_DETAIL_TIME);
     if (!match) continue;
@@ -430,7 +436,7 @@ function parse_record_group(
   );
   const date_iso = parse_tng_dump_date(header.date_dmy);
   const txn_at =
-    parse_rfid_txn_at(date_iso, [headline_desc, ...inner]) ??
+    parse_rfid_txn_at([headline_desc, ...inner]) ??
     `${date_iso}T00:00:00Z`;
 
   return {

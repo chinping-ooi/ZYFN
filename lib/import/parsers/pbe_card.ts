@@ -46,10 +46,6 @@ function temp_id_index(temp_id: string): number {
   return match ? Number.parseInt(match[1], 10) : 0;
 }
 
-function collapse_spaces(value: string): string {
-  return value.trim().replace(/\s+/g, " ");
-}
-
 function parse_dmy_with_year(
   day_month: string,
   statement_month: number,

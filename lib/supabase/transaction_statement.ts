@@ -57,7 +57,8 @@ function row_closing_amounts(row: TransactionDbRow): {
     row.balance_sen !== 0
       ? row.balance_sen
       : Math.round(row.balance_micro / 100);
-  return { closing_sen, closing_micro };
+  return { closing_sen: row.monthly_balance_sen ?? closing_sen,
+    closing_micro: row.monthly_balance_micro ?? closing_micro };
 }
 
 /** Latest balance at or before the end of `through_month`; zero if none. */
@@ -114,12 +115,12 @@ export function build_transaction_statement(
   const closing_sen =
     month === "all"
       ? closing_sen_full
-      : (rows[0]?.balance_sen ?? closing_sen_full);
+      : (rows[0]?.monthly_balance_sen ?? rows[0]?.balance_sen ?? closing_sen_full);
 
   const closing_micro =
     month === "all"
       ? closing_micro_full
-      : (rows[0]?.balance_micro ?? closing_micro_full);
+      : (rows[0]?.monthly_balance_micro ?? rows[0]?.balance_micro ?? closing_micro_full);
 
   const period_label =
     rows.length === 0

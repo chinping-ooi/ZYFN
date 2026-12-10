@@ -11,16 +11,38 @@ export type PdfDocMeta = {
   creator?: string;
 };
 
+export class PdfPasswordError extends Error {
+  constructor(readonly incorrect: boolean) {
+    super(incorrect ? "The PDF password was not accepted." : "This PDF requires a password.");
+    this.name = "PdfPasswordError";
+  }
+}
+
 export async function extract_pdf_text_local(
   buffer: ArrayBuffer,
+  password?: string,
 ): Promise<{ text: string; ocr_pages: number; meta: PdfDocMeta }> {
   const pdfjs = await import("pdfjs-dist/legacy/build/pdf.mjs");
   pdfjs.GlobalWorkerOptions.workerSrc = new URL(
-    "pdfjs-dist/legacy/build/pdf.worker.min.mjs",
+    "../../node_modules/pdfjs-dist/legacy/build/pdf.worker.min.mjs",
     import.meta.url,
   ).toString();
 
-  const doc = await pdfjs.getDocument({ data: new Uint8Array(buffer) }).promise;
+  let doc: Awaited<ReturnType<typeof pdfjs.getDocument>['promise']>;
+  try {
+    doc = await pdfjs.getDocument({
+      data: new Uint8Array(buffer),
+      ...(password ? { password } : {}),
+    }).promise;
+  } catch (error) {
+    if (
+      error instanceof Error &&
+      error.name === "PasswordException"
+    ) {
+      throw new PdfPasswordError(Boolean(password));
+    }
+    throw error;
+  }
   const metadata = await doc.getMetadata().catch(() => null);
   const info = metadata?.info as Record<string, string> | undefined;
   const meta: PdfDocMeta = {

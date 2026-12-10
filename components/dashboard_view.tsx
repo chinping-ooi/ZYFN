@@ -3,12 +3,12 @@
 import { useMemo } from "react";
 import { useSearchParams } from "next/navigation";
 import type { DashboardMetrics, MonthKey } from "@/lib/dashboard/metrics";
-import { daily_spending_for_month } from "@/lib/dashboard/daily_spending";
+import { calculate_dashboard_month } from "@/lib/dashboard/calculate_month";
+import { kl_month_key } from "@/lib/datetime/kl_month_key";
 import { snapshot_for_month } from "@/lib/dashboard/metrics";
-import { spending_breakdown_for_month } from "@/lib/dashboard/spending_breakdown";
 import { dashboard_account_balances } from "@/lib/dashboard/dashboard_balances";
 import { compute_spending_change } from "@/lib/spending_change";
-import { major_to_minor } from "@/lib/money";
+import { fd_balance_for_month } from "@/lib/dashboard/fd_balance_for_month";
 import type { AccountStatementFromDb } from "@/lib/supabase/types";
 import { KpiCard } from "@/components/kpi_card";
 import { useWorkspaceMonthOptions } from "@/components/workspace_toolbar_context";
@@ -16,7 +16,7 @@ import { resolve_statement_month_from_query } from "@/lib/datetime/default_state
 import { DailySpendingChart } from "@/components/daily_spending_chart";
 import { SpendingBreakdownCard } from "@/components/spending_breakdown_card";
 import { DashboardAccountBalancesCard } from "@/components/dashboard_account_balances_card";
-import type { FixedDepositSummary } from "@/lib/fixed_deposits/types";
+import type { FixedDepositRecord } from "@/lib/fixed_deposits/types";
 
 function spending_meta(change: ReturnType<typeof compute_spending_change>) {
   if (change.direction === "flat") {
@@ -40,11 +40,13 @@ function spending_meta(change: ReturnType<typeof compute_spending_change>) {
 
 export function DashboardView({
   metrics,
-  fd_summary,
+  fixed_deposits,
+  fd_unavailable = false,
   statements,
 }: {
   metrics: DashboardMetrics;
-  fd_summary: FixedDepositSummary;
+  fixed_deposits: FixedDepositRecord[];
+  fd_unavailable?: boolean;
   statements: AccountStatementFromDb[];
 }) {
   const searchParams = useSearchParams();
@@ -53,52 +55,53 @@ export function DashboardView({
     [metrics.months],
   );
   const month = useMemo(
-    () =>
-      resolve_statement_month_from_query(
-        searchParams.get("month"),
-        month_keys,
-      ) as MonthKey,
-    [searchParams, month_keys],
+    () => {
+      const selected = resolve_statement_month_from_query(searchParams.get("month"), month_keys);
+      return (selected === "all" ? metrics.default_month : selected) as MonthKey;
+    },
+    [searchParams, month_keys, metrics.default_month],
   );
 
   useWorkspaceMonthOptions(metrics.months);
 
   const snapshot = snapshot_for_month(metrics, month);
-  const month_index = metrics.monthly.findIndex((m) => m.month === month);
-  const previous = month_index > 0 ? metrics.monthly[month_index - 1] : undefined;
+  const previous_key = new Date(Date.UTC(Number(month.slice(0, 4)), Number(month.slice(5, 7)) - 1, 0)).toISOString().slice(0, 7);
+  const previous = snapshot_for_month(metrics, previous_key);
 
-  const income_sen = snapshot?.income_sen ?? 0;
-  const spending_sen = snapshot?.spending_sen ?? 0;
-  const net_cash_flow_sen = income_sen - spending_sen;
+  const calculated = useMemo(() => calculate_dashboard_month(statements, month), [statements, month]);
+  const spending_sen = calculated.spending_sen;
+  const net_cash_flow_sen = calculated.net_sen;
+  const tng_missing = (key: string) => ["TNG_EWALLET", "TNG_GO_PLUS"].some((ref) => {
+    const s = statements.find((s) => s.account_ref === ref);
+    return !s || (!s.rows.some((r) => kl_month_key(r.date) === key) && !s.monthly_balances?.some((b) => b.month === key));
+  });
+  const incomplete_month = tng_missing(month);
 
   const spending_change = compute_spending_change(
     spending_sen,
     previous?.spending_sen ?? 0,
   );
 
-  const fd_principal_sen = major_to_minor(fd_summary.active_principal_major);
+  const fd_balance = useMemo(() => fd_balance_for_month(fixed_deposits, statements, month),
+    [fixed_deposits, statements, month]);
 
   const balance_rows = useMemo(
     () =>
       dashboard_account_balances(
         statements,
-        fd_principal_sen,
-        fd_summary.active_count,
+        fd_balance.principal_sen,
+        fd_balance.count,
+        month,
+        fd_balance.incomplete || fd_unavailable,
       ),
-    [statements, fd_principal_sen, fd_summary.active_count],
+    [statements, fd_balance, month, fd_unavailable],
   );
 
-  const spending_rows = useMemo(
-    () => spending_breakdown_for_month(statements, month),
-    [statements, month],
-  );
+  const spending_rows = calculated.breakdown;
 
   const month_label = snapshot?.label ?? month;
 
-  const daily_spending = useMemo(
-    () => daily_spending_for_month(statements, month),
-    [statements, month],
-  );
+  const daily_spending = calculated.daily;
 
   return (
     <div className="dashboard-shell">
@@ -108,6 +111,13 @@ export function DashboardView({
           <p className="m-0 mt-[3px] text-[13px] text-zyfn-muted">
             Cash in/out only · excludes FD and internal transfers · {month_label}
           </p>
+          {incomplete_month || calculated.unclassified_count ? (
+            <p className="m-0 mt-1 text-xs text-[#805e23]" role="status">
+              Available records only.
+              {incomplete_month ? " TNG source data is missing for this month." : ""}
+              {calculated.unclassified_count ? ` ${calculated.unclassified_count} unclassified records excluded.` : ""}
+            </p>
+          ) : null}
         </div>
       </header>
 
@@ -124,7 +134,7 @@ export function DashboardView({
                   snug
                   label="Monthly spending"
                   amount_sen={spending_sen}
-                  meta={spending_meta(spending_change)}
+                  meta={incomplete_month || tng_missing(previous_key) ? "Month comparison unavailable: missing source data" : spending_meta(spending_change)}
                 />
                 <KpiCard
                   compact_amount
@@ -152,6 +162,7 @@ export function DashboardView({
                 column_fill
                 className="min-h-0 flex-1"
                 rows={balance_rows}
+                month_label={month_label}
               />
             </div>
           </div>

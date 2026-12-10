@@ -16,7 +16,7 @@ async function load_dashboard_impl(): Promise<DashboardLoadResult> {
     return {
       kind: "missing",
       message:
-        "Set NEXT_PUBLIC_SUPABASE_URL and NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY in .env.local to load the dashboard from Supabase.",
+        "Set NEXT_PUBLIC_SUPABASE_URL and server-only SUPABASE_SERVICE_ROLE_KEY in .env to load the dashboard from Supabase.",
     };
   }
 

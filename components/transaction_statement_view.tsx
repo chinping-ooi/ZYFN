@@ -77,6 +77,7 @@ export function TransactionStatementView({
           <KpiCard
             compact_amount
             label={labels.closing}
+            primary_value={statement.rows[0]?.balance_missing && statement.rows[0]?.monthly_balance_sen === undefined ? "—" : undefined}
             amount_sen={use_micro ? null : statement.closing_sen}
             amount_micro={use_micro ? statement.closing_micro : null}
             money_dp={money_dp}

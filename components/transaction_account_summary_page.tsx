@@ -38,7 +38,7 @@ export async function TransactionAccountSummaryRoute({
           result={{
             kind: "missing",
             message:
-              "Set NEXT_PUBLIC_SUPABASE_URL and NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY in .env.local to load transactions from Supabase.",
+              "Set NEXT_PUBLIC_SUPABASE_URL and server-only SUPABASE_SERVICE_ROLE_KEY in .env to load transactions from Supabase.",
           }}
         />
       </TransactionAppShell>

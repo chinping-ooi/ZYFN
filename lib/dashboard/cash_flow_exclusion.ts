@@ -18,8 +18,8 @@ export type CashFlowExclusionInput = {
  * Rules (any match → excluded):
  * - Fixed deposit: `txn_type` is `fd_placement` or `fd_withdrawal`, starts with `fd_`,
  *   or `fixed_deposit_id` is set.
- * - Own-account movement: `pair_ref` is set (paired leg). Unpaired `transfer` rows
- *   still count (e.g. incoming salary mis-tagged as transfer).
+ * - Transfers/reloads are excluded whether or not their counterpart has been matched.
+ *   `pair_ref` also excludes legacy matched transfer legs.
  * - Card bill pay: `txn_type` is `card_payment`, `cc_payment`, or
  *   `credit_card_payment` on savings or credit-card accounts (purchases still count).
  */

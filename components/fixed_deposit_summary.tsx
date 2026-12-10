@@ -33,27 +33,30 @@ export function FixedDepositSummaryCards({
       <KpiCard
         compact_amount
         label="Active FDs"
-        primary_value={String(summary.active_count)}
-        meta={`${summary.matured_count} matured`}
+        primary_value={summary.incomplete ? "Pending" : String(summary.active_count)}
+        meta={summary.incomplete ? "Awaiting linked FD transactions" : `${summary.matured_count} matured`}
       />
       <KpiCard
         compact_amount
         label="Next maturity"
         primary_value={
-          summary.next_maturity_date
+          summary.incomplete ? "Pending" : summary.next_maturity_date
             ? format_calendar_date(summary.next_maturity_date)
             : "—"
         }
-        meta={next_maturity_meta(summary)}
+        meta={summary.incomplete ? "Transaction history incomplete" : next_maturity_meta(summary)}
       />
       <KpiCard
         compact_amount
-        label="Interest earned (matured)"
-        amount_sen={major_to_minor(summary.total_interest_earned_major)}
+        label="FD Interest"
+        primary_value={summary.interest_pending ? "Pending" : undefined}
+        amount_sen={summary.interest_pending ? null : major_to_minor(summary.total_interest_earned_major)}
+        meta="Actual credits in selected period"
       />
       <KpiCard
         compact_amount
         label="Active principal"
+        primary_value={summary.incomplete ? "Pending" : undefined}
         amount_sen={major_to_minor(summary.active_principal_major)}
       />
     </section>

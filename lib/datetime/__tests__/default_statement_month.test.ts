@@ -43,7 +43,7 @@ describe("resolve_statement_month_from_query", () => {
   });
 
   it("falls back to default with available-month fallback when query absent", () => {
-    const as_of = new Date("2026-11-15T12:00:00+08:00");
+    const as_of = new Date();
     expect(
       resolve_statement_month_from_query(null, ["2026-06", "2026-08"]),
     ).toBe("2026-08");

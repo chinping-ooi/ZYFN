@@ -37,6 +37,7 @@ yarn-error.log*
 next-env.d.ts
 
 # ZYFN — keep financial source files local
+/private/
 *.xlsx
 *.pdf
 data.txt

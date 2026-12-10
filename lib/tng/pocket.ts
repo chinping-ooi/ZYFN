@@ -2,8 +2,10 @@ import type { TransactionDbRow } from "@/lib/supabase/transaction_rows";
 
 /** Which balance column on a merged TNG row (wallet vs GO+). */
 export function tng_balance_pocket(
-  row: Pick<TransactionDbRow, "txn_type" | "description" | "tng_sub_account">,
+  row: Pick<TransactionDbRow, "txn_type" | "description" | "tng_sub_account" | "pocket_from_schema">,
 ): "wallet" | "go_plus" {
+  // New schema has explicit sub-accounts; normalized types no longer identify pockets.
+  if (row.pocket_from_schema && row.tng_sub_account) return row.tng_sub_account;
   const txn = row.txn_type.trim();
   const lower = txn.toLowerCase();
 

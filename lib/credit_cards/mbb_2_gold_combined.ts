@@ -98,7 +98,9 @@ export function prepare_mbb_2_gold_combined_rows(
   amex_rows: TransactionDbRow[],
 ): TransactionDbRow[] {
   const merged = merge_mbb_2_gold_rows(visa_rows, amex_rows);
-  return filter_inter_mbb_2_gold_payments(merged);
+  // Retain all real ledger rows. Summary exclusion belongs to the shared engine,
+  // not a keyword filter that silently removes original transactions.
+  return merged.map(strip_source_tag);
 }
 
 export function combined_mbb_2_gold_closing_sen(
