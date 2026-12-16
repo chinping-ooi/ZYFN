@@ -1,0 +1,2369 @@
+TRANSACTION REVIEW - source date | account | type | direction | amount | printed balance | detail
+Unknown types are left blank. Monthly summaries are explicitly marked pending breakdown.
+
+2025-11-02 | PBE | salary | in | 2296.1500 | 8398.4100 | Salary
+2025-11-02 | PBE | transfer | out | 100.0000 | 8298.4100 | To account (pending match)
+2025-11-02 | PBE | rental | out | 422.9000 | 7875.5100 | Rental Nov 2025
+2025-11-02 | PBE | transfer | out | 500.0000 | 7375.5100 | To MBB
+2025-11-02 | PBE | transfer | out | 5000.0000 | 2375.5100 | To account (pending match)
+2025-11-03 | PBE | transfer | in | 5000.0000 | 7375.5100 | From account (pending match)
+2025-11-03 | PBE | fd_placement | out | 1000.0000 | 6375.5100 | FD placement
+2025-11-03 | PBE | fd_placement | out | 1000.0000 | 5375.5100 | FD placement
+2025-11-04 | PBE | purchase | out | 8.0000 | 5367.5100 | Bank/card fee
+2025-11-07 | PBE | transfer | out | 100.0000 | 5267.5100 | To account (pending match)
+2025-11-07 | PBE | transfer | out | 100.0000 | 5167.5100 | To account (pending match)
+2025-11-10 | PBE | transfer | out | 100.0000 | 5067.5100 | To account (pending match)
+2025-11-10 | PBE | ptptn | out | 121.7000 | 4945.8100 | PTPTN payment
+2025-11-13 | PBE | transfer | out | 100.0000 | 4845.8100 | To account (pending match)
+2025-11-18 | PBE | transfer | out | 100.0000 | 4745.8100 | To account (pending match)
+2025-11-22 | PBE | transfer | out | 100.0000 | 4645.8100 | To account (pending match)
+2025-11-22 | PBE | transfer | out | 2000.0000 | 2645.8100 | To MBB
+2025-11-23 | PBE | fd_placement | out | 2000.0000 | 645.8100 | FD placement - MBB
+2025-11-25 | PBE | transfer | out | 100.0000 | 545.8100 | To account (pending match)
+2025-11-27 | PBE | transfer | in | 950.0000 | 1495.8100 | From account (pending match)
+2025-11-27 | PBE | transfer | out | 10.0000 | 1485.8100 | To account (pending match)
+2025-11-28 | PBE | transfer | in | 10.0000 | 1495.8100 | From TNG eWallet
+2025-11-28 | PBE | transfer | in | 2200.0000 | 3695.8100 | From TNG eWallet
+2025-11-29 | PBE | transfer | out | 200.0000 | 3495.8100 | To account (pending match)
+2025-11-30 | PBE | rental | out | 419.6000 | 3076.2100 | Rental Nov 2025
+2025-12-02 | PBE | transfer | out | 100.0000 | 2976.2100 | To account (pending match)
+2025-12-06 | PBE | salary | in | 2296.1500 | 5272.3600 | Salary
+2025-12-10 | PBE | ptptn | out | 121.7000 | 5150.6600 | PTPTN payment
+2025-12-22 | PBE | transfer | in | 3000.0000 | 8150.6600 | From MBB
+2025-12-22 | PBE | fd_placement | out | 2000.0000 | 6150.6600 | FD placement
+2025-12-22 | PBE | fd_placement | out | 2000.0000 | 4150.6600 | FD placement
+2025-12-22 | PBE | transfer | out | 3000.0000 | 1150.6600 | To MBB
+2025-12-23 | PBE | refund | in | 98.6600 | 1249.3200 | Cash rebate / refund
+2025-12-23 | PBE | transfer | in | 1000.0000 | 2249.3200 | From MBB
+2025-12-23 | PBE | fd_placement | out | 1000.0000 | 1249.3200 | FD placement - MBB
+2025-12-24 | PBE | purchase | out | 55.2100 | 1194.1100 | Payment to Pinduoduo
+2025-12-27 | PBE | transfer | out | 200.0000 | 994.1100 | To account (pending match)
+2025-12-30 | PBE | transfer | out | 100.0000 | 894.1100 | To account (pending match)
+2026-01-01 | PBE | transfer | out | 11.0000 | 883.1100 | To TNG
+2026-01-02 | PBE | rental | out | 422.1000 | 461.0100 | Rental Jan 2026
+2026-01-05 | PBE | salary | in | 2146.1100 | 2607.1200 | Salary
+2026-01-06 | PBE | transfer | out | 200.0000 | 2407.1200 | To TNG eWallet
+2026-01-06 | PBE | transfer | out | 600.0000 | 1807.1200 | To MBB
+2026-01-07 | PBE | transfer | out | 200.0000 | 1607.1200 | To account (pending match)
+2026-01-08 | PBE | transfer | out | 200.0000 | 1407.1200 | To account (pending match)
+2026-01-12 | PBE | ptptn | out | 121.7000 | 1285.4200 | PTPTN payment
+2026-01-19 | PBE | transfer | out | 200.0000 | 1085.4200 | To account (pending match)
+2026-01-23 | PBE | transfer | out | 11.0000 | 1074.4200 | To TNG
+2026-01-28 | PBE | transfer | out | 200.0000 | 874.4200 | To account (pending match)
+2026-01-30 | PBE | transfer | out | 7.0000 | 867.4200 | To TNG
+2026-02-01 | PBE | transfer | out | 30.0000 | 837.4200 | To TNG
+2026-02-03 | PBE | interest | in | 4.9200 | 842.3400 | Interest
+2026-02-03 | PBE | rental | out | 429.1000 | 413.2400 | Rental Feb 2026
+2026-02-05 | PBE | salary | in | 2296.1500 | 2709.3900 | Salary
+2026-02-06 | PBE | transfer | out | 7.0000 | 2702.3900 | To TNG
+2026-02-07 | PBE | transfer | out | 100.0000 | 2602.3900 | To account (pending match)
+2026-02-10 | PBE | ptptn | out | 121.7000 | 2480.6900 | PTPTN payment
+2026-02-12 | PBE | transfer | out | 100.0000 | 2380.6900 | To account (pending match)
+2026-02-17 | PBE | transfer | out | 100.0000 | 2280.6900 | To account (pending match)
+2026-02-17 | PBE | transfer | out | 100.0000 | 2180.6900 | To account (pending match)
+2026-02-24 | PBE | transfer | in | 2000.0000 | 4180.6900 | From MBB
+2026-02-24 | PBE | transfer | out | 10.0000 | 4170.6900 | To TNG eWallet
+2026-02-25 | PBE | purchase | out | 657.6500 | 3513.0400 | Payment to Shopee
+2026-02-26 | PBE | transfer | in | 3000.0000 | 6513.0400 | From account (pending match)
+2026-02-26 | PBE | transfer | out | 100.0000 | 6413.0400 | To account (pending match)
+2026-02-26 | PBE | transfer | out | 3000.0000 | 3413.0400 | To account (pending match)
+2026-03-01 | PBE | fd_withdrawal | in | 1000.0000 | 4413.0400 | FD principal received
+2026-03-01 | PBE | transfer | out | 1000.0000 | 3413.0400 | To MBB
+2026-03-01 | PBE | fd_placement | out | 2000.0000 | 1413.0400 | FD placement - MBB
+2026-03-02 | PBE | rental | out | 420.0000 | 993.0400 | Rental Mar 2026
+2026-03-05 | PBE | transfer | in | 500.0000 | 1493.0400 | From TNG eWallet
+2026-03-05 | PBE | salary | in | 2649.3500 | 4142.3900 | Salary
+2026-03-05 | PBE | transfer | out | 500.0000 | 3642.3900 | To account (pending match)
+2026-03-07 | PBE | cc_payment | out | 192.8600 | 3449.5300 | To PBE Visa
+2026-03-10 | PBE | transfer | in | 391.9400 | 3841.4700 | From account (pending match)
+2026-03-10 | PBE | ptptn | out | 121.7000 | 3719.7700 | PTPTN payment
+2026-03-13 | PBE | transfer | out | 200.0000 | 3519.7700 | To account (pending match)
+2026-03-15 | PBE | transfer | out | 100.0000 | 3419.7700 | To TNG eWallet
+2026-03-16 | PBE | transfer | out | 100.0000 | 3319.7700 | To account (pending match)
+2026-03-17 | PBE | transfer | out | 100.0000 | 3219.7700 | To account (pending match)
+2026-03-21 | PBE | transfer | out | 100.0000 | 3119.7700 | To account (pending match)
+2026-03-26 | PBE | transfer | in | 3000.0000 | 6119.7700 | From MBB
+2026-03-26 | PBE | fd_placement | out | 3000.0000 | 3119.7700 | FD placement - MBB
+2026-03-26 | PBE | fd_placement | out | 2000.0000 | 1119.7700 | FD placement - MBB
+2026-03-27 | PBE | transfer | in | 1500.0000 | 2619.7700 | From MBB
+2026-03-27 | PBE | cc_payment | out | 24.8500 | 2594.9200 | To PBE Visa
+2026-03-27 | PBE | fd_placement | out | 2000.0000 | 594.9200 | FD placement - MBB
+2026-03-28 | PBE | transfer | out | 100.0000 | 494.9200 | To account (pending match)
+2026-04-02 | PBE | transfer | out | 100.0000 | 394.9200 | To account (pending match)
+2026-04-03 | PBE | transfer | in | 200.0000 | 594.9200 | From MBB
+2026-04-03 | PBE | rental | out | 428.8000 | 166.1200 | Rental Apr 2026
+2026-04-05 | PBE | salary | in | 2694.3500 | 2860.4700 | Salary
+2026-04-10 | PBE | transfer | out | 100.0000 | 2760.4700 | To account (pending match)
+2026-04-10 | PBE | ptptn | out | 121.7000 | 2638.7700 | PTPTN payment
+2026-04-16 | PBE | transfer | out | 100.0000 | 2538.7700 | To account (pending match)
+2026-04-20 | PBE | transfer | out | 100.0000 | 2438.7700 | To account (pending match)
+2026-04-26 | PBE | transfer | out | 100.0000 | 2338.7700 | To account (pending match)
+2026-05-03 | PBE | rental | out | 427.7000 | 1511.0700 | Rental May 2026
+2026-05-05 | PBE | salary | in | 3002.5500 | 4513.6200 | Salary
+2026-05-06 | PBE | fd_placement | out | 2000.0000 | 2513.6200 | FD placement - MBB
+2026-05-11 | PBE | ptptn | out | 121.7000 | 1641.9200 | PTPTN payment
+2026-05-31 | PBE | cc_payment | out | 400.0000 | 1938.7700 | Monthly card payments May 2026 - pending breakdown
+2026-05-31 | PBE | transfer | out | 750.0000 | 1763.6200 | Monthly TNG reloads May 2026 - pending breakdown
+2026-05-31 | PBE | purchase | out | 707.3900 | 934.5300 | Monthly spending May 2026 - pending breakdown
+2026-06-01 | PBE | purchase | out | 8.9000 | 925.6300 | Payment to 99 Speedmart
+2026-06-01 | PBE | transfer | out | 100.0000 | 825.6300 | To account (pending match)
+2026-06-02 | PBE | purchase | out | 5.0000 | 820.6300 | Payment to KHATIZA IKHLAS
+2026-06-02 | PBE | purchase | out | 56.0000 | 764.6300 | Payment to Klinik Inderawasih
+2026-06-03 | PBE | rental | out | 423.8000 | 340.8300 | Rental Jun 2026
+2026-06-03 | PBE | purchase | out | 10.9000 | 329.9300 | Payment to LEON WEI JUN
+2026-06-03 | PBE | fd_placement | out | 2000.0000 | -1670.0700 | FD placement - MBB
+2026-06-03 | PBE | transfer | in | 2000.0000 | 329.9300 | From account (pending match)
+2026-06-03 | PBE | transfer | out | 50.0000 | 279.9300 | To account (pending match)
+2026-06-04 | PBE | purchase | out | 6.0000 | 273.9300 | Payment to TAN KHENG YEE
+2026-06-04 | PBE | purchase | out | 8.0000 | 265.9300 | Payment to 
+2026-06-05 | PBE | purchase | out | 3.5000 | 262.4300 | Payment to TAN JIT PAY
+2026-06-06 | PBE | salary | in | 2649.3500 | 2911.7800 | Salary
+2026-06-08 | PBE | purchase | out | 5.0000 | 2906.7800 | Payment to KHATIZA IKHLAS
+2026-06-09 | PBE | purchase | out | 9.0000 | 2897.7800 | Payment to MYAT MYAT MAW
+2026-06-09 | PBE | purchase | out | 4.0000 | 2893.7800 | Payment to TAN JIT PAY
+2026-06-10 | PBE | purchase | out | 10.0000 | 2883.7800 | Payment to 
+2026-06-10 | PBE | purchase | out | 4.0000 | 2879.7800 | Payment to ROSNAH BINTI ABDUL WAHAB
+2026-06-10 | PBE | ptptn | out | 121.7000 | 2758.0800 | PTPTN payment
+2026-06-11 | PBE | purchase | out | 12.5500 | 2745.5300 | Payment to 2606111300320840
+2026-06-11 | PBE | purchase | out | 3.5000 | 2742.0300 | Payment to TAN JIT PAY
+2026-06-12 | PBE | purchase | out | 11.0000 | 2731.0300 | Payment to KHATIZA IKHLAS
+2026-06-12 | PBE | transfer | out | 500.0000 | 2231.0300 | To account (pending match)
+2026-06-12 | PBE | fd_placement | out | 1000.0000 | 1231.0300 | FD placement - MBB
+2026-06-12 | PBE | purchase | out | 8.0000 | 1223.0300 | Payment to 
+2026-06-12 | PBE | purchase | out | 7.0000 | 1216.0300 | Payment to ONG CHENG HUA
+2026-06-13 | PBE | purchase | out | 30.0000 | 1186.0300 | Payment to HARBOR HAIR STUDIO       HARBOR HAIR STUDIO
+2026-06-15 | PBE | purchase | out | 6.5000 | 1179.5300 | Payment to 99 Speedmart
+2026-06-15 | PBE | purchase | out | 4.5000 | 1175.0300 | Payment to KHATIZA IKHLAS
+2026-06-15 | PBE | purchase | out | 10.1000 | 1164.9300 | Payment to SUMMER DESSERT
+2026-06-15 | PBE | purchase | out | 10.9000 | 1154.0300 | Payment to LEON WEI JUN
+2026-06-15 | PBE | purchase | out | 7.0000 | 1147.0300 | Payment to ONG CHENG HUA
+2026-06-16 | PBE | purchase | out | 8.0000 | 1139.0300 | Payment to AUNG SAN PHYO
+2026-06-16 | PBE | telco | out | 40.0000 | 1099.0300 | Mobile top up
+2026-06-16 | PBE | purchase | out | 13.0000 | 1086.0300 | Payment to RESTAURANT BAN CHUAN
+2026-06-16 | PBE | transfer | out | 100.0000 | 986.0300 | To account (pending match)
+2026-06-17 | PBE | purchase | out | 6.5000 | 979.5300 | Payment to CHIAM CHOON HWA
+2026-06-17 | PBE | purchase | out | 5.5000 | 974.0300 | Payment to TAN CHING LEAN
+2026-06-17 | PBE | purchase | out | 22.2000 | 951.8300 | Payment to 2606171258110190
+2026-06-18 | PBE | purchase | out | 9.9000 | 941.9300 | Payment to LEON WEI JUN
+2026-06-18 | PBE | purchase | out | 9.4500 | 932.4800 | Payment to SUBAIDAH HOLDING SDN. BHDSUBAIDAH SEBERANG JAYA
+2026-06-18 | PBE | purchase | out | 3.7000 | 928.7800 | Payment to TAN JIT PAY
+2026-06-19 | PBE | purchase | out | 6.0000 | 922.7800 | Payment to TAN CHING LEAN
+2026-06-19 | PBE | purchase | out | 6.5000 | 916.2800 | Payment to OOI CHIEW MEI
+2026-06-19 | PBE | purchase | out | 3.0000 | 913.2800 | Payment to sin hong restaurant
+2026-06-19 | PBE | purchase | out | 0.5000 | 912.7800 | Payment to LIM HOW KHIAM
+2026-06-19 | PBE | purchase | out | 6.5000 | 906.2800 | Payment to LIM HOW KHIAM
+2026-06-23 | PBE | purchase | out | 5.5000 | 900.7800 | Payment to KHATIZA IKHLAS
+2026-06-23 | PBE | purchase | out | 11.7000 | 889.0800 | Payment to TAN JIT PAY
+2026-06-24 | PBE | purchase | out | 3.0000 | 886.0800 | Payment to sin hong restaurant
+2026-06-25 | PBE | purchase | out | 7.7000 | 878.3800 | Payment to 99 Speedmart
+2026-06-25 | PBE | purchase | out | 1.0000 | 877.3800 | Payment to ROSNAH BINTI ABDUL WAHAB
+2026-06-27 | PBE | purchase | out | 5.5000 | 871.8800 | Payment to TAN CHING LEAN
+2026-06-27 | PBE | purchase | out | 6.0000 | 865.8800 | Payment to FOO MEE LAN
+2026-06-27 | PBE | purchase | out | 3.2000 | 862.6800 | Payment to SUMMER DESSERT
+2026-06-27 | PBE | purchase | out | 2.0000 | 860.6800 | Payment to ALIBABA GARDEN SEAFOOD (C081156
+2026-06-27 | PBE | purchase | out | 6.5000 | 854.1800 | Payment to OI WAH MENG
+2026-06-28 | PBE | purchase | out | 45.1000 | 809.0800 | Payment to JMI CAFE SDN. BHD.
+2026-06-28 | PBE | purchase | out | 2.2000 | 806.8800 | Payment to sin hong restaurant
+2026-06-28 | PBE | purchase | out | 8.0000 | 798.8800 | Payment to WAI KEEN
+2026-06-29 | PBE | purchase | out | 8.3000 | 790.5800 | Payment to 99 Speedmart
+2026-06-29 | PBE | purchase | out | 7.0000 | 783.5800 | Payment to ONG CHENG HUA
+2026-06-29 | PBE | transfer | out | 100.0000 | 683.5800 | To account (pending match)
+2026-06-30 | PBE | purchase | out | 4.5000 | 679.0800 | Payment to KHATIZA IKHLAS
+2026-06-30 | PBE | purchase | out | 67.8000 | 611.2800 | Payment to IDEA BEAR ENTERPRISE
+2026-06-30 | PBE | purchase | out | 23.3000 | 587.9800 | Payment to SOFT SOYA CAFE
+2026-06-30 | PBE | purchase | out | 6.5000 | 581.4800 | Payment to LIEW YANG KEAN
+2026-07-01 | PBE | salary | in | 64.0000 | 645.4800 | Additional salary Jul 2026
+2026-07-01 | PBE | salary | in | 2705.3500 | 3350.8300 | Salary
+2026-07-02 | PBE | purchase | out | 7.9900 | 3342.8400 | Payment to 
+2026-07-03 | PBE | purchase | out | 7.9900 | 3334.8500 | Payment to 
+2026-07-03 | PBE | rental | out | 429.7000 | 2905.1500 | Rental Jul 2026
+2026-07-04 | PBE | fd_placement | out | 2000.0000 | 905.1500 | FD placement
+2026-07-04 | PBE | transfer | in | 3000.0000 | 3905.1500 | From account (pending match)
+2026-07-04 | PBE | fd_placement | out | 2000.0000 | 1905.1500 | FD placement
+2026-07-04 | PBE | purchase | out | 5.5000 | 1899.6500 | Payment to TAN CHING LEAN
+2026-07-04 | PBE | purchase | out | 7.0000 | 1892.6500 | Payment to LIM HOW KHIAM
+2026-07-05 | PBE | purchase | out | 10.7000 | 1881.9500 | Payment to 99 Speedmart
+2026-07-05 | PBE | purchase | out | 6.0000 | 1875.9500 | Payment to SAE LEE NAJU
+2026-07-05 | PBE | purchase | out | 4.0000 | 1871.9500 | Payment to TAN JIT PAY
+2026-07-06 | PBE | purchase | out | 7.0000 | 1864.9500 | Payment to MYAT MYAT MAW
+2026-07-07 | PBE | purchase | out | 6.0000 | 1858.9500 | Payment to SAE LEE NAJU
+2026-07-08 | PBE | purchase | out | 8.2500 | 1850.7000 | Payment to GTB - QR POS SMART-ACC SO891266
+2026-07-08 | PBE | transfer | out | 100.0000 | 1750.7000 | To account (pending match)
+2026-07-10 | PBE | ptptn | out | 121.7000 | 1629.0000 | PTPTN payment
+2026-07-11 | PBE | purchase | out | 4.3000 | 1624.7000 | Payment to GTB - QR POS SMART-ACC SO601097
+2026-07-11 | PBE | purchase | out | 120.0000 | 1504.7000 | Payment to CAR REPAIR
+2026-07-12 | PBE | purchase | out | 7.9900 | 1496.7100 | Payment to 
+2026-07-13 | PBE | purchase | out | 2.4000 | 1494.3100 | Payment to ALIBABA GARDEN SEAFOOD (C764714
+2026-07-13 | PBE | purchase | out | 350.0000 | 1144.3100 | Payment to CAR REPAIR
+2026-07-13 | PBE | purchase | out | 6.5000 | 1137.8100 | Payment to HO CHIA YEONG
+2026-07-13 | PBE | purchase | out | 6.0000 | 1131.8100 | Payment to SAE LEE NAJU
+2026-07-14 | PBE | purchase | out | 7.9900 | 1123.8200 | Payment to 
+2026-07-14 | PBE | purchase | out | 7.0000 | 1116.8200 | Payment to ONG CHENG HUA
+2026-07-14 | PBE | purchase | out | 4.0000 | 1112.8200 | Payment to TAN JIT PAY
+2026-07-15 | PBE | purchase | out | 6.5000 | 1106.3200 | Payment to HO CHIA YEONG
+2026-07-15 | PBE | transfer | out | 100.0000 | 1006.3200 | To account (pending match)
+2026-07-17 | PBE | purchase | out | 47.0000 | 959.3200 | Payment to PASARAYA LONGWAN (P) SDN.408908
+2026-07-17 | PBE | telco | out | 40.0000 | 919.3200 | Mobile top up
+2026-07-17 | PBE | purchase | out | 170.0000 | 749.3200 | Payment to CAR REPAIR
+2026-07-17 | PBE | transfer | out | 50.0000 | 699.3200 | To account (pending match)
+2026-07-20 | PBE | purchase | out | 7.0000 | 692.3200 | Payment to ANG SIEW LEAN
+2026-07-20 | PBE | UNCLASSIFIED | out | 20.0000 | 672.3200 | To OOI CHIN PING - account pending
+2026-07-20 | PBE | purchase | out | 10.0000 | 662.3200 | Payment to 2607200820130040
+2026-07-20 | PBE | purchase | out | 6.0000 | 656.3200 | Payment to SAE LEE NAJU
+2026-07-21 | PBE | purchase | out | 4.0000 | 652.3200 | Payment to TAN JIT PAY
+2026-07-22 | PBE | purchase | out | 5.6000 | 646.7200 | Payment to 99 Speedmart
+2026-07-22 | PBE | purchase | out | 7.9900 | 638.7300 | Payment to 
+2026-07-22 | PBE | purchase | out | 8.9000 | 629.8300 | Payment to SOFT SOYA CAFE
+2026-07-22 | PBE | purchase | out | 7.0000 | 622.8300 | Payment to ONG CHENG HUA
+2026-07-23 | PBE | purchase | out | 7.0000 | 615.8300 | Payment to THIHA OO
+2026-07-23 | PBE | purchase | out | 2.4000 | 613.4300 | Payment to ALIBABA GARDEN SEAFOOD (C684213
+2026-07-23 | PBE | purchase | out | 1.5000 | 611.9300 | Payment to JAYAMAS SUPERSTORE SDN BH820975
+2026-07-23 | PBE | purchase | out | 7.0000 | 604.9300 | Payment to Leong kopitiam
+2026-07-23 | PBE | purchase | out | 10.0000 | 594.9300 | Payment to 2607230824120590
+2026-07-23 | PBE | purchase | out | 3.7000 | 591.2300 | Payment to TAN JIT PAY
+2026-07-23 | PBE | transfer | out | 50.0000 | 541.2300 | To account (pending match)
+2026-07-24 | PBE | purchase | out | 5.5000 | 535.7300 | Payment to TAN CHING LEAN
+2026-07-24 | PBE | purchase | out | 3.0000 | 532.7300 | Payment to ONG BEE PHONG
+2026-07-24 | PBE | purchase | out | 6.0000 | 526.7300 | Payment to TAN CHEE KEONG
+2026-07-24 | PBE | telco | out | 10.0000 | 516.7300 | Mobile top up
+2026-07-25 | PBE | purchase | out | 30.0000 | 486.7300 | Payment to HARBOR HAIR STUDIO       HARBOR HAIR STUDIO
+2026-07-26 | PBE | purchase | out | 8.0000 | 478.7300 | Payment to CHONG SUNG FU
+2026-07-26 | PBE | purchase | out | 12.4000 | 466.3300 | Payment to SUMMER DESSERT
+2026-07-26 | PBE | purchase | out | 2.4000 | 463.9300 | Payment to ALIBABA GARDEN SEAFOOD (C109662
+2026-07-26 | PBE | purchase | out | 63.0000 | 400.9300 | Payment to CORAL
+2026-07-27 | PBE | purchase | out | 6.0000 | 394.9300 | Payment to SAE LEE NAJU
+2026-07-28 | PBE | purchase | out | 6.0000 | 388.9300 | Payment to TAN CHEE KEONG
+2026-07-29 | PBE | purchase | out | 7.0000 | 381.9300 | Payment to TAN CHEE KEONG
+2026-07-29 | PBE | purchase | out | 7.0000 | 374.9300 | Payment to LIM LAY PENG
+2026-07-30 | PBE | purchase | out | 1.5000 | 373.4300 | Payment to JAYAMAS SUPERSTORE SDN BH508554
+2026-07-30 | PBE | purchase | out | 9.9000 | 363.5300 | Payment to GAN CHIN HOO
+2026-07-30 | PBE | purchase | out | 6.0000 | 357.5300 | Payment to sin hong restaurant
+2026-07-31 | PBE | purchase | out | 7.0000 | 350.5300 | Payment to TAN CHEE KEONG
+2026-07-31 | PBE | purchase | out | 7.0000 | 343.5300 | Payment to LIM LAY PENG
+2026-07-31 | PBE | purchase | out | 6.0000 | 337.5300 | Payment to sin hong restaurant
+2026-07-31 | PBE | transfer | out | 50.0000 | 287.5300 | To account (pending match)
+2026-08-01 | PBE | purchase | out | 5.5000 | 282.0300 | Payment to TAN CHING LEAN
+2026-08-01 | PBE | purchase | out | 10.9000 | 271.1300 | Payment to LEON WEI JUN
+2026-08-02 | PBE | purchase | out | 63.0000 | 208.1300 | Payment to CORAL
+2026-08-02 | PBE | purchase | out | 6.5000 | 201.6300 | Payment to HO CHIA YEONG
+2026-08-02 | PBE | telco | out | 30.0000 | 171.6300 | Mobile top up
+2026-08-03 | PBE | purchase | out | 12.0000 | 159.6300 | Payment to 
+2026-08-03 | PBE | transfer | out | 50.0000 | 109.6300 | To TNG eWallet
+2026-08-04 | PBE | transfer | in | 500.0000 | 609.6300 | From account (pending match)
+2026-08-04 | PBE | rental | out | 430.1000 | 179.5300 | Rental Aug 2026
+2026-08-04 | PBE | purchase | out | 8.0000 | 171.5300 | Payment to PHUA YAO HUA
+2026-08-04 | PBE | purchase | out | 7.0000 | 164.5300 | Payment to NG SHI SHYUAN
+2026-08-04 | PBE | purchase | out | 6.0000 | 158.5300 | Payment to SAE LEE NAJU
+2026-08-05 | PBE | purchase | out | 8.0000 | 150.5300 | Payment to AUNG SAN PHYO
+2026-08-05 | PBE | purchase | out | 6.5000 | 144.0300 | Payment to RESTAURANT BAN CHUAN
+2026-08-05 | PBE | transfer | out | 50.0000 | 94.0300 | To account (pending match)
+2026-08-06 | PBE | purchase | out | 10.9000 | 83.1300 | Payment to LEON WEI JUN
+2026-08-06 | PBE | purchase | out | 7.0000 | 76.1300 | Payment to Sri Manis Nasi Campur
+2026-08-07 | PBE | purchase | out | 7.0000 | 69.1300 | Payment to NG SHI SHYUAN
+2026-08-07 | PBE | purchase | out | 4.0000 | 65.1300 | Payment to TAN JIT PAY
+2026-08-08 | PBE | purchase | out | 7.4000 | 57.7300 | Payment to GTB - QR POS SMART-ACC SO203181
+2026-08-09 | PBE | purchase | out | 10.5000 | 47.2300 | Payment to TANG YUAN DESSERT
+2026-08-09 | PBE | purchase | out | 8.0000 | 39.2300 | Payment to CHONG SUNG FU
+2026-08-09 | PBE | transfer | in | 300.0000 | 339.2300 | From account (pending match)
+2026-08-09 | PBE | purchase | out | 53.1500 | 286.0800 | Payment to SANMIC NETWORK CONSULTANC961784
+2026-08-10 | PBE | purchase | out | 5.6000 | 280.4800 | Payment to 99 Speedmart
+2026-08-10 | PBE | purchase | out | 7.0000 | 273.4800 | Payment to CHEE THAI KIAN
+2026-08-10 | PBE | purchase | out | 7.0000 | 266.4800 | Payment to CING LAM NIANG
+2026-08-10 | PBE | purchase | out | 7.0000 | 259.4800 | Payment to LIM HOW KHIAM
+2026-08-10 | PBE | ptptn | out | 121.7000 | 137.7800 | PTPTN payment
+2026-08-11 | PBE | purchase | out | 15.0000 | 122.7800 | Payment to WONDERLAND AQUATIC
+2026-08-11 | PBE | purchase | out | 4.2000 | 118.5800 | Payment to ONG BEE PHONG
+2026-08-11 | PBE | purchase | out | 10.9000 | 107.6800 | Payment to LEON WEI JUN
+2026-08-11 | PBE | purchase | out | 3.7000 | 103.9800 | Payment to TAN JIT PAY
+2026-08-12 | PBE | purchase | out | 6.9900 | 96.9900 | Payment to 
+2026-08-12 | PBE | purchase | out | 5.0000 | 91.9900 | Payment to MOHD SHARIZAL BIN CHE AM
+2026-08-12 | PBE | purchase | out | 6.0000 | 85.9900 | Payment to SAE LEE NAJU
+2026-08-13 | PBE | purchase | out | 7.0000 | 78.9900 | Payment to THIHA OO
+2026-08-13 | PBE | purchase | out | 4.0000 | 74.9900 | Payment to TAN JIT PAY
+2026-08-14 | PBE | transfer | out | 50.0000 | 24.9900 | To account (pending match)
+2026-08-26 | PBE | UNCLASSIFIED | in | 20.0000 | 44.9900 | From OOI CHIN PING - account pending
+2026-09-17 | PBE | purchase | out | 8.0000 | 36.9900 | Payment to AUNG SAN PHYO
+2026-09-20 | PBE | transfer | in | 50.0000 | 86.9900 | From account (pending match)
+2026-09-20 | PBE | transfer | out | 50.0000 | 36.9900 | To account (pending match)
+2026-09-21 | PBE | ptptn | in | 121.7000 | 158.6900 | PTPTN payment
+2026-09-26 | PBE | ptptn | out | 121.7000 | 36.9900 | To HLB
+2026-10-06 | PBE | purchase | out | 6.5000 | 30.4900 | Payment to LIM HOW KHIAM
+2026-10-20 | PBE | purchase | out | 3.5000 | 26.9900 | Payment to MD SHAIFUL ISLAM
+2026-10-23 | PBE | purchase | out | 4.0000 | 22.9900 | Payment to CHIN WOEI JIAN
+2026-11-01 | PBE | transfer | in | 88.9100 | 111.9000 | From HLB
+2026-11-01 | PBE | transfer | out | 91.9000 | 20.0000 | To PBE Mastercard
+2026-11-03 | PBE | transfer | in | 2000.0000 | 2020.0000 | From HLB
+2026-11-03 | PBE | fd_placement | out | 2000.0000 | 20.0000 | FD placement - HLB
+2026-11-04 | PBE | purchase | out | 8.0000 | 12.0000 | Bank/card fee
+2026-09-01 | HLB | purchase | out | 6.4000 | 3966.4100 | Payment to SUMMER DESSERT
+2026-09-02 | HLB | purchase | out | 6.0000 | 3960.4100 | Payment to SAELEENAJU
+2026-09-02 | HLB | rental | out | 413.6000 | 3546.8100 | Rental Sep 2026
+2026-09-02 | HLB | purchase | out | 5.5000 | 3541.3100 | Payment to YAO91ENTERPRISE
+2026-09-02 | HLB | fd_placement | out | 2500.0000 | 1041.3100 | FD placement - MBB
+2026-09-03 | HLB | transfer | out | 50.0000 | 991.3100 | To account (pending match)
+2026-09-03 | HLB | purchase | out | 10.9000 | 980.4100 | Payment to LEONWEIJUN
+2026-09-04 | HLB | purchase | out | 7.7000 | 972.7100 | Payment to TANJITPAY
+2026-09-04 | HLB | purchase | out | 10.0000 | 962.7100 | Payment to LAICHOWHAR
+2026-09-05 | HLB | purchase | out | 5.5000 | 957.2100 | Payment to MOHD SHARIZAL BIN CHE AMA
+2026-09-05 | HLB | purchase | out | 3.4000 | 953.8100 | Payment to BLISSFUL BITES BAKERY
+2026-09-05 | HLB | purchase | out | 1.5000 | 952.3100 | Payment to HOCHIAYEONG
+2026-09-06 | HLB | purchase | out | 6.5000 | 945.8100 | Payment to HOCHIAYEONG
+2026-09-06 | HLB | purchase | out | 3.0000 | 942.8100 | Payment to ONGBEEPHONG
+2026-09-07 | HLB | purchase | out | 9.5600 | 933.2500 | Payment to LBH0000Order
+2026-09-08 | HLB | purchase | out | 5.8000 | 927.4500 | Payment to TANYIWEI
+2026-09-08 | HLB | purchase | out | 6.0000 | 921.4500 | Payment to NASILEMAKAUNTYDANAM
+2026-09-09 | HLB | purchase | out | 6.5000 | 914.9500 | Payment to LIMHOWKHIAM
+2026-09-09 | HLB | purchase | out | 2.0000 | 912.9500 | Payment to ALIBABAGARDENSEAFOOD(CHON
+2026-09-09 | HLB | purchase | out | 6.0000 | 906.9500 | Payment to NUN DESSERT ENTERPRISE
+2026-09-10 | HLB | purchase | out | 7.0000 | 899.9500 | Payment to LIMHOWKHIAM
+2026-09-10 | HLB | purchase | out | 10.9000 | 889.0500 | Payment to LEONWEIJUN
+2026-09-11 | HLB | purchase | out | 4.6000 | 884.4500 | Payment to SIN HONG RESTAURANT
+2026-09-11 | HLB | purchase | out | 10.0000 | 874.4500 | Payment to LAICHOWHAR
+2026-09-14 | HLB | purchase | out | 4.6000 | 869.8500 | Payment to SIN HONG RESTAURANT
+2026-09-14 | HLB | purchase | out | 38.9900 | 830.8600 | Payment to merchant (pending name)
+2026-09-14 | HLB | purchase | out | 0.1000 | 830.7600 | Payment to SIN HONG RESTAURANT
+2026-09-15 | HLB | purchase | out | 4.6000 | 826.1600 | Payment to SIN HONG RESTAURANT
+2026-09-15 | HLB | purchase | out | 3.0000 | 823.1600 | Payment to ONGBEEPHONG
+2026-09-15 | HLB | purchase | out | 5.0000 | 818.1600 | Payment to mohdsharizalbinCheama
+2026-09-16 | HLB | purchase | out | 2.9000 | 815.2600 | Payment to TANYIWEI
+2026-09-16 | HLB | purchase | out | 9.0000 | 806.2600 | Payment to KEEHANTEONG
+2026-09-16 | HLB | purchase | out | 6.5000 | 799.7600 | Payment to SUMMER DESSERT
+2026-09-16 | HLB | purchase | out | 14.0000 | 785.7600 | Payment to NGSHISHYUAN
+2026-09-17 | HLB | purchase | out | 6.0000 | 779.7600 | Payment to LUM YEW CHEONG
+2026-09-18 | HLB | purchase | out | 6.0000 | 773.7600 | Payment to FOOMEELAN
+2026-09-18 | HLB | ptptn | out | 1.0000 | 772.7600 | PTPTN payment
+2026-09-18 | HLB | ptptn | out | 121.7000 | 651.0600 | PTPTN payment
+2026-09-18 | HLB | purchase | out | 7.0000 | 644.0600 | Payment to NGSHISHYUAN
+2026-09-19 | HLB | purchase | out | 4.6000 | 639.4600 | Payment to SIN HONG RESTAURANT
+2026-09-20 | HLB | purchase | out | 170.0000 | 469.4600 | Payment to LIMHAURJYE
+2026-09-21 | HLB | transfer | out | 50.0000 | 419.4600 | To account (pending match)
+2026-09-21 | HLB | purchase | out | 4.2000 | 415.2600 | Payment to ONGBEEPHONG
+2026-09-22 | HLB | ptptn | out | 121.7000 | 293.5600 | PTPTN payment
+2026-09-22 | HLB | transfer | out | 50.0000 | 243.5600 | To account (pending match)
+2026-09-22 | HLB | purchase | out | 6.6500 | 236.9100 | Payment to PELITA CHAI LENG PARK
+2026-09-22 | HLB | ptptn | out | 1.0000 | 235.9100 | PTPTN payment
+2026-09-23 | HLB | purchase | out | 6.5000 | 229.4100 | Payment to LIMHOWKHIAM
+2026-09-23 | HLB | purchase | out | 9.0000 | 220.4100 | Payment to KEEHANTEONG
+2026-09-23 | HLB | purchase | out | 6.5000 | 213.9100 | Payment to CENCAMLI
+2026-09-24 | HLB | purchase | out | 4.6000 | 209.3100 | Payment to SIN HONG RESTAURANT
+2026-09-24 | HLB | purchase | out | 7.0000 | 202.3100 | Payment to NGSHISHYUAN
+2026-09-25 | HLB | purchase | out | 7.0000 | 195.3100 | Payment to ONGCHENGHUA
+2026-09-25 | HLB | purchase | out | 30.0000 | 165.3100 | Payment to LAICHOWHAR
+2026-09-26 | HLB | purchase | out | 4.6000 | 160.7100 | Payment to SIN HONG RESTAURANT
+2026-09-26 | HLB | purchase | out | 200.0000 | -39.2900 | Payment to LIMHAURJYE
+2026-09-28 | HLB | ptptn | in | 121.7000 | 82.4100 | PTPTN payment
+2026-09-29 | HLB | purchase | out | 15.0000 | 67.4100 | Payment to LUM YEW CHEONG
+2026-09-29 | HLB | purchase | out | 27.6500 | 39.7600 | Payment to merchant (pending name)
+2026-09-30 | HLB | purchase | out | 7.0000 | 32.7600 | Payment to LIMHOWKHIAM
+2026-09-30 | HLB | purchase | out | 7.0000 | 25.7600 | Payment to NGSHISHYUAN
+2026-09-30 | HLB | salary | in | 3651.4400 | 3677.2000 | Salary
+2026-09-30 | HLB | purchase | out | 6.5000 | 3670.7000 | Payment to LIMHOWKHIAM
+2026-10-01 | HLB | purchase | out | 5.6000 | 3665.1000 | Payment to 99 SPEEDMART
+2026-10-01 | HLB | purchase | out | 10.9000 | 3654.2000 | Payment to LEONWEIJUN
+2026-10-01 | HLB | purchase | out | 6.0000 | 3648.2000 | Payment to FOOMEELAN
+2026-10-01 | HLB | purchase | out | 2.3000 | 3645.9000 | Payment to SIN HONG RESTAURANT
+2026-10-02 | HLB | transfer | out | 50.0000 | 3595.9000 | To account (pending match)
+2026-10-02 | HLB | purchase | out | 9.0000 | 3586.9000 | Payment to CHEWCHINNGI
+2026-10-02 | HLB | purchase | out | 3.5000 | 3583.4000 | Payment to ISLAMMDSHAIFUL
+2026-10-02 | HLB | ptptn | out | 121.7000 | 3461.7000 | PTPTN payment
+2026-10-02 | HLB | purchase | out | 7.0000 | 3454.7000 | Payment to ONGCHENGHUA
+2026-10-03 | HLB | rental | out | 437.5000 | 3017.2000 | Rental Oct 2026
+2026-10-04 | HLB | purchase | out | 9.0000 | 3008.2000 | Payment to KEEHANTEONG
+2026-10-04 | HLB | purchase | out | 47.5000 | 2960.7000 | Payment to MACALLUMOCEANENTERPRISE
+2026-10-04 | HLB | transfer | out | 2000.0000 | 960.7000 | To MBB
+2026-10-05 | HLB | purchase | out | 9.9000 | 950.8000 | Payment to LEONWEIJUN
+2026-10-05 | HLB | purchase | out | 3.7000 | 947.1000 | Payment to SIN HONG RESTAURANT
+2026-10-06 | HLB | purchase | out | 2.4000 | 944.7000 | Payment to ALIBABAGARDENSEAFOOD(CHON
+2026-10-06 | HLB | purchase | out | 7.0000 | 937.7000 | Payment to THIHAOO
+2026-10-06 | HLB | purchase | out | 6.0000 | 931.7000 | Payment to SALAEMAEHANISAH
+2026-10-07 | HLB | purchase | out | 7.0000 | 924.7000 | Payment to NGSHISHYUAN
+2026-10-08 | HLB | purchase | out | 7.9900 | 916.7100 | Payment to merchant (pending name)
+2026-10-08 | HLB | purchase | out | 6.5000 | 910.2100 | Payment to NUN DESSERT ENTERPRISE
+2026-10-08 | HLB | purchase | out | 2.3000 | 907.9100 | Payment to SIN HONG RESTAURANT
+2026-10-09 | HLB | purchase | out | 6.5000 | 901.4100 | Payment to LIMHOWKHIAM
+2026-10-09 | HLB | purchase | out | 7.0000 | 894.4100 | Payment to ONGCHENGHUA
+2026-10-10 | HLB | purchase | out | 160.2000 | 734.2100 | Payment to TANTECKBOO
+2026-10-11 | HLB | transfer | out | 50.0000 | 684.2100 | To account (pending match)
+2026-10-11 | HLB | purchase | out | 29.0000 | 655.2100 | Payment to MACALLUMOCEANENTERPRISE
+2026-10-12 | HLB | purchase | out | 5.3500 | 649.8600 | Payment to 99 SPEEDMART
+2026-10-12 | HLB | purchase | out | 12.6000 | 637.2600 | Payment to KHORCHINGLEE
+2026-10-12 | HLB | purchase | out | 6.5000 | 630.7600 | Payment to LIMHOWKHIAM
+2026-10-13 | HLB | purchase | out | 41.0500 | 589.7100 | Payment to merchant (pending name)
+2026-10-13 | HLB | purchase | out | 6.0000 | 583.7100 | Payment to SIN HONG RESTAURANT
+2026-10-15 | HLB | purchase | out | 7.0000 | 576.7100 | Payment to THIHAOO
+2026-10-15 | HLB | purchase | out | 2.5000 | 574.2100 | Payment to CHINWOEIJIAN
+2026-10-16 | HLB | transfer | out | 50.0000 | 524.2100 | To account (pending match)
+2026-10-17 | HLB | purchase | out | 2.3000 | 521.9100 | Payment to JimatRayaTP
+2026-10-17 | HLB | purchase | out | 60.0000 | 461.9100 | Payment to LIMHAURJYE
+2026-10-18 | HLB | purchase | out | 42.5500 | 419.3600 | Payment to DASEO - QUEENSBAY MALL
+2026-10-19 | HLB | purchase | out | 1.0000 | 418.3600 | Payment to 99 SPEEDMART
+2026-10-19 | HLB | purchase | out | 9.9900 | 408.3700 | Payment to merchant (pending name)
+2026-10-19 | HLB | purchase | out | 3.0000 | 405.3700 | Payment to CHINWOEIJIAN
+2026-10-19 | HLB | purchase | out | 5.3000 | 400.0700 | Payment to SIN HONG RESTAURANT
+2026-10-20 | HLB | purchase | out | 10.0000 | 390.0700 | Payment to LEEKHENGSENG
+2026-10-20 | HLB | purchase | out | 7.0000 | 383.0700 | Payment to NGSHISHYUAN
+2026-10-20 | HLB | purchase | out | 3.7000 | 379.3700 | Payment to TANJITPAY
+2026-10-21 | HLB | purchase | out | 2.8500 | 376.5200 | Payment to 99 SPEEDMART
+2026-10-21 | HLB | purchase | out | 1.6000 | 374.9200 | Payment to 99 SPEEDMART
+2026-10-21 | HLB | purchase | out | 11.6000 | 363.3200 | Payment to IKATTEPIINDERAWASIH
+2026-10-21 | HLB | purchase | out | 4.6000 | 358.7200 | Payment to SIN HONG RESTAURANT
+2026-10-22 | HLB | purchase | out | 31.4000 | 327.3200 | Payment to merchant (pending name)
+2026-10-22 | HLB | purchase | out | 4.0000 | 323.3200 | Payment to TANJITPAY
+2026-10-23 | HLB | purchase | out | 9.0000 | 314.3200 | Payment to KEEHANTEONG
+2026-10-23 | HLB | purchase | out | 9.0000 | 305.3200 | Payment to KEEHANTEONG
+2026-10-23 | HLB | purchase | out | 7.0000 | 298.3200 | Payment to ONGCHENGHUA
+2026-10-24 | HLB | purchase | out | 7.2000 | 291.1200 | Payment to SIVAGANESA/LMUTHUSAMYN
+2026-10-24 | HLB | transfer | out | 50.0000 | 241.1200 | To account (pending match)
+2026-10-26 | HLB | transfer | out | 100.0000 | 141.1200 | To account (pending match)
+2026-10-26 | HLB | purchase | out | 6.5000 | 134.6200 | Payment to NUN DESSERT ENTERPRISE
+2026-10-27 | HLB | purchase | out | 5.0000 | 129.6200 | Payment to CHINWOEIJIAN
+2026-10-27 | HLB | purchase | out | 3.7000 | 125.9200 | Payment to TANJITPAY
+2026-10-28 | HLB | purchase | out | 6.0000 | 119.9200 | Payment to FOOMEELAN
+2026-10-28 | HLB | purchase | out | 7.0000 | 112.9200 | Payment to LIMPOHSEE
+2026-10-28 | HLB | purchase | out | 4.6000 | 108.3200 | Payment to SIN HONG RESTAURANT
+2026-10-29 | HLB | salary | in | 3631.7500 | 3740.0700 | Salary
+2026-10-29 | HLB | purchase | out | 4.0000 | 3736.0700 | Payment to CHINWOEIJIAN
+2026-10-29 | HLB | purchase | out | 4.0000 | 3732.0700 | Payment to TANJITPAY
+2026-10-30 | HLB | purchase | out | 14.4000 | 3717.6700 | Payment to LEONWEIJUN
+2026-10-30 | HLB | purchase | out | 6.5000 | 3711.1700 | Payment to LIMHOWKHIAM
+2026-10-31 | HLB | purchase | out | 6.5000 | 3704.6700 | Payment to OIWAHMENG
+2026-10-31 | HLB | purchase | out | 7.0000 | 3697.6700 | Payment to HOCHIAYEONG
+2026-11-01 | HLB | purchase | out | 38.0000 | 3659.6700 | Payment to MACALLUMOCEANENTERPRISE
+2026-11-01 | HLB | transfer | out | 88.9100 | 3570.7600 | To PBE
+2026-11-01 | HLB | purchase | out | 3.7000 | 3567.0600 | Payment to TANJITPAY
+2026-11-01 | HLB | purchase | out | 6.0000 | 3561.0600 | Payment to SAELEENAJU
+2026-11-02 | HLB | purchase | out | 9.0000 | 3552.0600 | Payment to KEEHANTEONG
+2026-11-02 | HLB | purchase | out | 7.0000 | 3545.0600 | Payment to LIMPOHSEE
+2026-11-02 | HLB | ptptn | out | 121.7000 | 3423.3600 | PTPTN payment
+2026-11-02 | HLB | purchase | out | 4.6000 | 3418.7600 | Payment to SIN HONG RESTAURANT
+2026-11-03 | HLB | rental | out | 432.4000 | 2986.3600 | Rental Nov 2026
+2026-11-03 | HLB | purchase | out | 9.9900 | 2976.3700 | Payment to merchant (pending name)
+2026-11-03 | HLB | purchase | out | 4.0000 | 2972.3700 | Payment to CHINWOEIJIAN
+2026-11-03 | HLB | purchase | out | 7.0000 | 2965.3700 | Payment to ONGCHENGHUA
+2026-11-03 | HLB | transfer | out | 2000.0000 | 965.3700 | To PBE
+2026-11-04 | HLB | purchase | out | 7.0000 | 958.3700 | Payment to LIMPOHSEE
+2026-11-04 | HLB | purchase | out | 3.5000 | 954.8700 | Payment to MD SHAIFUL ISLAM
+2026-11-04 | HLB | purchase | out | 3.7000 | 951.1700 | Payment to SIN HONG RESTAURANT
+2026-11-05 | HLB | purchase | out | 5.7500 | 945.4200 | Payment to 99 SPEEDMART
+2026-11-05 | HLB | purchase | out | 10.9000 | 934.5200 | Payment to LEONWEIJUN
+2026-11-05 | HLB | purchase | out | 3.7000 | 930.8200 | Payment to TANJITPAY
+2026-11-06 | HLB | purchase | out | 7.9900 | 922.8300 | Payment to merchant (pending name)
+2026-11-06 | HLB | purchase | out | 5.0000 | 917.8300 | Payment to CHINWOEIJIAN
+2026-11-07 | HLB | purchase | out | 3.9000 | 913.9300 | Payment to MIX - ICON CITY
+2026-11-07 | HLB | transfer | out | 50.0000 | 863.9300 | To account (pending match)
+2026-11-09 | HLB | purchase | out | 30.0000 | 833.9300 | Payment to HARBOR HAIR STUDIO
+2026-11-10 | HLB | purchase | out | 3.7000 | 830.2300 | Payment to TANJITPAY
+2026-11-11 | HLB | purchase | out | 3.5000 | 826.7300 | Payment to CHINWOEIJIAN
+2026-11-11 | HLB | purchase | out | 28.4900 | 798.2400 | Payment to merchant (pending name)
+2026-11-11 | HLB | purchase | out | 7.0000 | 791.2400 | Payment to LIMHOWKHIAM
+2026-11-12 | HLB | purchase | out | 6.0000 | 785.2400 | Payment to MOHD SHARIZAL BIN CHE AMA
+2026-11-12 | HLB | purchase | out | 2.3000 | 782.9400 | Payment to SIN HONG RESTAURANT
+2026-11-13 | HLB | purchase | out | 3.5000 | 779.4400 | Payment to MD SHAIFUL ISLAM
+2026-11-13 | HLB | purchase | out | 7.0000 | 772.4400 | Payment to NGSHISHYUAN
+2026-11-13 | HLB | purchase | out | 6.5000 | 765.9400 | Payment to LIMHOWKHIAM
+2026-11-14 | HLB | purchase | out | 2.0000 | 763.9400 | Payment to SUMMERICEHOUSE
+2026-11-14 | HLB | transfer | out | 100.0000 | 663.9400 | To account (pending match)
+2026-11-16 | HLB | purchase | out | 10.9000 | 653.0400 | Payment to LEONWEIJUN
+2026-11-16 | HLB | purchase | out | 7.0000 | 646.0400 | Payment to LIMHOWKHIAM
+2026-11-17 | HLB | purchase | out | 9.0000 | 637.0400 | Payment to KEEHANTEONG
+2026-11-17 | HLB | purchase | out | 3.7000 | 633.3400 | Payment to TANJITPAY
+2026-11-18 | HLB | purchase | out | 33.8000 | 599.5400 | Payment to 99 SPEEDMART
+2026-11-18 | HLB | purchase | out | 2.4000 | 597.1400 | Payment to SEA VIEW KOPITIAM
+2026-11-18 | HLB | purchase | out | 9.0000 | 588.1400 | Payment to DAMBOONKET
+2026-11-18 | HLB | purchase | out | 5.3000 | 582.8400 | Payment to SIN HONG RESTAURANT
+2026-11-19 | HLB | purchase | out | 8.0000 | 574.8400 | Payment to AUNGSANPHYO
+2026-11-19 | HLB | purchase | out | 7.0000 | 567.8400 | Payment to ONGCHENGHUA
+2026-11-20 | HLB | purchase | out | 8.0000 | 559.8400 | Payment to TANKAHCHUAN
+2026-11-20 | HLB | purchase | out | 3.5000 | 556.3400 | Payment to MD SHAIFUL ISLAM
+2026-11-20 | HLB | purchase | out | 6.0000 | 550.3400 | Payment to CHINWOEIJIAN
+2026-11-20 | HLB | purchase | out | 4.0000 | 546.3400 | Payment to TANJITPAY
+2025-11-02 | MBB | transfer | in | 500.0000 | 839.8600 | From PBE
+2025-11-02 | MBB | cc_payment | out | 541.8200 | 298.0400 | To MBB Amex
+2025-11-22 | MBB | transfer | in | 2000.0000 | 2298.0400 | From PBE
+2025-11-30 | MBB | interest | in | 0.0400 | 2298.0800 | Interest
+2025-12-12 | MBB | cc_payment | out | 722.3100 | 1575.7700 | To MBB Amex
+2025-12-22 | MBB | cc_payment | out | 223.6500 | 1352.1200 | To MBB Amex
+2025-12-22 | MBB | transfer | in | 3000.0000 | 4352.1200 | From PBE
+2025-12-22 | MBB | transfer | out | 3000.0000 | 1352.1200 | To PBE
+2025-12-22 | MBB | purchase | out | 101.0000 | 1251.1200 | Payment to PAYMENT FR A/C | 8-FPX
+2025-12-23 | MBB | transfer | out | 1000.0000 | 251.1200 | To PBE
+2025-12-29 | MBB | cc_payment | out | 202.0000 | 49.1200 | To MBB Amex
+2025-12-31 | MBB | interest | in | 0.0600 | 49.1800 | Interest
+2026-01-04 | MBB | cc_payment | out | 19.1200 | 30.0600 | To MBB Amex
+2026-01-06 | MBB | transfer | in | 600.0000 | 630.0600 | From PBE
+2026-01-06 | MBB | cc_payment | out | 626.4600 | 3.6000 | To MBB Amex
+2026-02-03 | MBB | interest | in | 8.5700 | 12.1700 | Interest
+2026-02-03 | MBB | fd_withdrawal | in | 1000.0000 | 1012.1700 | FD principal received
+2026-02-05 | MBB | cc_payment | out | 83.6600 | 928.5100 | To MBB Amex
+2026-02-23 | MBB | interest | in | 17.1400 | 945.6500 | Interest
+2026-02-23 | MBB | fd_withdrawal | in | 2000.0000 | 2945.6500 | FD principal received
+2026-02-24 | MBB | transfer | out | 2000.0000 | 945.6500 | To PBE
+2026-02-28 | MBB | interest | in | 0.0400 | 945.6900 | Interest
+2026-03-01 | MBB | cc_payment | out | 6.5300 | 939.1600 | To MBB Amex
+2026-03-01 | MBB | transfer | in | 1000.0000 | 1939.1600 | From PBE
+2026-03-01 | MBB | cc_payment | out | 1883.4200 | 55.7400 | To MBB Visa
+2026-03-22 | MBB | interest | in | 16.7700 | 72.5100 | Interest
+2026-03-22 | MBB | interest | in | 16.7700 | 89.2800 | Interest
+2026-03-22 | MBB | fd_withdrawal | in | 2000.0000 | 2089.2800 | FD principal received
+2026-03-22 | MBB | fd_withdrawal | in | 2000.0000 | 4089.2800 | FD principal received
+2026-03-23 | MBB | interest | in | 8.3800 | 4097.6600 | Interest
+2026-03-23 | MBB | fd_withdrawal | in | 1000.0000 | 5097.6600 | FD principal received
+2026-03-26 | MBB | transfer | out | 3000.0000 | 2097.6600 | To PBE
+2026-03-27 | MBB | cc_payment | out | 129.1000 | 1968.5600 | To MBB Amex
+2026-03-27 | MBB | cc_payment | out | 25.0000 | 1943.5600 | To MBB Visa
+2026-03-27 | MBB | transfer | out | 1500.0000 | 443.5600 | To PBE
+2026-03-29 | MBB | purchase | out | 8.0000 | 435.5600 | Bank/card fee
+2026-03-31 | MBB | interest | in | 0.0300 | 435.5900 | Interest
+2026-04-03 | MBB | transfer | out | 200.0000 | 235.5900 | To PBE
+2026-04-30 | MBB | interest | in | 0.0100 | 235.6000 | Interest
+2026-05-03 | MBB | cc_payment | out | 16.0000 | 219.6000 | To MBB Visa
+2026-05-03 | MBB | transfer | in | 100.0000 | 319.6000 | From account (pending match)
+2026-05-03 | MBB | cc_payment | out | 281.3500 | 38.2500 | To MBB Amex
+2026-05-29 | MBB | transfer | in | 300.0000 | 338.2500 | From account (pending match)
+2026-05-29 | MBB | cc_payment | out | 295.4500 | 42.8000 | To MBB Amex
+2026-05-31 | MBB | interest | in | 0.0100 | 42.8100 | Interest
+2026-06-01 | MBB | interest | in | 17.1400 | 59.9500 | Interest
+2026-06-01 | MBB | fd_withdrawal | in | 2000.0000 | 2059.9500 | FD principal received
+2026-06-03 | MBB | transfer | out | 2000.0000 | 59.9500 | To account (pending match)
+2026-06-12 | MBB | transfer | in | 500.0000 | 559.9500 | From account (pending match)
+2026-06-12 | MBB | cc_payment | out | 486.3300 | 73.6200 | To MBB Visa
+2026-06-26 | MBB | interest | in | 17.1400 | 90.7600 | Interest
+2026-06-26 | MBB | fd_withdrawal | in | 2000.0000 | 2090.7600 | FD principal received
+2026-06-27 | MBB | interest | in | 17.1400 | 2107.9000 | Interest
+2026-06-27 | MBB | fd_withdrawal | in | 2000.0000 | 4107.9000 | FD principal received
+2026-06-30 | MBB | interest | in | 0.0300 | 4107.9300 | Interest
+2026-07-04 | MBB | transfer | out | 3000.0000 | 1107.9300 | To account (pending match)
+2026-07-04 | MBB | refund | in | 250.5400 | 1358.4700 | Card payment reversal
+2026-07-04 | MBB | cc_payment | out | 250.5400 | 1107.9300 | To MBB Visa
+2026-07-04 | MBB | cc_payment | out | 217.7500 | 890.1800 | To MBB Visa
+2026-07-04 | MBB | cc_payment | out | 41.4000 | 848.7800 | To MBB Amex
+2026-07-13 | MBB | cc_payment | out | 195.7900 | 652.9900 | To MBB Visa
+2026-07-13 | MBB | cc_payment | out | 48.0000 | 604.9900 | To MBB Amex
+2026-07-18 | MBB | interest | out | 0.0100 | 604.9800 | Interest
+2026-07-31 | MBB | interest | in | 0.0400 | 605.0200 | Interest
+2026-08-06 | MBB | cc_payment | out | 130.0900 | 474.9300 | To MBB Amex
+2026-08-06 | MBB | cc_payment | out | 76.7000 | 398.2300 | To MBB Visa
+2026-08-22 | MBB | cc_payment | out | 257.1900 | 141.0400 | To MBB Visa
+2026-08-22 | MBB | cc_payment | out | 115.4500 | 25.5900 | To MBB Amex
+2026-08-31 | MBB | interest | in | 0.0100 | 25.6000 | Interest
+2026-09-26 | MBB | cc_payment | out | 339.8300 | -314.2300 | To MBB Visa
+2026-09-26 | MBB | cc_payment | out | 309.2500 | -623.4800 | To MBB Amex
+2026-09-26 | MBB | fd_placement | out | 2000.0000 | -2623.4800 | FD placement - HLB
+2026-09-26 | MBB | interest | in | 53.6900 | -2569.7900 | Interest
+2026-09-26 | MBB | fd_withdrawal | in | 3000.0000 | 430.2100 | FD principal received
+2026-09-28 | MBB | transfer | in | 2500.0000 | 2930.2100 | From account (pending match)
+2026-09-30 | MBB | interest | in | 0.0100 | 2930.2200 | Interest
+2026-10-03 | MBB | cc_payment | out | 10.7000 | 2919.5200 | To MBB Visa
+2026-10-03 | MBB | cc_payment | out | 92.1000 | 2827.4200 | To MBB Amex
+2026-10-03 | MBB | fd_placement | out | 2000.0000 | 827.4200 | FD placement - HLB
+2026-10-04 | MBB | transfer | in | 2000.0000 | 2827.4200 | From account (pending match)
+2026-10-04 | MBB | fd_placement | out | 2000.0000 | 827.4200 | FD placement - HLB
+2026-10-18 | MBB | transfer | out | 450.0000 | 377.4200 | To account (pending match)
+2026-10-19 | MBB | transfer | in | 2000.0000 | 2377.4200 | From account (pending match)
+2026-10-19 | MBB | transfer | out | 2000.0000 | 377.4200 | To account (pending match)
+2026-10-26 | MBB | cc_payment | out | 180.4300 | 196.9900 | To MBB Amex
+2026-10-26 | MBB | transfer | in | 100.0000 | 296.9900 | From account (pending match)
+2026-10-26 | MBB | cc_payment | out | 248.1400 | 48.8500 | To MBB Visa
+2026-10-31 | MBB | interest | in | 0.0300 | 48.8800 | Interest
+2025-11-01 | TNG eWallet | transfer | in | 2.5000 | 2.5000 | From TNG GO+
+2025-11-01 | TNG eWallet | purchase | out | 2.5000 | 0.0000 | Payment to ELIAN
+2025-11-02 | TNG eWallet | transfer | in | 5.0000 | 5.0000 | From TNG GO+
+2025-11-02 | TNG eWallet | purchase | out | 5.0000 | 0.0000 | Payment to Maxis
+2025-11-02 | TNG eWallet | transfer | in | 30.0000 | 30.0000 | From TNG GO+
+2025-11-02 | TNG eWallet | purchase | out | 30.0000 | 0.0000 | Payment to SHELL JALAN HOOI SOO NIBONG TEBAL
+2025-11-03 | TNG eWallet | transfer | in | 12.3000 | 12.3000 | From TNG GO+
+2025-11-03 | TNG eWallet | purchase | out | 12.3000 | 0.0000 | Payment to SUBAIDAH HOLDING SDN. BHD
+2025-11-03 | TNG eWallet | transfer | in | 6.1500 | 6.1500 | From KHOR YING XIN
+2025-11-03 | TNG eWallet | transfer | in | 8.0000 | 14.1500 | From TNG GO+
+2025-11-03 | TNG eWallet | purchase | out | 8.0000 | 6.1500 | Payment to QSR STORES SDN BHD
+2025-11-03 | TNG eWallet | transfer | in | 17.1000 | 23.2500 | From TNG GO+
+2025-11-03 | TNG eWallet | purchase | out | 17.1000 | 6.1500 | Payment to LOTUS'S SEBERANG JAYA
+2025-11-03 | TNG eWallet | transfer | in | 9.1000 | 15.2500 | From TNG GO+
+2025-11-03 | TNG eWallet | purchase | out | 9.1000 | 6.1500 | Payment to MR DIY (H) SDN BHD
+2025-11-04 | TNG eWallet | transfer | in | 7.5000 | 13.6500 | From KHOR YING XIN
+2025-11-04 | TNG eWallet | transfer | out | 13.6500 | 0.0000 | To TNG GO+
+2025-11-04 | TNG eWallet | transfer | in | 16.0000 | 16.0000 | From TNG GO+
+2025-11-04 | TNG eWallet | purchase | out | 16.0000 | 0.0000 | Payment to Lean Gaik Hokkien Mee
+2025-11-05 | TNG eWallet | transfer | in | 4.0000 | 4.0000 | From TNG GO+
+2025-11-05 | TNG eWallet | purchase | out | 4.0000 | 0.0000 | Payment to SUBAIDAH HOLDING SDN. BHD
+2025-11-05 | TNG eWallet | transfer | in | 7.0000 | 7.0000 | From TNG GO+
+2025-11-05 | TNG eWallet | purchase | out | 7.0000 | 0.0000 | Payment to QSR STORES SDN BHD
+2025-11-05 | TNG eWallet | transfer | in | 8.7000 | 8.7000 | From TNG GO+
+2025-11-05 | TNG eWallet | transfer | out | 8.7000 | 0.0000 | To Fund Transfer
+2025-11-05 | TNG eWallet | transfer | in | 100.0000 | 100.0000 | TNG reload - source pending
+2025-11-05 | TNG eWallet | transfer | in | 100.0000 | 200.0000 | TNG reload - source pending
+2025-11-05 | TNG eWallet | transfer | out | 124.0100 | 75.9900 | To HOTEL
+2025-11-06 | TNG eWallet | transfer | out | 6.0000 | 69.9900 | To FOO MEE LAN
+2025-11-07 | TNG eWallet | purchase | out | 36.3500 | 33.6400 | Payment to DOMMAL FOOD SERVICES SDN. BHD.
+2025-11-07 | TNG eWallet | transfer | in | 7.5000 | 41.1400 | From CHENG SOO YEE
+2025-11-07 | TNG eWallet | transfer | out | 41.1400 | 0.0000 | To TNG GO+
+2025-11-07 | TNG eWallet | transfer | in | 10.9000 | 10.9000 | From KHOR YING XIN
+2025-11-07 | TNG eWallet | transfer | out | 10.9000 | 0.0000 | To TNG GO+
+2025-11-07 | TNG eWallet | transfer | in | 30.0000 | 30.0000 | From TNG GO+
+2025-11-07 | TNG eWallet | purchase | out | 30.0000 | 0.0000 | Payment to SHELL JALAN TENGGIRI SEBERANG JAYA
+2025-11-08 | TNG eWallet | transfer | in | 35.0000 | 35.0000 | From TNG GO+
+2025-11-08 | TNG eWallet | purchase | out | 35.0000 | 0.0000 | Payment to KRIANCO AUTO SUPPLIES SDN BHD
+2025-11-08 | TNG eWallet | transfer | in | 100.0000 | 100.0000 | TNG reload - source pending
+2025-11-08 | TNG eWallet | transfer | out | 100.0000 | 0.0000 | To TNG GO+
+2025-11-09 | TNG eWallet | transfer | in | 44.8500 | 44.8500 | From TNG GO+
+2025-11-09 | TNG eWallet | purchase | out | 44.8500 | 0.0000 | Payment to Jimat Raya Fresh Mart Sdn Bhd
+2025-11-10 | TNG eWallet | transfer | in | 7.2000 | 7.2000 | From TNG GO+
+2025-11-10 | TNG eWallet | purchase | out | 7.2000 | 0.0000 | Payment to NASI AYAM
+2025-11-10 | TNG eWallet | transfer | in | 11.2000 | 11.2000 | From TNG GO+
+2025-11-10 | TNG eWallet | purchase | out | 11.2000 | 0.0000 | Payment to LOTUS'S SEBERANG JAYA
+2025-11-11 | TNG eWallet | transfer | in | 3.0000 | 3.0000 | From TNG GO+
+2025-11-11 | TNG eWallet | transfer | out | 3.0000 | 0.0000 | To ROSNAH BINTI ABDUL WAHAB
+2025-11-11 | TNG eWallet | transfer | in | 3.5000 | 3.5000 | From TNG GO+
+2025-11-11 | TNG eWallet | purchase | out | 3.5000 | 0.0000 | Payment to TANG SEONG CHEA
+2025-11-11 | TNG eWallet | transfer | in | 30.0000 | 30.0000 | From TNG GO+
+2025-11-11 | TNG eWallet | purchase | out | 30.0000 | 0.0000 | Payment to SHELL JALAN TENGGIRI SEBERANG JAYA
+2025-11-11 | TNG eWallet | transfer | in | 100.0000 | 100.0000 | TNG reload - source pending
+2025-11-11 | TNG eWallet | transfer | out | 100.0000 | 0.0000 | To TNG GO+
+2025-11-12 | TNG eWallet | transfer | in | 6.5000 | 6.5000 | From TNG GO+
+2025-11-12 | TNG eWallet | purchase | out | 6.5000 | 0.0000 | Payment to RESTAURANT BAN CHUAN
+2025-11-12 | TNG eWallet | transfer | in | 6.0000 | 6.0000 | From TNG GO+
+2025-11-12 | TNG eWallet | purchase | out | 6.0000 | 0.0000 | Payment to EMPOWER ELITE ENTERPRISE
+2025-11-13 | TNG eWallet | transfer | in | 15.0000 | 15.0000 | From TNG GO+
+2025-11-13 | TNG eWallet | purchase | out | 15.0000 | 0.0000 | Payment to Lean Gaik Hokkien Mee
+2025-11-13 | TNG eWallet | transfer | in | 7.5000 | 7.5000 | From KHOR YING XIN
+2025-11-13 | TNG eWallet | transfer | in | 5.0000 | 12.5000 | From POON SOOK TING
+2025-11-13 | TNG eWallet | transfer | out | 12.5000 | 0.0000 | To TNG GO+
+2025-11-13 | TNG eWallet | transfer | in | 5.0000 | 5.0000 | From TNG GO+
+2025-11-13 | TNG eWallet | purchase | out | 5.0000 | 0.0000 | Payment to Noko - Carnival Mall
+2025-11-13 | TNG eWallet | transfer | in | 18.7500 | 18.7500 | From TNG GO+
+2025-11-13 | TNG eWallet | purchase | out | 18.7500 | 0.0000 | Payment to Papafry S.Carnival
+2025-11-13 | TNG eWallet | transfer | in | 0.8000 | 0.8000 | From TNG GO+
+2025-11-13 | TNG eWallet | purchase | out | 0.8000 | 0.0000 | Payment to JAYA GROCER SUNWAY CARN
+2025-11-13 | TNG eWallet | transfer | in | 4.0000 | 4.0000 | From TNG GO+
+2025-11-13 | TNG eWallet | purchase | out | 4.0000 | 0.0000 | Payment to Sunway Integrated Parking Sdn Bhd
+2025-11-14 | TNG eWallet | transfer | in | 6.0000 | 6.0000 | From TNG GO+
+2025-11-14 | TNG eWallet | transfer | out | 6.0000 | 0.0000 | To FOO MEE LAN
+2025-11-14 | TNG eWallet | transfer | in | 8.0000 | 8.0000 | From TNG GO+
+2025-11-14 | TNG eWallet | transfer | out | 8.0000 | 0.0000 | To AUNG SAN PHYO
+2025-11-14 | TNG eWallet | transfer | in | 2.2000 | 2.2000 | From TNG GO+
+2025-11-14 | TNG eWallet | purchase | out | 2.2000 | 0.0000 | Payment to SUBAIDAH HOLDING SDN. BHD
+2025-11-16 | TNG eWallet | transfer | in | 30.0000 | 30.0000 | From TNG GO+
+2025-11-16 | TNG eWallet | purchase | out | 30.0000 | 0.0000 | Payment to SHELL JALAN HOOI SOO NIBONG TEBAL
+2025-11-16 | TNG eWallet | transfer | in | 100.0000 | 100.0000 | TNG reload - source pending
+2025-11-16 | TNG eWallet | transfer | out | 100.0000 | 0.0000 | To TNG GO+
+2025-11-17 | TNG eWallet | transfer | in | 11.0000 | 11.0000 | From TNG GO+
+2025-11-17 | TNG eWallet | transfer | out | 11.0000 | 0.0000 | To ZIN YOON THAE
+2025-11-17 | TNG eWallet | transfer | in | 20.0000 | 20.0000 | From TNG GO+
+2025-11-17 | TNG eWallet | transfer | out | 20.0000 | 0.0000 | To Fund Transfer
+2025-11-18 | TNG eWallet | transfer | in | 13.0000 | 13.0000 | From TNG GO+
+2025-11-18 | TNG eWallet | purchase | out | 13.0000 | 0.0000 | Payment to RESTAURANT BAN CHUAN
+2025-11-18 | TNG eWallet | transfer | in | 6.5000 | 6.5000 | From KHOR YING XIN
+2025-11-18 | TNG eWallet | purchase | out | 5.5000 | 1.0000 | Payment to EMPOWER ELITE ENTERPRISE
+2025-11-19 | TNG eWallet | transfer | in | 6.0000 | 7.0000 | From TNG GO+
+2025-11-19 | TNG eWallet | transfer | out | 6.0000 | 1.0000 | To ROSNAH BINTI ABDUL WAHAB
+2025-11-19 | TNG eWallet | transfer | in | 1.5000 | 2.5000 | From CHENG SOO YEE
+2025-11-19 | TNG eWallet | transfer | out | 2.2000 | 0.3000 | To CHONG SIEW YEAN
+2025-11-20 | TNG eWallet | transfer | in | 43.6000 | 43.9000 | From TNG GO+
+2025-11-20 | TNG eWallet | purchase | out | 43.6000 | 0.3000 | Payment to THE BREW HOUSE CARNIVAL
+2025-11-20 | TNG eWallet | transfer | in | 100.0000 | 100.3000 | TNG reload - source pending
+2025-11-20 | TNG eWallet | transfer | out | 100.3000 | 0.0000 | To TNG GO+
+2025-11-20 | TNG eWallet | transfer | in | 20.0000 | 20.0000 | From KHOR YING XIN
+2025-11-20 | TNG eWallet | transfer | out | 20.0000 | 0.0000 | To TNG GO+
+2025-11-20 | TNG eWallet | transfer | in | 2.0000 | 2.0000 | From TNG GO+
+2025-11-20 | TNG eWallet | purchase | out | 2.0000 | 0.0000 | Payment to Sunway Integrated Parking Sdn Bhd
+2025-11-21 | TNG eWallet | transfer | in | 22.0000 | 22.0000 | From TNG GO+
+2025-11-21 | TNG eWallet | purchase | out | 22.0000 | 0.0000 | Payment to QSR STORES SDN BHD
+2025-11-21 | TNG eWallet | transfer | in | 11.0000 | 11.0000 | From KHOR YING XIN
+2025-11-21 | TNG eWallet | transfer | out | 11.0000 | 0.0000 | To TNG GO+
+2025-11-21 | TNG eWallet | transfer | in | 13.5000 | 13.5000 | From TNG GO+
+2025-11-21 | TNG eWallet | purchase | out | 13.5000 | 0.0000 | Payment to ONG CHIEW YONG
+2025-11-21 | TNG eWallet | transfer | in | 0.5000 | 0.5000 | From TNG GO+
+2025-11-21 | TNG eWallet | purchase | out | 0.5000 | 0.0000 | Payment to ONG CHIEW YONG
+2025-11-22 | TNG eWallet | transfer | in | 20.0000 | 20.0000 | From TNG GO+
+2025-11-22 | TNG eWallet | purchase | out | 20.0000 | 0.0000 | Payment to Card Reload
+2025-11-22 | TNG eWallet | transfer | in | 30.0000 | 30.0000 | From TNG GO+
+2025-11-22 | TNG eWallet | purchase | out | 30.0000 | 0.0000 | Payment to Digi Telecommunications Sdn Bhd
+2025-11-22 | TNG eWallet | transfer | in | 5.0000 | 5.0000 | From TNG GO+
+2025-11-22 | TNG eWallet | purchase | out | 5.0000 | 0.0000 | Payment to Digi Telecommunications Sdn Bhd
+2025-11-23 | TNG eWallet | transfer | in | 15.5000 | 15.5000 | From TNG GO+
+2025-11-23 | TNG eWallet | purchase | out | 15.5000 | 0.0000 | Payment to Jimat Raya Fresh Mart Sdn Bhd
+2025-11-23 | TNG eWallet | transfer | in | 35.0000 | 35.0000 | From TNG GO+
+2025-11-23 | TNG eWallet | purchase | out | 35.0000 | 0.0000 | Payment to SHELL JALAN HOOI SOO NIBONG TEBAL
+2025-11-23 | TNG eWallet | transfer | in | 100.0000 | 100.0000 | TNG reload - source pending
+2025-11-23 | TNG eWallet | transfer | out | 100.0000 | 0.0000 | To TNG GO+
+2025-11-24 | TNG eWallet | transfer | in | 3.0000 | 3.0000 | From TNG GO+
+2025-11-24 | TNG eWallet | transfer | out | 3.0000 | 0.0000 | To ROSNAH BINTI ABDUL WAHAB
+2025-11-25 | TNG eWallet | transfer | in | 6.1500 | 6.1500 | From TNG GO+
+2025-11-25 | TNG eWallet | purchase | out | 6.1500 | 0.0000 | Payment to SUBAIDAH HOLDING SDN. BHD
+2025-11-26 | TNG eWallet | transfer | in | 11.0000 | 11.0000 | From TNG GO+
+2025-11-26 | TNG eWallet | purchase | out | 11.0000 | 0.0000 | Payment to QSR STORES SDN BHD
+2025-11-26 | TNG eWallet | transfer | in | 6.5000 | 6.5000 | From TNG GO+
+2025-11-26 | TNG eWallet | purchase | out | 6.5000 | 0.0000 | Payment to ONG CHIEW YONG
+2025-11-27 | TNG eWallet | transfer | in | 17.8500 | 17.8500 | From TNG GO+
+2025-11-27 | TNG eWallet | purchase | out | 17.8500 | 0.0000 | Payment to DOMMAL FOOD SERVICES SDN. BHD.
+2025-11-27 | TNG eWallet | transfer | in | 10.9000 | 10.9000 | From KHOR YING XIN
+2025-11-27 | TNG eWallet | transfer | out | 10.9000 | 0.0000 | To TNG GO+
+2025-11-27 | TNG eWallet | transfer | in | 2200.0000 | 2200.0000 | From CHENG JINGYANG
+2025-11-27 | TNG eWallet | transfer | out | 2200.0000 | 0.0000 | To TNG GO+
+2025-11-27 | TNG eWallet | transfer | in | 2.0000 | 2.0000 | From TNG GO+
+2025-11-27 | TNG eWallet | purchase | out | 2.0000 | 0.0000 | Payment to Sunway Integrated Parking Sdn Bhd
+2025-11-28 | TNG eWallet | transfer | in | 10.0000 | 10.0000 | From TNG GO+
+2025-11-28 | TNG eWallet | transfer | out | 10.0000 | 0.0000 | To PBE
+2025-11-28 | TNG eWallet | transfer | in | 2200.0000 | 2200.0000 | From TNG GO+
+2025-11-28 | TNG eWallet | transfer | out | 2200.0000 | 0.0000 | To PBE
+2025-11-28 | TNG eWallet | transfer | in | 6.0000 | 6.0000 | From TNG GO+
+2025-11-28 | TNG eWallet | purchase | out | 6.0000 | 0.0000 | Payment to HO CHIA YEONG
+2025-11-28 | TNG eWallet | transfer | in | 6.0000 | 6.0000 | From TNG GO+
+2025-11-28 | TNG eWallet | purchase | out | 6.0000 | 0.0000 | Payment to OI WAH MENG
+2025-11-29 | TNG eWallet | transfer | in | 4.0000 | 4.0000 | From TNG GO+
+2025-11-29 | TNG eWallet | transfer | out | 4.0000 | 0.0000 | To Fund Transfer
+2025-11-30 | TNG eWallet | transfer | in | 40.0000 | 40.0000 | From TNG GO+
+2025-11-30 | TNG eWallet | purchase | out | 40.0000 | 0.0000 | Payment to SHELL JALAN HOOI SOO NIBONG TEBAL
+2025-11-30 | TNG eWallet | transfer | in | 100.0000 | 100.0000 | TNG reload - source pending
+2025-11-30 | TNG eWallet | transfer | out | 100.0000 | 0.0000 | To TNG GO+
+2025-11-30 | TNG eWallet | transfer | in | 18.8800 | 18.8800 | From TNG GO+
+2025-11-30 | TNG eWallet | purchase | out | 18.8800 | 0.0000 | Payment to Lazada
+2025-11-30 | TNG eWallet | transfer | in | 200.0000 | 200.0000 | TNG reload - source pending
+2025-11-30 | TNG eWallet | transfer | out | 200.0000 | 0.0000 | To TNG GO+
+2025-12-01 | TNG eWallet | transfer | in | 22.0000 | 22.0000 | From TNG GO+
+2025-12-01 | TNG eWallet | purchase | out | 22.0000 | 0.0000 | Payment to QSR STORES SDN BHD
+2025-12-02 | TNG eWallet | transfer | in | 6.0000 | 6.0000 | From TNG GO+
+2025-12-02 | TNG eWallet | transfer | out | 6.0000 | 0.0000 | To FOO MEE LAN
+2025-12-03 | TNG eWallet | transfer | in | 6.0000 | 6.0000 | From TNG GO+
+2025-12-03 | TNG eWallet | purchase | out | 6.0000 | 0.0000 | Payment to HO CHIA YEONG
+2025-12-03 | TNG eWallet | transfer | in | 10.0000 | 10.0000 | From KHOR YING XIN
+2025-12-04 | TNG eWallet | transfer | out | 4.8000 | 5.2000 | To ROSNAH BINTI ABDUL WAHAB
+2025-12-06 | TNG eWallet | transfer | in | 10.1800 | 15.3800 | From TNG GO+
+2025-12-06 | TNG eWallet | purchase | out | 10.1800 | 5.2000 | Payment to Tealive
+2025-12-07 | TNG eWallet | transfer | in | 18.5500 | 23.7500 | From TNG GO+
+2025-12-07 | TNG eWallet | purchase | out | 18.5500 | 5.2000 | Payment to JIMAT RAYA T PIANDANG
+2025-12-07 | TNG eWallet | transfer | in | 30.0000 | 35.2000 | From TNG GO+
+2025-12-07 | TNG eWallet | purchase | out | 30.0000 | 5.2000 | Payment to SHELL JALAN HOOI SOO NIBONG TEBAL
+2025-12-09 | TNG eWallet | transfer | in | 13.0000 | 18.2000 | From TNG GO+
+2025-12-09 | TNG eWallet | purchase | out | 13.0000 | 5.2000 | Payment to RESTAURANT BAN CHUAN
+2025-12-09 | TNG eWallet | purchase | out | 3.5000 | 1.7000 | Payment to TANG SEONG CHEA
+2025-12-10 | TNG eWallet | transfer | in | 5.0000 | 6.7000 | From TNG GO+
+2025-12-10 | TNG eWallet | transfer | out | 5.0000 | 1.7000 | To ROSNAH BINTI ABDUL WAHAB
+2025-12-10 | TNG eWallet | transfer | in | 2.0000 | 3.7000 | From TNG GO+
+2025-12-10 | TNG eWallet | transfer | out | 2.0000 | 1.7000 | To ROSNAH BINTI ABDUL WAHAB
+2025-12-10 | TNG eWallet | transfer | in | 18.9000 | 20.6000 | From TNG GO+
+2025-12-10 | TNG eWallet | transfer | out | 18.9000 | 1.7000 | To TAN HAW KEONG
+2025-12-11 | TNG eWallet | transfer | in | 6.0000 | 7.7000 | From TNG GO+
+2025-12-11 | TNG eWallet | transfer | out | 6.0000 | 1.7000 | To Fund Transfer
+2025-12-11 | TNG eWallet | transfer | in | 12.0000 | 13.7000 | From TNG GO+
+2025-12-11 | TNG eWallet | transfer | out | 12.0000 | 1.7000 | To SALAEMAE HANISAH
+2025-12-11 | TNG eWallet | transfer | in | 6.0000 | 7.7000 | From KHOR YING XIN
+2025-12-12 | TNG eWallet | purchase | out | 7.2000 | 0.5000 | Payment to SUBAIDAH HOLDING SDN. BHD
+2025-12-12 | TNG eWallet | transfer | in | 23.9500 | 24.4500 | From TNG GO+
+2025-12-12 | TNG eWallet | purchase | out | 23.9500 | 0.5000 | Payment to DOMMAL FOOD SERVICES SDN. BHD.
+2025-12-12 | TNG eWallet | transfer | in | 12.0000 | 12.5000 | From KHOR YING XIN
+2025-12-12 | TNG eWallet | transfer | out | 12.5000 | 0.0000 | To TNG GO+
+2025-12-14 | TNG eWallet | transfer | in | 58.0000 | 58.0000 | From TNG GO+
+2025-12-14 | TNG eWallet | transfer | out | 58.0000 | 0.0000 | To Fund Transfer
+2025-12-14 | TNG eWallet | transfer | in | 58.0000 | 58.0000 | From CHUAH WEI CHING
+2025-12-14 | TNG eWallet | transfer | out | 58.0000 | 0.0000 | To TNG GO+
+2025-12-14 | TNG eWallet | transfer | in | 30.0000 | 30.0000 | From TNG GO+
+2025-12-14 | TNG eWallet | purchase | out | 30.0000 | 0.0000 | Payment to SHELL JALAN HOOI SOO NIBONG TEBAL
+2025-12-15 | TNG eWallet | transfer | in | 17.0000 | 17.0000 | From TNG GO+
+2025-12-15 | TNG eWallet | purchase | out | 17.0000 | 0.0000 | Payment to SIZZLING HOT PLATE
+2025-12-15 | TNG eWallet | transfer | in | 8.5000 | 8.5000 | From KHOR YING XIN
+2025-12-15 | TNG eWallet | purchase | out | 7.0000 | 1.5000 | Payment to LEE AUN PENG
+2025-12-16 | TNG eWallet | transfer | in | 3.0000 | 4.5000 | From TNG GO+
+2025-12-16 | TNG eWallet | transfer | out | 3.0000 | 1.5000 | To ROSNAH BINTI ABDUL WAHAB
+2025-12-17 | TNG eWallet | transfer | in | 6.0000 | 7.5000 | From TNG GO+
+2025-12-17 | TNG eWallet | transfer | out | 6.0000 | 1.5000 | To SAE LEE NAJU
+2025-12-17 | TNG eWallet | transfer | in | 6.0000 | 7.5000 | From TNG GO+
+2025-12-17 | TNG eWallet | purchase | out | 6.0000 | 1.5000 | Payment to HO CHIA YEONG
+2025-12-17 | TNG eWallet | transfer | in | 9.9000 | 11.4000 | From TNG GO+
+2025-12-17 | TNG eWallet | transfer | out | 9.9000 | 1.5000 | To LEON WEI JUN
+2025-12-20 | TNG eWallet | transfer | in | 34.2000 | 35.7000 | From TNG GO+
+2025-12-20 | TNG eWallet | purchase | out | 34.2000 | 1.5000 | Payment to Golden Screen Cinemas Sdn Bhd
+2025-12-20 | TNG eWallet | transfer | in | 6.0000 | 7.5000 | From TNG GO+
+2025-12-20 | TNG eWallet | purchase | out | 6.0000 | 1.5000 | Payment to LIM HOW KHIAM
+2025-12-20 | TNG eWallet | transfer | in | 100.0000 | 101.5000 | TNG reload - source pending
+2025-12-20 | TNG eWallet | transfer | out | 101.5000 | 0.0000 | To TNG GO+
+2025-12-20 | TNG eWallet | transfer | in | 2.5000 | 2.5000 | From TNG GO+
+2025-12-20 | TNG eWallet | purchase | out | 2.5000 | 0.0000 | Payment to sin hong restaurant
+2025-12-20 | TNG eWallet | transfer | in | 47.4000 | 47.4000 | From TNG GO+
+2025-12-20 | TNG eWallet | purchase | out | 47.4000 | 0.0000 | Payment to LOTUS'S SEBERANG JAYA
+2025-12-20 | TNG eWallet | transfer | in | 12.0000 | 12.0000 | From TNG GO+
+2025-12-20 | TNG eWallet | purchase | out | 12.0000 | 0.0000 | Payment to Jalan Jalan Japan- S
+2025-12-20 | TNG eWallet | transfer | in | 11.0000 | 11.0000 | From TNG GO+
+2025-12-20 | TNG eWallet | purchase | out | 11.0000 | 0.0000 | Payment to QSR STORES SDN BHD
+2025-12-20 | TNG eWallet | transfer | in | 4.1000 | 4.1000 | From TNG GO+
+2025-12-20 | TNG eWallet | purchase | out | 4.1000 | 0.0000 | Payment to Ikat Tepi Inderawasih
+2025-12-21 | TNG eWallet | transfer | in | 30.0000 | 30.0000 | From TNG GO+
+2025-12-21 | TNG eWallet | purchase | out | 30.0000 | 0.0000 | Payment to Digi Telecommunications Sdn Bhd
+2025-12-21 | TNG eWallet | transfer | in | 100.0000 | 100.0000 | TNG reload - source pending
+2025-12-21 | TNG eWallet | transfer | out | 100.0000 | 0.0000 | To TNG GO+
+2025-12-21 | TNG eWallet | transfer | in | 30.0000 | 30.0000 | From TNG GO+
+2025-12-21 | TNG eWallet | purchase | out | 30.0000 | 0.0000 | Payment to CALTEX PRAI CHAI LENG PARK
+2025-12-21 | TNG eWallet | transfer | in | 10.5000 | 10.5000 | From TNG GO+
+2025-12-21 | TNG eWallet | transfer | out | 10.5000 | 0.0000 | To HENG BOON SENG
+2025-12-21 | TNG eWallet | transfer | in | 22.0000 | 22.0000 | From TNG GO+
+2025-12-21 | TNG eWallet | purchase | out | 22.0000 | 0.0000 | Payment to PIZZA HUT RESTAURANTS SDN BHD
+2025-12-21 | TNG eWallet | transfer | in | 6.0000 | 6.0000 | From TNG GO+
+2025-12-21 | TNG eWallet | purchase | out | 6.0000 | 0.0000 | Payment to Sunway Integrated Parking Sdn Bhd
+2025-12-21 | TNG eWallet | transfer | in | 25.1000 | 25.1000 | From TNG GO+
+2025-12-21 | TNG eWallet | purchase | out | 25.1000 | 0.0000 | Payment to Blue Crystal Aquarium & Pets Sdn Bhd
+2025-12-22 | TNG eWallet | transfer | in | 100.0000 | 100.0000 | TNG reload - source pending
+2025-12-22 | TNG eWallet | transfer | out | 100.0000 | 0.0000 | To TNG GO+
+2025-12-22 | TNG eWallet | transfer | in | 13.4000 | 13.4000 | From TNG GO+
+2025-12-22 | TNG eWallet | transfer | out | 13.4000 | 0.0000 | To LEON WEI JUN
+2025-12-22 | TNG eWallet | transfer | in | 6.7000 | 6.7000 | From KHOR YING XIN
+2025-12-22 | TNG eWallet | transfer | in | 13.6000 | 20.3000 | From TNG GO+
+2025-12-22 | TNG eWallet | purchase | out | 13.6000 | 6.7000 | Payment to SUMMER DESSERT
+2025-12-22 | TNG eWallet | transfer | in | 7.0000 | 13.7000 | From TNG GO+
+2025-12-22 | TNG eWallet | purchase | out | 7.0000 | 6.7000 | Payment to LEE AUN PENG
+2025-12-23 | TNG eWallet | purchase | out | 0.8000 | 5.9000 | Payment to TEIK LEE HENG SDN BHD
+2025-12-23 | TNG eWallet | transfer | in | 15.9000 | 21.8000 | From TNG GO+
+2025-12-23 | TNG eWallet | transfer | out | 15.9000 | 5.9000 | To LEON WEI JUN
+2025-12-23 | TNG eWallet | transfer | in | 7.9500 | 13.8500 | From KHOR YING XIN
+2025-12-23 | TNG eWallet | transfer | out | 13.8500 | 0.0000 | To TNG GO+
+2025-12-23 | TNG eWallet | transfer | in | 2.0000 | 2.0000 | From TNG GO+
+2025-12-23 | TNG eWallet | purchase | out | 2.0000 | 0.0000 | Payment to EMPOWER ELITE ENTERPRISE
+2025-12-23 | TNG eWallet | transfer | in | 1.0000 | 1.0000 | From KHOR YING XIN
+2025-12-24 | TNG eWallet | transfer | in | 4.0000 | 5.0000 | From TNG GO+
+2025-12-24 | TNG eWallet | purchase | out | 4.0000 | 1.0000 | Payment to SUBAIDAH HOLDING SDN. BHD
+2025-12-24 | TNG eWallet | transfer | in | 8.0000 | 9.0000 | From TNG GO+
+2025-12-24 | TNG eWallet | transfer | out | 8.0000 | 1.0000 | To AUNG SAN PHYO
+2025-12-24 | TNG eWallet | transfer | in | 100.0000 | 101.0000 | TNG reload - source pending
+2025-12-24 | TNG eWallet | transfer | out | 101.0000 | 0.0000 | To TNG GO+
+2025-12-24 | TNG eWallet | transfer | in | 102.0000 | 102.0000 | From TNG GO+
+2025-12-24 | TNG eWallet | purchase | out | 102.0000 | 0.0000 | Payment to C&Y SUCCESS SPORT ENTERPRISE
+2025-12-27 | TNG eWallet | transfer | in | 30.0000 | 30.0000 | From TNG GO+
+2025-12-27 | TNG eWallet | purchase | out | 30.0000 | 0.0000 | Payment to CALTEX PRAI CHAI LENG PARK
+2025-12-28 | TNG eWallet | transfer | in | 100.0000 | 100.0000 | TNG reload - source pending
+2025-12-28 | TNG eWallet | transfer | out | 100.0000 | 0.0000 | To TNG GO+
+2025-12-28 | TNG eWallet | transfer | in | 20.0000 | 20.0000 | From TNG GO+
+2025-12-28 | TNG eWallet | purchase | out | 20.0000 | 0.0000 | Payment to Card Reload
+2025-12-29 | TNG eWallet | transfer | in | 5.5000 | 5.5000 | From TNG GO+
+2025-12-29 | TNG eWallet | transfer | out | 5.5000 | 0.0000 | To ROSNAH BINTI ABDUL WAHAB
+2025-12-29 | TNG eWallet | transfer | in | 10.0000 | 10.0000 | From TNG GO+
+2025-12-29 | TNG eWallet | purchase | out | 10.0000 | 0.0000 | Payment to QSR STORES SDN BHD
+2025-12-30 | TNG eWallet | transfer | in | 14.4000 | 14.4000 | From TNG GO+
+2025-12-30 | TNG eWallet | transfer | out | 14.4000 | 0.0000 | To LEON WEI JUN
+2025-12-30 | TNG eWallet | transfer | in | 7.2000 | 7.2000 | From KHOR YING XIN
+2025-12-30 | TNG eWallet | purchase | out | 6.7000 | 0.5000 | Payment to SUMMER DESSERT
+2025-12-31 | TNG eWallet | transfer | in | 13.4000 | 13.9000 | From TNG GO+
+2025-12-31 | TNG eWallet | transfer | out | 13.4000 | 0.5000 | To LEON WEI JUN
+2025-12-31 | TNG eWallet | transfer | in | 6.7000 | 7.2000 | From KHOR YING XIN
+2025-12-31 | TNG eWallet | transfer | in | 35.0000 | 42.2000 | From TNG GO+
+2025-12-31 | TNG eWallet | purchase | out | 35.0000 | 7.2000 | Payment to PS CHAI LENG PARK
+2025-12-31 | TNG eWallet | purchase | out | 3.5000 | 3.7000 | Payment to TANG SEONG CHEA
+2025-12-31 | TNG eWallet | transfer | in | 17.9000 | 21.6000 | From TNG GO+
+2025-12-31 | TNG eWallet | purchase | out | 17.9000 | 3.7000 | Payment to Mix - Icon City
+2025-12-31 | TNG eWallet | transfer | in | 20.0000 | 23.7000 | From linked card
+2025-12-31 | TNG eWallet | purchase | out | 20.0000 | 3.7000 | Payment to ZUSPRESSO (M) SDN BHD
+2025-12-31 | TNG eWallet | transfer | in | 10.0000 | 13.7000 | From KHOR YING XIN
+2025-12-31 | TNG eWallet | transfer | out | 13.7000 | 0.0000 | To TNG GO+
+2026-01-01 | TNG eWallet | transfer | in | 6.0000 | 6.0000 | From TNG GO+
+2026-01-01 | TNG eWallet | purchase | out | 6.0000 | 0.0000 | Payment to HO CHIA YEONG
+2026-01-02 | TNG eWallet | transfer | in | 17.8000 | 17.8000 | From TNG GO+
+2026-01-02 | TNG eWallet | purchase | out | 17.8000 | 0.0000 | Payment to SOFT SOYA CAFE
+2026-01-02 | TNG eWallet | transfer | in | 8.9000 | 8.9000 | From KHOR YING XIN
+2026-01-04 | TNG eWallet | transfer | in | 200.0000 | 208.9000 | TNG reload - source pending
+2026-01-04 | TNG eWallet | transfer | out | 208.9000 | 0.0000 | To TNG GO+
+2026-01-04 | TNG eWallet | transfer | in | 150.0000 | 150.0000 | From TNG GO+
+2026-01-04 | TNG eWallet | purchase | out | 150.0000 | 0.0000 | Payment to HARBOR HAIR STUDIO
+2026-01-05 | TNG eWallet | transfer | in | 4.5000 | 4.5000 | From TNG GO+
+2026-01-05 | TNG eWallet | transfer | out | 4.5000 | 0.0000 | To ROSNAH BINTI ABDUL WAHAB
+2026-01-05 | TNG eWallet | transfer | in | 4.0000 | 4.0000 | From TNG GO+
+2026-01-05 | TNG eWallet | transfer | out | 4.0000 | 0.0000 | To ROSNAH BINTI ABDUL WAHAB
+2026-01-05 | TNG eWallet | transfer | in | 7.0000 | 7.0000 | From TNG GO+
+2026-01-05 | TNG eWallet | purchase | out | 7.0000 | 0.0000 | Payment to LEE AUN PENG
+2026-01-05 | TNG eWallet | transfer | in | 30.0000 | 30.0000 | From TNG GO+
+2026-01-05 | TNG eWallet | purchase | out | 30.0000 | 0.0000 | Payment to SHELL JALAN TENGGIRI SEBERANG JAYA
+2026-01-06 | TNG eWallet | transfer | in | 6.0000 | 6.0000 | From TNG GO+
+2026-01-06 | TNG eWallet | transfer | out | 6.0000 | 0.0000 | To Fund Transfer
+2026-01-06 | TNG eWallet | transfer | in | 11.0000 | 11.0000 | From TNG GO+
+2026-01-06 | TNG eWallet | purchase | out | 11.0000 | 0.0000 | Payment to QSR STORES SDN BHD
+2026-01-06 | TNG eWallet | transfer | in | 200.0000 | 200.0000 | From PBE
+2026-01-06 | TNG eWallet | transfer | out | 200.0000 | 0.0000 | To TNG GO+
+2026-01-06 | TNG eWallet | transfer | in | 8.5000 | 8.5000 | From TNG GO+
+2026-01-06 | TNG eWallet | purchase | out | 8.5000 | 0.0000 | Payment to LOTUS'S SEBERANG JAYA
+2026-01-07 | TNG eWallet | transfer | in | 13.4000 | 13.4000 | From TNG GO+
+2026-01-07 | TNG eWallet | transfer | out | 13.4000 | 0.0000 | To LEON WEI JUN
+2026-01-07 | TNG eWallet | transfer | in | 6.7000 | 6.7000 | From KHOR YING XIN
+2026-01-08 | TNG eWallet | transfer | out | 3.0000 | 3.7000 | To ROSNAH BINTI ABDUL WAHAB
+2026-01-08 | TNG eWallet | transfer | out | 2.0000 | 1.7000 | To ROSNAH BINTI ABDUL WAHAB
+2026-01-08 | TNG eWallet | transfer | in | 3.2000 | 4.9000 | From TNG GO+
+2026-01-08 | TNG eWallet | transfer | out | 3.2000 | 1.7000 | To CHONG SIEW YEAN
+2026-01-09 | TNG eWallet | transfer | in | 13.0000 | 14.7000 | From TNG GO+
+2026-01-09 | TNG eWallet | purchase | out | 13.0000 | 1.7000 | Payment to RESTAURANT BAN CHUAN
+2026-01-09 | TNG eWallet | transfer | in | 6.5000 | 8.2000 | From KHOR YING XIN
+2026-01-09 | TNG eWallet | purchase | out | 7.5000 | 0.7000 | Payment to EMPOWER ELITE ENTERPRISE
+2026-01-09 | TNG eWallet | transfer | in | 7.5000 | 8.2000 | From KHOR YING XIN
+2026-01-11 | TNG eWallet | transfer | in | 30.0000 | 38.2000 | From TNG GO+
+2026-01-11 | TNG eWallet | purchase | out | 30.0000 | 8.2000 | Payment to SHELL JALAN HOOI SOO NIBONG TEBAL
+2026-01-11 | TNG eWallet | transfer | in | 20.0000 | 28.2000 | From TNG GO+
+2026-01-11 | TNG eWallet | purchase | out | 20.0000 | 8.2000 | Payment to Card Reload
+2026-01-11 | TNG eWallet | transfer | in | 15.0000 | 23.2000 | From TNG GO+
+2026-01-11 | TNG eWallet | purchase | out | 15.0000 | 8.2000 | Payment to IKEA MY P.PINANG
+2026-01-11 | TNG eWallet | transfer | in | 7.5000 | 15.7000 | From KHOR YING XIN
+2026-01-11 | TNG eWallet | transfer | out | 15.7000 | 0.0000 | To TNG GO+
+2026-01-11 | TNG eWallet | transfer | in | 2.4000 | 2.4000 | From TNG GO+
+2026-01-11 | TNG eWallet | purchase | out | 2.4000 | 0.0000 | Payment to IKEA MY P.PINANG
+2026-01-11 | TNG eWallet | transfer | in | 15.9000 | 15.9000 | From TNG GO+
+2026-01-11 | TNG eWallet | purchase | out | 15.9000 | 0.0000 | Payment to MR DIY (H) SDN BHD
+2026-01-11 | TNG eWallet | transfer | in | 5.0000 | 0.0000 | From TNG GO+
+2026-01-11 | TNG eWallet | refund | in | 5.0000 | 5.0000 | Refund from null
+2026-01-11 | TNG eWallet | transfer | in | 15.7000 | 20.7000 | From TNG GO+
+2026-01-11 | TNG eWallet | purchase | out | 15.7000 | 5.0000 | Payment to Ikat Tepi Inderawasih
+2026-01-11 | TNG eWallet | transfer | in | 13.3000 | 18.3000 | From TNG GO+
+2026-01-11 | TNG eWallet | purchase | out | 13.3000 | 5.0000 | Payment to 99 SPEEDMART
+2026-01-12 | TNG eWallet | transfer | in | 6.1500 | 11.1500 | From TNG GO+
+2026-01-12 | TNG eWallet | purchase | out | 6.1500 | 5.0000 | Payment to SUBAIDAH HOLDING SDN. BHD
+2026-01-12 | TNG eWallet | transfer | in | 6.0000 | 11.0000 | From TNG GO+
+2026-01-12 | TNG eWallet | purchase | out | 6.0000 | 5.0000 | Payment to LEE AUN PENG
+2026-01-13 | TNG eWallet | transfer | in | 14.4000 | 19.4000 | From TNG GO+
+2026-01-13 | TNG eWallet | transfer | out | 14.4000 | 5.0000 | To LEON WEI JUN
+2026-01-13 | TNG eWallet | transfer | in | 7.2000 | 12.2000 | From KHOR YING XIN
+2026-01-13 | TNG eWallet | transfer | out | 12.2000 | 0.0000 | To TNG GO+
+2026-01-13 | TNG eWallet | transfer | in | 9.8000 | 9.8000 | From TNG GO+
+2026-01-13 | TNG eWallet | purchase | out | 9.8000 | 0.0000 | Payment to SUMMER DESSERT
+2026-01-13 | TNG eWallet | transfer | in | 50.0000 | 50.0000 | From YONG MING FONG
+2026-01-13 | TNG eWallet | transfer | out | 50.0000 | 0.0000 | To TNG GO+
+2026-01-13 | TNG eWallet | transfer | in | 9.8500 | 9.8500 | From TNG GO+
+2026-01-13 | TNG eWallet | transfer | out | 9.8500 | 0.0000 | To Fund Transfer
+2026-01-13 | TNG eWallet | transfer | in | 12.9000 | 12.9000 | From TNG GO+
+2026-01-13 | TNG eWallet | transfer | out | 12.9000 | 0.0000 | To TAN HAW KEONG
+2026-01-14 | TNG eWallet | transfer | in | 3.0000 | 3.0000 | From TNG GO+
+2026-01-14 | TNG eWallet | transfer | out | 3.0000 | 0.0000 | To ROSNAH BINTI ABDUL WAHAB
+2026-01-15 | TNG eWallet | transfer | in | 7.0000 | 7.0000 | From TNG GO+
+2026-01-15 | TNG eWallet | transfer | out | 7.0000 | 0.0000 | To ROSNAH BINTI ABDUL WAHAB
+2026-01-15 | TNG eWallet | transfer | in | 2.0000 | 2.0000 | From KHOR YING XIN
+2026-01-15 | TNG eWallet | transfer | in | 7.0000 | 9.0000 | From TNG GO+
+2026-01-15 | TNG eWallet | purchase | out | 7.0000 | 2.0000 | Payment to QSR STORES SDN BHD
+2026-01-16 | TNG eWallet | transfer | in | 25.3000 | 27.3000 | From TNG GO+
+2026-01-16 | TNG eWallet | purchase | out | 25.3000 | 2.0000 | Payment to US PIZZA - LOTUS S.JAYA
+2026-01-16 | TNG eWallet | transfer | in | 12.0000 | 14.0000 | From KHOR YING XIN
+2026-01-16 | TNG eWallet | transfer | out | 14.0000 | 0.0000 | To TNG GO+
+2026-01-16 | TNG eWallet | transfer | in | 3.5000 | 3.5000 | From TNG GO+
+2026-01-16 | TNG eWallet | purchase | out | 3.5000 | 0.0000 | Payment to TANG SEONG CHEA
+2026-01-16 | TNG eWallet | transfer | in | 30.0000 | 30.0000 | From TNG GO+
+2026-01-16 | TNG eWallet | purchase | out | 30.0000 | 0.0000 | Payment to SHELL JALAN TENGGIRI SEBERANG JAYA
+2026-01-17 | TNG eWallet | transfer | in | 9.0000 | 9.0000 | From linked card
+2026-01-17 | TNG eWallet | purchase | out | 9.0000 | 0.0000 | Payment to SHINNY YUMMY PB
+2026-01-17 | TNG eWallet | transfer | in | 200.0000 | 200.0000 | TNG reload - source pending
+2026-01-17 | TNG eWallet | transfer | out | 200.0000 | 0.0000 | To TNG GO+
+2026-01-19 | TNG eWallet | transfer | in | 30.0000 | 30.0000 | From TNG GO+
+2026-01-19 | TNG eWallet | purchase | out | 30.0000 | 0.0000 | Payment to CelcomDigi Telecommunications Sdn Bhd
+2026-01-19 | TNG eWallet | transfer | in | 7.2000 | 7.2000 | From TNG GO+
+2026-01-19 | TNG eWallet | transfer | out | 7.2000 | 0.0000 | To CHONG SIEW YEAN
+2026-01-19 | TNG eWallet | transfer | in | 2.0000 | 2.0000 | From CHENG SOO YEE
+2026-01-19 | TNG eWallet | transfer | in | 14.4000 | 16.4000 | From TNG GO+
+2026-01-19 | TNG eWallet | transfer | out | 14.4000 | 2.0000 | To LEON WEI JUN
+2026-01-19 | TNG eWallet | transfer | in | 10.0000 | 12.0000 | From KHOR YING XIN
+2026-01-19 | TNG eWallet | transfer | out | 12.0000 | 0.0000 | To TNG GO+
+2026-01-19 | TNG eWallet | transfer | in | 19.2500 | 19.2500 | From TNG GO+
+2026-01-19 | TNG eWallet | purchase | out | 19.2500 | 0.0000 | Payment to Lotuss Seberang Jaya
+2026-01-20 | TNG eWallet | transfer | in | 3.0000 | 3.0000 | From TNG GO+
+2026-01-20 | TNG eWallet | transfer | out | 3.0000 | 0.0000 | To CHONG SIEW YEAN
+2026-01-20 | TNG eWallet | transfer | in | 4.0000 | 4.0000 | From TNG GO+
+2026-01-20 | TNG eWallet | purchase | out | 4.0000 | 0.0000 | Payment to SUBAIDAH HOLDING SDN. BHD
+2026-01-21 | TNG eWallet | transfer | in | 15.4000 | 15.4000 | From TNG GO+
+2026-01-21 | TNG eWallet | transfer | out | 15.4000 | 0.0000 | To LEON WEI JUN
+2026-01-21 | TNG eWallet | transfer | in | 7.7000 | 7.7000 | From KHOR YING XIN
+2026-01-21 | TNG eWallet | transfer | in | 8.0000 | 15.7000 | From TNG GO+
+2026-01-21 | TNG eWallet | purchase | out | 8.0000 | 7.7000 | Payment to CHAI LENG PARK AQUAR-QR
+2026-01-21 | TNG eWallet | transfer | in | 10.0000 | 17.7000 | From TNG GO+
+2026-01-21 | TNG eWallet | purchase | out | 10.0000 | 7.7000 | Payment to WAN YEW FOOK
+2026-01-22 | TNG eWallet | purchase | out | 6.0000 | 1.7000 | Payment to HO CHIA YEONG
+2026-01-22 | TNG eWallet | transfer | in | 3.0000 | 4.7000 | From TNG GO+
+2026-01-22 | TNG eWallet | purchase | out | 3.0000 | 1.7000 | Payment to sin hong restaurant
+2026-01-22 | TNG eWallet | transfer | in | 3.0000 | 4.7000 | From KHOR YING XIN
+2026-01-22 | TNG eWallet | purchase | out | 3.5000 | 1.2000 | Payment to TANG SEONG CHEA
+2026-01-22 | TNG eWallet | transfer | in | 30.0000 | 31.2000 | From TNG GO+
+2026-01-22 | TNG eWallet | purchase | out | 30.0000 | 1.2000 | Payment to SHELL JALAN TENGGIRI SEBERANG JAYA
+2026-01-23 | TNG eWallet | transfer | in | 17.4000 | 18.6000 | From TNG GO+
+2026-01-23 | TNG eWallet | transfer | out | 17.4000 | 1.2000 | To LEON WEI JUN
+2026-01-23 | TNG eWallet | transfer | in | 8.7000 | 9.9000 | From KHOR YING XIN
+2026-01-24 | TNG eWallet | purchase | out | 6.5000 | 3.4000 | Payment to LIM HOW KHIAM
+2026-01-24 | TNG eWallet | transfer | in | 15.8000 | 19.2000 | From TNG GO+
+2026-01-24 | TNG eWallet | purchase | out | 15.8000 | 3.4000 | Payment to Empire Sushi Sdn Bhd
+2026-01-24 | TNG eWallet | purchase | out | 3.0000 | 0.4000 | Payment to Sunway Integrated Parking Sdn Bhd
+2026-01-25 | TNG eWallet | transfer | in | 6.0000 | 6.4000 | From TNG GO+
+2026-01-25 | TNG eWallet | purchase | out | 6.0000 | 0.4000 | Payment to OI WAH MENG
+2026-01-25 | TNG eWallet | transfer | in | 7.4000 | 7.8000 | From TNG GO+
+2026-01-25 | TNG eWallet | transfer | out | 7.4000 | 0.4000 | To TAN JIT PAY
+2026-01-25 | TNG eWallet | transfer | in | 2.0000 | 2.4000 | From TNG GO+
+2026-01-25 | TNG eWallet | transfer | out | 2.0000 | 0.4000 | To CHONG SIEW YEAN
+2026-01-25 | TNG eWallet | transfer | in | 11.6000 | 12.0000 | From TNG GO+
+2026-01-25 | TNG eWallet | purchase | out | 11.6000 | 0.4000 | Payment to Ikat Tepi Inderawasih
+2026-01-25 | TNG eWallet | transfer | in | 7.5500 | 7.9500 | From TNG GO+
+2026-01-25 | TNG eWallet | purchase | out | 7.5500 | 0.4000 | Payment to 99 SPEEDMART
+2026-01-26 | TNG eWallet | transfer | in | 200.0000 | 200.4000 | TNG reload - source pending
+2026-01-26 | TNG eWallet | transfer | out | 200.4000 | 0.0000 | To TNG GO+
+2026-01-26 | TNG eWallet | transfer | in | 14.4000 | 14.4000 | From TNG GO+
+2026-01-26 | TNG eWallet | transfer | out | 14.4000 | 0.0000 | To LEON WEI JUN
+2026-01-26 | TNG eWallet | transfer | in | 7.2000 | 7.2000 | From KHOR YING XIN
+2026-01-26 | TNG eWallet | purchase | out | 7.0000 | 0.2000 | Payment to LEE AUN PENG
+2026-01-27 | TNG eWallet | transfer | in | 6.5000 | 6.7000 | From TNG GO+
+2026-01-27 | TNG eWallet | purchase | out | 6.5000 | 0.2000 | Payment to LIM HOW KHIAM
+2026-01-27 | TNG eWallet | transfer | in | 3.7000 | 3.9000 | From TNG GO+
+2026-01-27 | TNG eWallet | transfer | out | 3.7000 | 0.2000 | To TAN JIT PAY
+2026-01-27 | TNG eWallet | transfer | in | 3.0000 | 3.2000 | From TNG GO+
+2026-01-27 | TNG eWallet | transfer | out | 3.0000 | 0.2000 | To CHONG SIEW YEAN
+2026-01-27 | TNG eWallet | transfer | in | 6.0000 | 6.2000 | From TNG GO+
+2026-01-27 | TNG eWallet | purchase | out | 6.0000 | 0.2000 | Payment to TAN KHENG YEE
+2026-01-27 | TNG eWallet | transfer | in | 3.5000 | 3.7000 | From TNG GO+
+2026-01-27 | TNG eWallet | purchase | out | 3.5000 | 0.2000 | Payment to TANG SEONG CHEA
+2026-01-27 | TNG eWallet | transfer | in | 30.0000 | 30.2000 | From TNG GO+
+2026-01-27 | TNG eWallet | purchase | out | 30.0000 | 0.2000 | Payment to SHELL JALAN TENGGIRI SEBERANG JAYA
+2026-01-28 | TNG eWallet | transfer | in | 6.1500 | 6.3500 | From TNG GO+
+2026-01-28 | TNG eWallet | purchase | out | 6.1500 | 0.2000 | Payment to SUBAIDAH HOLDING SDN. BHD
+2026-01-29 | TNG eWallet | transfer | in | 3.0000 | 3.2000 | From TNG GO+
+2026-01-29 | TNG eWallet | purchase | out | 3.0000 | 0.2000 | Payment to sin hong restaurant
+2026-01-29 | TNG eWallet | transfer | in | 1.5000 | 1.7000 | From TNG GO+
+2026-01-29 | TNG eWallet | transfer | out | 1.5000 | 0.2000 | To CHONG SIEW YEAN
+2026-01-29 | TNG eWallet | transfer | in | 5.0000 | 5.2000 | From TNG GO+
+2026-01-29 | TNG eWallet | transfer | out | 5.0000 | 0.2000 | To ROSNAH BINTI ABDUL WAHAB
+2026-01-29 | TNG eWallet | transfer | in | 6.0000 | 6.2000 | From TNG GO+
+2026-01-29 | TNG eWallet | purchase | out | 6.0000 | 0.2000 | Payment to TAN KHENG YEE
+2026-01-30 | TNG eWallet | transfer | in | 6.5000 | 6.7000 | From TNG GO+
+2026-01-30 | TNG eWallet | purchase | out | 6.5000 | 0.2000 | Payment to LIM HOW KHIAM
+2026-01-30 | TNG eWallet | transfer | in | 3.0000 | 3.2000 | From TNG GO+
+2026-01-30 | TNG eWallet | purchase | out | 3.0000 | 0.2000 | Payment to sin hong restaurant
+2026-01-31 | TNG eWallet | transfer | in | 12.0000 | 12.2000 | From TNG GO+
+2026-01-31 | TNG eWallet | purchase | out | 12.0000 | 0.2000 | Payment to OI WAH MENG
+2026-02-01 | TNG eWallet | transfer | in | 30.0000 | 30.2000 | From TNG GO+
+2026-02-01 | TNG eWallet | purchase | out | 30.0000 | 0.2000 | Payment to SHELL JALAN HOOI SOO NIBONG TEBAL
+2026-02-01 | TNG eWallet | transfer | in | 15.0000 | 15.2000 | From KHOR YING XIN
+2026-02-01 | TNG eWallet | transfer | out | 15.2000 | 0.0000 | To TNG GO+
+2026-02-02 | TNG eWallet | transfer | in | 3.0000 | 3.0000 | From TNG GO+
+2026-02-02 | TNG eWallet | transfer | out | 3.0000 | 0.0000 | To CHONG SIEW YEAN
+2026-02-02 | TNG eWallet | transfer | in | 7.9000 | 7.9000 | From TNG GO+
+2026-02-02 | TNG eWallet | transfer | out | 7.9000 | 0.0000 | To Fund Transfer
+2026-02-02 | TNG eWallet | transfer | in | 45.0000 | 45.0000 | From TNG GO+
+2026-02-02 | TNG eWallet | transfer | out | 45.0000 | 0.0000 | To Fund Transfer
+2026-02-03 | TNG eWallet | transfer | in | 3.0000 | 3.0000 | From TNG GO+
+2026-02-03 | TNG eWallet | transfer | out | 3.0000 | 0.0000 | To ROSNAH BINTI ABDUL WAHAB
+2026-02-04 | TNG eWallet | transfer | in | 8.4000 | 8.4000 | From TNG GO+
+2026-02-04 | TNG eWallet | transfer | out | 8.4000 | 0.0000 | To TAN JIT PAY
+2026-02-04 | TNG eWallet | transfer | in | 7.9500 | 7.9500 | From TNG GO+
+2026-02-04 | TNG eWallet | purchase | out | 7.9500 | 0.0000 | Payment to DOMMAL FOOD SERVICES SDN. BHD.
+2026-02-05 | TNG eWallet | transfer | in | 100.0000 | 100.0000 | TNG reload - source pending
+2026-02-05 | TNG eWallet | transfer | out | 100.0000 | 0.0000 | To TNG GO+
+2026-02-05 | TNG eWallet | transfer | in | 6.5000 | 6.5000 | From TNG GO+
+2026-02-05 | TNG eWallet | purchase | out | 6.5000 | 0.0000 | Payment to RESTAURANT BAN CHUAN
+2026-02-05 | TNG eWallet | transfer | in | 3.5000 | 3.5000 | From TNG GO+
+2026-02-05 | TNG eWallet | purchase | out | 3.5000 | 0.0000 | Payment to TANG SEONG CHEA
+2026-02-06 | TNG eWallet | transfer | in | 10.1000 | 10.1000 | From TNG GO+
+2026-02-06 | TNG eWallet | transfer | out | 10.1000 | 0.0000 | To TAN JIT PAY
+2026-02-09 | TNG eWallet | transfer | in | 9.9000 | 9.9000 | From TNG GO+
+2026-02-09 | TNG eWallet | transfer | out | 9.9000 | 0.0000 | To LEON WEI JUN
+2026-02-09 | TNG eWallet | transfer | in | 12.5000 | 12.5000 | From TNG GO+
+2026-02-09 | TNG eWallet | purchase | out | 12.5000 | 0.0000 | Payment to SUMMER DESSERT
+2026-02-09 | TNG eWallet | transfer | in | 35.0000 | 35.0000 | From TNG GO+
+2026-02-09 | TNG eWallet | purchase | out | 35.0000 | 0.0000 | Payment to CALTEX PRAI CHAI LENG PARK
+2026-02-10 | TNG eWallet | transfer | in | 26.0000 | 26.0000 | From TNG GO+
+2026-02-10 | TNG eWallet | purchase | out | 26.0000 | 0.0000 | Payment to Tealive
+2026-02-10 | TNG eWallet | transfer | in | 12.3000 | 12.3000 | From CHENG SOO YEE
+2026-02-10 | TNG eWallet | transfer | out | 12.3000 | 0.0000 | To TNG GO+
+2026-02-10 | TNG eWallet | transfer | in | 10.9000 | 10.9000 | From TNG GO+
+2026-02-10 | TNG eWallet | transfer | out | 10.9000 | 0.0000 | To LEON WEI JUN
+2026-02-10 | TNG eWallet | transfer | in | 6.0000 | 6.0000 | From linked card
+2026-02-10 | TNG eWallet | purchase | out | 6.0000 | 0.0000 | Payment to TAN KHENG YEE
+2026-02-10 | TNG eWallet | transfer | in | 100.0000 | 100.0000 | TNG reload - source pending
+2026-02-10 | TNG eWallet | transfer | out | 100.0000 | 0.0000 | To TNG GO+
+2026-02-11 | TNG eWallet | transfer | in | 2.0000 | 2.0000 | From TNG GO+
+2026-02-11 | TNG eWallet | transfer | out | 2.0000 | 0.0000 | To CHONG SIEW YEAN
+2026-02-11 | TNG eWallet | transfer | in | 6.0000 | 6.0000 | From TNG GO+
+2026-02-11 | TNG eWallet | purchase | out | 6.0000 | 0.0000 | Payment to HO CHIA YEONG
+2026-02-11 | TNG eWallet | transfer | in | 6.0000 | 6.0000 | From TNG GO+
+2026-02-11 | TNG eWallet | purchase | out | 6.0000 | 0.0000 | Payment to HOKKIE CURRY MEE CORNER
+2026-02-12 | TNG eWallet | transfer | in | 3.0000 | 3.0000 | From TNG GO+
+2026-02-12 | TNG eWallet | transfer | out | 3.0000 | 0.0000 | To ROSNAH BINTI ABDUL WAHAB
+2026-02-12 | TNG eWallet | transfer | in | 25.7000 | 25.7000 | From TNG GO+
+2026-02-12 | TNG eWallet | purchase | out | 25.7000 | 0.0000 | Payment to EMMA SEGAR ENTERPRISE
+2026-02-12 | TNG eWallet | transfer | in | 14.4000 | 14.4000 | From TNG GO+
+2026-02-12 | TNG eWallet | transfer | out | 14.4000 | 0.0000 | To LEON WEI JUN
+2026-02-12 | TNG eWallet | transfer | in | 7.2000 | 7.2000 | From KHOR YING XIN
+2026-02-12 | TNG eWallet | transfer | in | 10.0000 | 17.2000 | From TNG GO+
+2026-02-12 | TNG eWallet | purchase | out | 10.0000 | 7.2000 | Payment to QSR STORES SDN BHD
+2026-02-13 | TNG eWallet | purchase | out | 3.9000 | 3.3000 | Payment to MR DIY (H) SDN BHD
+2026-02-13 | TNG eWallet | purchase | out | 3.0000 | 0.3000 | Payment to TTATTEUTHAN MANNAM SDN. BHD.
+2026-02-14 | TNG eWallet | transfer | in | 6.0000 | 6.3000 | From TNG GO+
+2026-02-14 | TNG eWallet | purchase | out | 6.0000 | 0.3000 | Payment to HO CHIA YEONG
+2026-02-15 | TNG eWallet | transfer | in | 100.0000 | 100.3000 | TNG reload - source pending
+2026-02-15 | TNG eWallet | transfer | out | 100.3000 | 0.0000 | To TNG GO+
+2026-02-15 | TNG eWallet | transfer | in | 40.0000 | 40.0000 | From TNG GO+
+2026-02-15 | TNG eWallet | transfer | out | 40.0000 | 0.0000 | To YONG PUI WAH
+2026-02-15 | TNG eWallet | transfer | in | 100.0000 | 100.0000 | TNG reload - source pending
+2026-02-15 | TNG eWallet | transfer | out | 100.0000 | 0.0000 | To TNG GO+
+2026-02-15 | TNG eWallet | transfer | in | 100.0000 | 100.0000 | From TNG GO+
+2026-02-15 | TNG eWallet | transfer | out | 100.0000 | 0.0000 | To Fund Transfer
+2026-02-15 | TNG eWallet | transfer | in | 200.0000 | 200.0000 | From OOI HONG GEE
+2026-02-15 | TNG eWallet | transfer | out | 200.0000 | 0.0000 | To TNG GO+
+2026-02-16 | TNG eWallet | transfer | in | 16.8000 | 16.8000 | From TNG GO+
+2026-02-16 | TNG eWallet | purchase | out | 16.8000 | 0.0000 | Payment to LAU JUN SHAO
+2026-02-16 | TNG eWallet | transfer | in | 16.8000 | 16.8000 | From TAN CHIN SHENG
+2026-02-16 | TNG eWallet | transfer | out | 16.8000 | 0.0000 | To TNG GO+
+2026-02-18 | TNG eWallet | transfer | in | 10.0000 | 10.0000 | From TNG GO+
+2026-02-18 | TNG eWallet | purchase | out | 10.0000 | 0.0000 | Payment to U Mobile Sdn Bhd
+2026-02-22 | TNG eWallet | transfer | in | 30.0000 | 30.0000 | From TNG GO+
+2026-02-22 | TNG eWallet | purchase | out | 30.0000 | 0.0000 | Payment to Card Reload
+2026-02-22 | TNG eWallet | transfer | in | 40.0000 | 40.0000 | From TNG GO+
+2026-02-22 | TNG eWallet | purchase | out | 40.0000 | 0.0000 | Payment to SHELL JALAN HOOI SOO NIBONG TEBAL
+2026-02-23 | TNG eWallet | transfer | in | 2.7000 | 2.7000 | From TNG GO+
+2026-02-23 | TNG eWallet | transfer | out | 2.7000 | 0.0000 | To TAN JIT PAY
+2026-02-23 | TNG eWallet | transfer | in | 9.9000 | 9.9000 | From TNG GO+
+2026-02-23 | TNG eWallet | transfer | out | 9.9000 | 0.0000 | To LEON WEI JUN
+2026-02-23 | TNG eWallet | transfer | in | 16.3000 | 16.3000 | From TNG GO+
+2026-02-23 | TNG eWallet | purchase | out | 16.3000 | 0.0000 | Payment to SUMMER DESSERT
+2026-02-23 | TNG eWallet | transfer | in | 10.5000 | 10.5000 | From TNG GO+
+2026-02-23 | TNG eWallet | transfer | out | 10.5000 | 0.0000 | To Fund Transfer
+2026-02-24 | TNG eWallet | transfer | in | 14.4000 | 14.4000 | From TNG GO+
+2026-02-24 | TNG eWallet | transfer | out | 14.4000 | 0.0000 | To LEON WEI JUN
+2026-02-24 | TNG eWallet | transfer | in | 6.7000 | 6.7000 | From KHOR YING XIN
+2026-02-24 | TNG eWallet | transfer | in | 10.0000 | 16.7000 | From PBE
+2026-02-24 | TNG eWallet | transfer | out | 16.7000 | 0.0000 | To TNG GO+
+2026-02-24 | TNG eWallet | transfer | in | 3000.0000 | 3000.0000 | TNG reload - source pending
+2026-02-24 | TNG eWallet | transfer | out | 3000.0000 | 0.0000 | To TNG GO+
+2026-02-24 | TNG eWallet | transfer | in | 6.0000 | 6.0000 | From TNG GO+
+2026-02-24 | TNG eWallet | purchase | out | 6.0000 | 0.0000 | Payment to AIA General Berhad
+2026-02-25 | TNG eWallet | transfer | in | 6.0000 | 6.0000 | From TNG GO+
+2026-02-25 | TNG eWallet | transfer | out | 6.0000 | 0.0000 | To AZWAA SAFRINA NABILAA BINTI ABDUL JALIL
+2026-02-26 | TNG eWallet | transfer | in | 10.9000 | 10.9000 | From TNG GO+
+2026-02-26 | TNG eWallet | transfer | out | 10.9000 | 0.0000 | To LEON WEI JUN
+2026-02-26 | TNG eWallet | transfer | in | 2900.0000 | 2900.0000 | From TNG GO+
+2026-02-26 | TNG eWallet | transfer | out | 2900.0000 | 0.0000 | To FERTO OOI CHIN PING
+2026-02-26 | TNG eWallet | transfer | in | 1.5000 | 1.5000 | From TNG GO+
+2026-02-26 | TNG eWallet | transfer | out | 1.5000 | 0.0000 | To CHONG SIEW YEAN
+2026-02-27 | TNG eWallet | transfer | in | 3.0000 | 3.0000 | From TNG GO+
+2026-02-27 | TNG eWallet | purchase | out | 3.0000 | 0.0000 | Payment to sin hong restaurant
+2026-02-27 | TNG eWallet | transfer | in | 7.9500 | 7.9500 | From TNG GO+
+2026-02-27 | TNG eWallet | purchase | out | 7.9500 | 0.0000 | Payment to DOMMAL FOOD SERVICES SDN. BHD.
+2026-02-28 | TNG eWallet | transfer | in | 7.0000 | 7.0000 | From TNG GO+
+2026-02-28 | TNG eWallet | transfer | out | 7.0000 | 0.0000 | To WAI KEEN
+2026-02-28 | TNG eWallet | transfer | in | 10.9000 | 10.9000 | From TNG GO+
+2026-02-28 | TNG eWallet | purchase | out | 10.9000 | 0.0000 | Payment to AEON CO. (M) BHD.
+2026-02-28 | TNG eWallet | transfer | in | 0.3000 | 0.3000 | From TNG GO+
+2026-02-28 | TNG eWallet | purchase | out | 0.3000 | 0.0000 | Payment to AEON CO. (M) BHD.
+2026-02-28 | TNG eWallet | transfer | in | 8.0000 | 8.0000 | From KHOR YING XIN
+2026-03-01 | TNG eWallet | transfer | out | 6.0000 | 2.0000 | To FOO MEE LAN
+2026-03-02 | TNG eWallet | transfer | in | 3.0000 | 5.0000 | From TNG GO+
+2026-03-02 | TNG eWallet | purchase | out | 3.0000 | 2.0000 | Payment to sin hong restaurant
+2026-03-02 | TNG eWallet | transfer | in | 9.9000 | 11.9000 | From TNG GO+
+2026-03-02 | TNG eWallet | transfer | out | 9.9000 | 2.0000 | To LEON WEI JUN
+2026-03-02 | TNG eWallet | transfer | in | 7.0000 | 9.0000 | From TNG GO+
+2026-03-02 | TNG eWallet | purchase | out | 7.0000 | 2.0000 | Payment to LEE AUN PENG
+2026-03-03 | TNG eWallet | transfer | in | 10.9000 | 12.9000 | From TNG GO+
+2026-03-03 | TNG eWallet | transfer | out | 10.9000 | 2.0000 | To LEON WEI JUN
+2026-03-03 | TNG eWallet | transfer | in | 500.0000 | 502.0000 | TNG reload - source pending
+2026-03-03 | TNG eWallet | transfer | out | 502.0000 | 0.0000 | To TNG GO+
+2026-03-04 | TNG eWallet | transfer | in | 5.3000 | 5.3000 | From KHOR YING XIN
+2026-03-04 | TNG eWallet | transfer | in | 7.2500 | 12.5500 | From CHENG SOO YEE
+2026-03-04 | TNG eWallet | transfer | out | 12.5500 | 0.0000 | To TNG GO+
+2026-03-05 | TNG eWallet | transfer | in | 10.9000 | 10.9000 | From TNG GO+
+2026-03-05 | TNG eWallet | transfer | out | 10.9000 | 0.0000 | To LEON WEI JUN
+2026-03-05 | TNG eWallet | transfer | in | 500.0000 | 500.0000 | From TNG GO+
+2026-03-05 | TNG eWallet | transfer | out | 500.0000 | 0.0000 | To PBE
+2026-03-06 | TNG eWallet | transfer | in | 33.0000 | 33.0000 | From TNG GO+
+2026-03-06 | TNG eWallet | purchase | out | 33.0000 | 0.0000 | Payment to QSR STORES SDN BHD
+2026-03-06 | TNG eWallet | transfer | in | 22.0000 | 22.0000 | From CHENG SOO YEE
+2026-03-06 | TNG eWallet | transfer | out | 22.0000 | 0.0000 | To TNG GO+
+2026-03-06 | TNG eWallet | transfer | in | 14.4000 | 14.4000 | From TNG GO+
+2026-03-06 | TNG eWallet | transfer | out | 14.4000 | 0.0000 | To LEON WEI JUN
+2026-03-06 | TNG eWallet | transfer | in | 7.2000 | 7.2000 | From KHOR YING XIN
+2026-03-06 | TNG eWallet | transfer | out | 2.7000 | 4.5000 | To LEE CHIN HEE
+2026-03-07 | TNG eWallet | transport | out | 2.3000 | 2.2000 | Payment to PLUS - JAWI 07/03/2026 08:15 AM RM2.30 RM2.20
+2026-03-07 | TNG eWallet | transfer | in | 30.0000 | 32.2000 | From TNG GO+
+2026-03-07 | TNG eWallet | purchase | out | 30.0000 | 2.2000 | Payment to Maxis
+2026-03-07 | TNG eWallet | transfer | in | 30.0000 | 32.2000 | From TNG GO+
+2026-03-07 | TNG eWallet | purchase | out | 30.0000 | 2.2000 | Payment to HARBOR HAIR STUDIO
+2026-03-08 | TNG eWallet | transfer | in | 2.3000 | 4.5000 | From TNG GO+
+2026-03-08 | TNG eWallet | transport | out | 2.3000 | 2.2000 | Payment to PLUS - JURU 08/03/2026 05:58 PM RM2.30 RM2.20
+2026-03-09 | TNG eWallet | transfer | in | 6.1500 | 8.3500 | From TNG GO+
+2026-03-09 | TNG eWallet | purchase | out | 6.1500 | 2.2000 | Payment to SUBAIDAH HOLDING SDN. BHD
+2026-03-10 | TNG eWallet | transfer | in | 3.7000 | 5.9000 | From TNG GO+
+2026-03-10 | TNG eWallet | transfer | out | 3.7000 | 2.2000 | To TAN JIT PAY
+2026-03-10 | TNG eWallet | transfer | in | 3.5000 | 5.7000 | From TNG GO+
+2026-03-10 | TNG eWallet | purchase | out | 3.5000 | 2.2000 | Payment to TANG SEONG CHEA
+2026-03-11 | TNG eWallet | transfer | in | 3.0000 | 5.2000 | From TNG GO+
+2026-03-11 | TNG eWallet | purchase | out | 3.0000 | 2.2000 | Payment to sin hong restaurant
+2026-03-11 | TNG eWallet | transfer | in | 10.9000 | 13.1000 | From TNG GO+
+2026-03-11 | TNG eWallet | transfer | out | 10.9000 | 2.2000 | To LEON WEI JUN
+2026-03-11 | TNG eWallet | purchase | out | 2.0000 | 0.2000 | Payment to EMPOWER ELITE ENTERPRISE
+2026-03-12 | TNG eWallet | transfer | in | 4.0000 | 4.2000 | From TNG GO+
+2026-03-12 | TNG eWallet | transfer | out | 4.0000 | 0.2000 | To TAN JIT PAY
+2026-03-12 | TNG eWallet | transfer | in | 8.4500 | 8.6500 | From TNG GO+
+2026-03-12 | TNG eWallet | purchase | out | 8.4500 | 0.2000 | Payment to SUBAIDAH HOLDING SDN. BHD
+2026-03-12 | TNG eWallet | transfer | in | 7.2500 | 7.4500 | From TNG GO+
+2026-03-12 | TNG eWallet | purchase | out | 7.2500 | 0.2000 | Payment to PIZZA HUT RESTAURANTS SDN BHD
+2026-03-12 | TNG eWallet | transfer | in | 26.0100 | 26.2100 | From TNG GO+
+2026-03-12 | TNG eWallet | purchase | out | 26.0100 | 0.2000 | Payment to Lazada
+2026-03-13 | TNG eWallet | transfer | in | 4.0000 | 4.2000 | From TNG GO+
+2026-03-13 | TNG eWallet | transfer | out | 4.0000 | 0.2000 | To TAN JIT PAY
+2026-03-13 | TNG eWallet | transfer | in | 3.5000 | 3.7000 | From TNG GO+
+2026-03-13 | TNG eWallet | purchase | out | 3.5000 | 0.2000 | Payment to ALIBABA GARDEN SEAFOOD (CHONG)
+2026-03-13 | TNG eWallet | transfer | in | 100.0000 | 100.2000 | TNG reload - source pending
+2026-03-13 | TNG eWallet | transfer | out | 100.2000 | 0.0000 | To TNG GO+
+2026-03-13 | TNG eWallet | transfer | in | 27.0500 | 27.0500 | From TNG GO+
+2026-03-13 | TNG eWallet | purchase | out | 27.0500 | 0.0000 | Payment to PIZZA HUT RESTAURANTS SDN BHD
+2026-03-13 | TNG eWallet | transfer | in | 7.2500 | 7.2500 | From KHOR YING XIN
+2026-03-13 | TNG eWallet | transfer | in | 12.5500 | 19.8000 | From CHENG SOO YEE
+2026-03-13 | TNG eWallet | transfer | out | 19.8000 | 0.0000 | To TNG GO+
+2026-03-13 | TNG eWallet | transfer | in | 3.5000 | 3.5000 | From TNG GO+
+2026-03-13 | TNG eWallet | purchase | out | 3.5000 | 0.0000 | Payment to TANG SEONG CHEA
+2026-03-14 | TNG eWallet | transfer | in | 2.3000 | 2.3000 | From TNG GO+
+2026-03-14 | TNG eWallet | transport | out | 2.3000 | 0.0000 | Payment to PLUS - JAWI 14/03/2026 08:11 AM RM2.30 RM0.00
+2026-03-14 | TNG eWallet | transfer | in | 100.0000 | 100.0000 | TNG reload - source pending
+2026-03-14 | TNG eWallet | transfer | out | 100.0000 | 0.0000 | To TNG GO+
+2026-03-14 | TNG eWallet | transfer | in | 180.0000 | 180.0000 | From TNG GO+
+2026-03-14 | TNG eWallet | purchase | out | 180.0000 | 0.0000 | Payment to KRIANCO AUTO SUPPLIES SDN BHD
+2026-03-15 | TNG eWallet | transfer | in | 5.0000 | 5.0000 | From TNG GO+
+2026-03-15 | TNG eWallet | transfer | out | 5.0000 | 0.0000 | To AHMAD NASARUDDIN BIN SULAIMAN
+2026-03-15 | TNG eWallet | transfer | in | 100.0000 | 100.0000 | From PBE
+2026-03-15 | TNG eWallet | transfer | out | 100.0000 | 0.0000 | To TNG GO+
+2026-03-15 | TNG eWallet | transfer | in | 31.2500 | 31.2500 | From TNG GO+
+2026-03-15 | TNG eWallet | purchase | out | 31.2500 | 0.0000 | Payment to GTB - QR POS SMART-ACC SOLUTIONS SDN BHD
+2026-03-16 | TNG eWallet | transfer | in | 2.3000 | 2.3000 | From TNG GO+
+2026-03-16 | TNG eWallet | transport | out | 2.3000 | 0.0000 | Payment to PLUS - JURU 15/03/2026 05:45 PM RM2.30 RM0.00
+2026-03-16 | TNG eWallet | transfer | in | 3.5000 | 3.5000 | From TNG GO+
+2026-03-16 | TNG eWallet | purchase | out | 3.5000 | 0.0000 | Payment to ALIBABA GARDEN SEAFOOD (CHONG)
+2026-03-16 | TNG eWallet | transfer | in | 6.1500 | 6.1500 | From TNG GO+
+2026-03-16 | TNG eWallet | purchase | out | 6.1500 | 0.0000 | Payment to SUBAIDAH HOLDING SDN. BHD
+2026-03-17 | TNG eWallet | transfer | in | 5.3000 | 5.3000 | From TNG GO+
+2026-03-17 | TNG eWallet | purchase | out | 5.3000 | 0.0000 | Payment to Q BRIGHT RESOURCES
+2026-03-17 | TNG eWallet | transfer | in | 9.9000 | 9.9000 | From TNG GO+
+2026-03-17 | TNG eWallet | transfer | out | 9.9000 | 0.0000 | To LEON WEI JUN
+2026-03-18 | TNG eWallet | transfer | in | 40.0000 | 40.0000 | From TNG GO+
+2026-03-18 | TNG eWallet | purchase | out | 40.0000 | 0.0000 | Payment to U Mobile Sdn Bhd
+2026-03-18 | TNG eWallet | transfer | in | 23.5000 | 23.5000 | From TNG GO+
+2026-03-18 | TNG eWallet | purchase | out | 23.5000 | 0.0000 | Payment to QSR STORES SDN BHD
+2026-03-18 | TNG eWallet | transfer | in | 12.0000 | 12.0000 | From KHOR YING XIN
+2026-03-18 | TNG eWallet | transfer | out | 12.0000 | 0.0000 | To TNG GO+
+2026-03-19 | TNG eWallet | transfer | in | 100.0000 | 100.0000 | TNG reload - source pending
+2026-03-19 | TNG eWallet | transfer | out | 100.0000 | 0.0000 | To TNG GO+
+2026-03-19 | TNG eWallet | transfer | in | 21.8500 | 21.8500 | From TNG GO+
+2026-03-19 | TNG eWallet | purchase | out | 21.8500 | 0.0000 | Payment to Lotuss Seberang Jaya
+2026-03-20 | TNG eWallet | transfer | in | 2.3000 | 2.3000 | From TNG GO+
+2026-03-20 | TNG eWallet | transport | out | 2.3000 | 0.0000 | Payment to PLUS - JAWI 20/03/2026 08:35 AM RM2.30 RM0.00
+2026-03-23 | TNG eWallet | transfer | in | 2.3000 | 2.3000 | From TNG GO+
+2026-03-23 | TNG eWallet | transport | out | 2.3000 | 0.0000 | Payment to PLUS - JURU 23/03/2026 04:45 PM RM2.30 RM0.00
+2026-03-23 | TNG eWallet | transfer | in | 40.0000 | 40.0000 | From TNG GO+
+2026-03-23 | TNG eWallet | transfer | out | 40.0000 | 0.0000 | To Fund Transfer
+2026-03-24 | TNG eWallet | transfer | in | 6.1500 | 6.1500 | From TNG GO+
+2026-03-24 | TNG eWallet | purchase | out | 6.1500 | 0.0000 | Payment to SUBAIDAH HOLDING SDN. BHD
+2026-03-25 | TNG eWallet | transfer | in | 8.0000 | 8.0000 | From KHOR YING XIN
+2026-03-25 | TNG eWallet | transfer | in | 16.0000 | 24.0000 | From TNG GO+
+2026-03-25 | TNG eWallet | purchase | out | 16.0000 | 8.0000 | Payment to Lean Gaik Hokkien Mee
+2026-03-25 | TNG eWallet | transfer | in | 19.5000 | 27.5000 | From TNG GO+
+2026-03-25 | TNG eWallet | purchase | out | 19.5000 | 8.0000 | Payment to Lotuss Seberang Jaya
+2026-03-25 | TNG eWallet | transfer | in | 9.0000 | 17.0000 | From linked card
+2026-03-25 | TNG eWallet | purchase | out | 9.0000 | 8.0000 | Payment to HAROLDS BREAD (M) SDN BHD
+2026-03-26 | TNG eWallet | transfer | in | 100.0000 | 108.0000 | TNG reload - source pending
+2026-03-26 | TNG eWallet | transfer | out | 108.0000 | 0.0000 | To TNG GO+
+2026-03-26 | TNG eWallet | transfer | in | 12.5500 | 12.5500 | From TNG GO+
+2026-03-26 | TNG eWallet | purchase | out | 12.5500 | 0.0000 | Payment to PIZZA HUT RESTAURANTS SDN BHD
+2026-03-26 | TNG eWallet | transfer | in | 5.3000 | 5.3000 | From CHENG SOO YEE
+2026-03-27 | TNG eWallet | transfer | in | 10.9000 | 16.2000 | From TNG GO+
+2026-03-27 | TNG eWallet | transfer | out | 10.9000 | 5.3000 | To LEON WEI JUN
+2026-03-27 | TNG eWallet | transfer | in | 6.0000 | 11.3000 | From TNG GO+
+2026-03-27 | TNG eWallet | purchase | out | 6.0000 | 5.3000 | Payment to TAN KHENG YEE
+2026-03-28 | TNG eWallet | transport | out | 2.3000 | 3.0000 | Payment to PLUS - JAWI 28/03/2026 08:06 AM RM2.30 RM3.00
+2026-03-28 | TNG eWallet | transfer | in | 10.5000 | 13.5000 | From TNG GO+
+2026-03-28 | TNG eWallet | purchase | out | 10.5000 | 3.0000 | Payment to Tealive
+2026-03-29 | TNG eWallet | transport | out | 2.3000 | 0.7000 | Payment to PLUS - JURU 29/03/2026 05:16 PM RM2.30 RM0.70
+2026-03-30 | TNG eWallet | transfer | in | 12.0000 | 12.7000 | From TNG GO+
+2026-03-30 | TNG eWallet | transfer | out | 12.0000 | 0.7000 | To SALAEMAE HANISAH
+2026-03-30 | TNG eWallet | transfer | in | 6.0000 | 6.7000 | From KHOR YING XIN
+2026-03-30 | TNG eWallet | purchase | out | 5.0000 | 1.7000 | Payment to EMPOWER ELITE ENTERPRISE
+2026-03-31 | TNG eWallet | transfer | in | 45.0000 | 46.7000 | From TNG GO+
+2026-03-31 | TNG eWallet | purchase | out | 45.0000 | 1.7000 | Payment to Klinik Inderawasih
+2026-03-31 | TNG eWallet | transfer | in | 6.5000 | 8.2000 | From TNG GO+
+2026-03-31 | TNG eWallet | purchase | out | 6.5000 | 1.7000 | Payment to OI WAH MENG
+2026-03-31 | TNG eWallet | purchase | out | 1.5000 | 0.2000 | Payment to ALIBABA GARDEN SEAFOOD (CHONG)
+2026-03-31 | TNG eWallet | transfer | in | 6.0000 | 6.2000 | From TNG GO+
+2026-03-31 | TNG eWallet | purchase | out | 6.0000 | 0.2000 | Payment to HO CHIA YEONG
+2026-03-31 | TNG eWallet | transfer | in | 100.0000 | 100.2000 | TNG reload - source pending
+2026-03-31 | TNG eWallet | transfer | out | 100.2000 | 0.0000 | To TNG GO+
+2026-03-31 | TNG eWallet | transfer | in | 40.0000 | 40.0000 | From TNG GO+
+2026-03-31 | TNG eWallet | transfer | out | 40.0000 | 0.0000 | To Fund Transfer
+2026-03-31 | TNG eWallet | transfer | in | 7.0000 | 7.0000 | From TNG GO+
+2026-03-31 | TNG eWallet | purchase | out | 7.0000 | 0.0000 | Payment to QSR STORES SDN BHD
+2026-04-01 | TNG eWallet | transfer | in | 4.0000 | 4.0000 | From TNG GO+
+2026-04-01 | TNG eWallet | transfer | out | 4.0000 | 0.0000 | To ROSNAH BINTI ABDUL WAHAB
+2026-04-02 | TNG eWallet | transfer | in | 3.0000 | 3.0000 | From TNG GO+
+2026-04-02 | TNG eWallet | transfer | out | 3.0000 | 0.0000 | To TAN JIT PAY
+2026-04-02 | TNG eWallet | transfer | in | 14.5000 | 14.5000 | From TNG GO+
+2026-04-02 | TNG eWallet | purchase | out | 14.5000 | 0.0000 | Payment to PIZZA HUT RESTAURANTS SDN BHD
+2026-04-02 | TNG eWallet | transfer | in | 7.2500 | 7.2500 | From KHOR YING XIN
+2026-04-03 | TNG eWallet | transfer | out | 3.5000 | 3.7500 | To TAN JIT PAY
+2026-04-03 | TNG eWallet | transfer | in | 4.1000 | 7.8500 | From TNG GO+
+2026-04-03 | TNG eWallet | purchase | out | 4.1000 | 3.7500 | Payment to Lotuss Seberang Jaya
+2026-04-03 | TNG eWallet | transfer | in | 5.5000 | 9.2500 | From TNG GO+
+2026-04-03 | TNG eWallet | purchase | out | 5.5000 | 3.7500 | Payment to MR DIY (H) SDN BHD
+2026-04-03 | TNG eWallet | transfer | in | 9.0000 | 12.7500 | From TNG GO+
+2026-04-03 | TNG eWallet | purchase | out | 9.0000 | 3.7500 | Payment to HAROLDS BREAD (M) SDN BHD
+2026-04-04 | TNG eWallet | transport | out | 2.3000 | 1.4500 | Payment to PLUS - JAWI 04/04/2026 08:27 AM RM2.30 RM1.45
+2026-04-05 | TNG eWallet | transfer | in | 2.3000 | 3.7500 | From TNG GO+
+2026-04-05 | TNG eWallet | transport | out | 2.3000 | 1.4500 | Payment to PLUS - JURU 05/04/2026 05:19 PM RM2.30 RM1.45
+2026-04-06 | TNG eWallet | transfer | in | 5.0000 | 6.4500 | From TNG GO+
+2026-04-06 | TNG eWallet | transfer | out | 5.0000 | 1.4500 | To ROSNAH BINTI ABDUL WAHAB
+2026-04-07 | TNG eWallet | transfer | in | 9.9000 | 11.3500 | From TNG GO+
+2026-04-07 | TNG eWallet | transfer | out | 9.9000 | 1.4500 | To LEON WEI JUN
+2026-04-08 | TNG eWallet | transfer | in | 100.0000 | 101.4500 | TNG reload - source pending
+2026-04-08 | TNG eWallet | transfer | out | 101.4500 | 0.0000 | To TNG GO+
+2026-04-08 | TNG eWallet | transfer | in | 10.9000 | 10.9000 | From TNG GO+
+2026-04-08 | TNG eWallet | transfer | out | 10.9000 | 0.0000 | To LEON WEI JUN
+2026-04-08 | TNG eWallet | transfer | in | 6.0000 | 6.0000 | From TNG GO+
+2026-04-08 | TNG eWallet | purchase | out | 6.0000 | 0.0000 | Payment to Wan Tan Mee
+2026-04-09 | TNG eWallet | transfer | in | 6.0000 | 6.0000 | From TNG GO+
+2026-04-09 | TNG eWallet | purchase | out | 6.0000 | 0.0000 | Payment to LEE AUN PENG
+2026-04-10 | TNG eWallet | transfer | in | 21.9500 | 21.9500 | From TNG GO+
+2026-04-10 | TNG eWallet | purchase | out | 21.9500 | 0.0000 | Payment to McDonald's
+2026-04-10 | TNG eWallet | transfer | in | 11.0000 | 11.0000 | From KHOR YING XIN
+2026-04-10 | TNG eWallet | transfer | out | 11.0000 | 0.0000 | To TNG GO+
+2026-04-10 | TNG eWallet | transfer | in | 6.0000 | 6.0000 | From TNG GO+
+2026-04-10 | TNG eWallet | purchase | out | 6.0000 | 0.0000 | Payment to TAN KHENG YEE
+2026-04-10 | TNG eWallet | transfer | in | 3.5000 | 3.5000 | From TNG GO+
+2026-04-10 | TNG eWallet | purchase | out | 3.5000 | 0.0000 | Payment to TANG SEONG CHEA
+2026-04-11 | TNG eWallet | transfer | in | 2.3000 | 2.3000 | From TNG GO+
+2026-04-11 | TNG eWallet | transport | out | 2.3000 | 0.0000 | Payment to PLUS - JAWI 11/04/2026 08:26 AM RM2.30 RM0.00
+2026-04-11 | TNG eWallet | transfer | in | 15.0000 | 15.0000 | From TNG GO+
+2026-04-11 | TNG eWallet | purchase | out | 15.0000 | 0.0000 | Payment to HEITECH PADU BERHAD
+2026-04-12 | TNG eWallet | transfer | in | 2.3000 | 2.3000 | From TNG GO+
+2026-04-12 | TNG eWallet | transport | out | 2.3000 | 0.0000 | Payment to PLUS - JURU 12/04/2026 05:01 PM RM2.30 RM0.00
+2026-04-13 | TNG eWallet | transfer | in | 6.1500 | 6.1500 | From TNG GO+
+2026-04-13 | TNG eWallet | purchase | out | 6.1500 | 0.0000 | Payment to SUBAIDAH HOLDING SDN. BHD
+2026-04-13 | TNG eWallet | transfer | in | 9.9000 | 9.9000 | From TNG GO+
+2026-04-13 | TNG eWallet | transfer | out | 9.9000 | 0.0000 | To LEON WEI JUN
+2026-04-14 | TNG eWallet | transfer | in | 3.0000 | 3.0000 | From TNG GO+
+2026-04-14 | TNG eWallet | purchase | out | 3.0000 | 0.0000 | Payment to sin hong restaurant
+2026-04-14 | TNG eWallet | transfer | in | 100.0000 | 100.0000 | TNG reload - source pending
+2026-04-14 | TNG eWallet | transfer | out | 100.0000 | 0.0000 | To TNG GO+
+2026-04-14 | TNG eWallet | transfer | in | 21.8000 | 21.8000 | From TNG GO+
+2026-04-14 | TNG eWallet | purchase | out | 21.8000 | 0.0000 | Payment to QSR STORES SDN BHD
+2026-04-14 | TNG eWallet | transfer | in | 11.0000 | 11.0000 | From KHOR YING XIN
+2026-04-14 | TNG eWallet | transfer | out | 11.0000 | 0.0000 | To TNG GO+
+2026-04-15 | TNG eWallet | transfer | in | 5.0000 | 5.0000 | From TNG GO+
+2026-04-15 | TNG eWallet | transfer | out | 5.0000 | 0.0000 | To ROSNAH BINTI ABDUL WAHAB
+2026-04-15 | TNG eWallet | transfer | in | 8.5000 | 8.5000 | From TNG GO+
+2026-04-15 | TNG eWallet | purchase | out | 8.5000 | 0.0000 | Payment to NASI AYAM
+2026-04-15 | TNG eWallet | transfer | in | 9.0000 | 9.0000 | From TNG GO+
+2026-04-15 | TNG eWallet | purchase | out | 9.0000 | 0.0000 | Payment to HAROLDS BREAD (M) SDN BHD
+2026-04-16 | TNG eWallet | transfer | in | 4.0000 | 4.0000 | From TNG GO+
+2026-04-16 | TNG eWallet | transfer | out | 4.0000 | 0.0000 | To TAN JIT PAY
+2026-04-16 | TNG eWallet | transfer | in | 9.4500 | 9.4500 | From TNG GO+
+2026-04-16 | TNG eWallet | purchase | out | 9.4500 | 0.0000 | Payment to SUBAIDAH HOLDING SDN. BHD
+2026-04-17 | TNG eWallet | transfer | in | 40.0000 | 40.0000 | From TNG GO+
+2026-04-17 | TNG eWallet | purchase | out | 40.0000 | 0.0000 | Payment to U Mobile Sdn Bhd
+2026-04-17 | TNG eWallet | transfer | in | 4.0000 | 4.0000 | From TNG GO+
+2026-04-17 | TNG eWallet | transfer | out | 4.0000 | 0.0000 | To TAN JIT PAY
+2026-04-17 | TNG eWallet | transfer | in | 14.4000 | 14.4000 | From TNG GO+
+2026-04-17 | TNG eWallet | transfer | out | 14.4000 | 0.0000 | To LEON WEI JUN
+2026-04-17 | TNG eWallet | transfer | in | 7.2000 | 7.2000 | From KHOR YING XIN
+2026-04-18 | TNG eWallet | transport | out | 2.3000 | 4.9000 | Payment to PLUS - JAWI 18/04/2026 08:19 AM RM2.30 RM4.90
+2026-04-18 | TNG eWallet | transfer | in | 100.0000 | 104.9000 | TNG reload - source pending
+2026-04-18 | TNG eWallet | transfer | out | 104.9000 | 0.0000 | To TNG GO+
+2026-04-18 | TNG eWallet | transfer | in | 30.0000 | 30.0000 | From TNG GO+
+2026-04-18 | TNG eWallet | purchase | out | 30.0000 | 0.0000 | Payment to HARBOR HAIR STUDIO
+2026-04-18 | TNG eWallet | transfer | in | 70.0000 | 70.0000 | From OOI HONG GEE
+2026-04-18 | TNG eWallet | transfer | out | 70.0000 | 0.0000 | To TNG GO+
+2026-04-18 | TNG eWallet | transfer | in | 3.0000 | 3.0000 | From TNG GO+
+2026-04-18 | TNG eWallet | purchase | out | 3.0000 | 0.0000 | Payment to MIX-ICONIC POINT,MLK
+2026-04-19 | TNG eWallet | transfer | in | 2.3000 | 2.3000 | From TNG GO+
+2026-04-19 | TNG eWallet | transport | out | 2.3000 | 0.0000 | Payment to PLUS - JURU 19/04/2026 05:39 PM RM2.30 RM0.00
+2026-04-19 | TNG eWallet | transfer | in | 2.5000 | 2.5000 | From TNG GO+
+2026-04-19 | TNG eWallet | transfer | out | 2.5000 | 0.0000 | To Fund Transfer
+2026-04-20 | TNG eWallet | transfer | in | 10.9000 | 10.9000 | From TNG GO+
+2026-04-20 | TNG eWallet | transfer | out | 10.9000 | 0.0000 | To LEON WEI JUN
+2026-04-20 | TNG eWallet | transfer | in | 70.0000 | 70.0000 | From TNG GO+
+2026-04-20 | TNG eWallet | transfer | out | 70.0000 | 0.0000 | To Fund Transfer
+2026-04-20 | TNG eWallet | transfer | in | 12.7000 | 12.7000 | From TNG GO+
+2026-04-20 | TNG eWallet | purchase | out | 12.7000 | 0.0000 | Payment to SUMMER DESSERT
+2026-04-21 | TNG eWallet | transfer | in | 6.5000 | 6.5000 | From TNG GO+
+2026-04-21 | TNG eWallet | purchase | out | 6.5000 | 0.0000 | Payment to RESTAURANT BAN CHUAN
+2026-04-21 | TNG eWallet | transfer | in | 3.0000 | 3.0000 | From CHENG SOO YEE
+2026-04-22 | TNG eWallet | transfer | in | 11.3500 | 14.3500 | From TNG GO+
+2026-04-22 | TNG eWallet | purchase | out | 11.3500 | 3.0000 | Payment to McDonald's
+2026-04-22 | TNG eWallet | transfer | in | 6.0000 | 9.0000 | From TNG GO+
+2026-04-22 | TNG eWallet | purchase | out | 6.0000 | 3.0000 | Payment to Wan Tan Mee
+2026-04-23 | TNG eWallet | purchase | out | 3.0000 | 0.0000 | Payment to sin hong restaurant
+2026-04-23 | TNG eWallet | transfer | in | 10.9000 | 10.9000 | From TNG GO+
+2026-04-23 | TNG eWallet | transfer | out | 10.9000 | 0.0000 | To LEON WEI JUN
+2026-04-23 | TNG eWallet | transfer | in | 6.6000 | 6.6000 | From TNG GO+
+2026-04-23 | TNG eWallet | purchase | out | 6.6000 | 0.0000 | Payment to SUMMER DESSERT
+2026-04-23 | TNG eWallet | transfer | in | 6.0000 | 6.0000 | From TNG GO+
+2026-04-23 | TNG eWallet | purchase | out | 6.0000 | 0.0000 | Payment to Wan Tan Mee
+2026-04-23 | TNG eWallet | transfer | in | 3.5000 | 3.5000 | From TNG GO+
+2026-04-23 | TNG eWallet | purchase | out | 3.5000 | 0.0000 | Payment to TANG SEONG CHEA
+2026-04-24 | TNG eWallet | transfer | in | 100.0000 | 100.0000 | TNG reload - source pending
+2026-04-24 | TNG eWallet | transfer | out | 100.0000 | 0.0000 | To TNG GO+
+2026-04-24 | TNG eWallet | transfer | in | 26.5000 | 26.5000 | From TNG GO+
+2026-04-24 | TNG eWallet | purchase | out | 26.5000 | 0.0000 | Payment to QSR STORES SDN BHD
+2026-04-24 | TNG eWallet | transfer | in | 7.0000 | 7.0000 | From TNG GO+
+2026-04-24 | TNG eWallet | transfer | out | 7.0000 | 0.0000 | To MYAT MYAT MAW
+2026-04-24 | TNG eWallet | transfer | in | 3.5000 | 3.5000 | From TNG GO+
+2026-04-24 | TNG eWallet | transfer | out | 3.5000 | 0.0000 | To Fund Transfer
+2026-04-25 | TNG eWallet | transfer | in | 2.3000 | 2.3000 | From TNG GO+
+2026-04-25 | TNG eWallet | transport | out | 2.3000 | 0.0000 | Payment to PLUS - JAWI 25/04/2026 08:13 AM RM2.30 RM0.00
+2026-04-26 | TNG eWallet | transfer | in | 2.3000 | 2.3000 | From TNG GO+
+2026-04-26 | TNG eWallet | transport | out | 2.3000 | 0.0000 | Payment to PLUS - JURU 26/04/2026 05:56 PM RM2.30 RM0.00
+2026-04-27 | TNG eWallet | transfer | in | 8.9500 | 8.9500 | From TNG GO+
+2026-04-27 | TNG eWallet | purchase | out | 8.9500 | 0.0000 | Payment to SUBAIDAH HOLDING SDN. BHD
+2026-04-28 | TNG eWallet | transfer | in | 4.0000 | 4.0000 | From TNG GO+
+2026-04-28 | TNG eWallet | transfer | out | 4.0000 | 0.0000 | To TAN JIT PAY
+2026-04-28 | TNG eWallet | transfer | in | 14.4000 | 14.4000 | From TNG GO+
+2026-04-28 | TNG eWallet | transfer | out | 14.4000 | 0.0000 | To LEON WEI JUN
+2026-04-28 | TNG eWallet | transfer | in | 7.2000 | 7.2000 | From KHOR YING XIN
+2026-04-29 | TNG eWallet | transfer | in | 8.0000 | 15.2000 | From TNG GO+
+2026-04-29 | TNG eWallet | transfer | out | 8.0000 | 7.2000 | To AUNG SAN PHYO
+2026-04-30 | TNG eWallet | transfer | out | 4.0000 | 3.2000 | To TAN JIT PAY
+2026-04-30 | TNG eWallet | transfer | in | 9.9000 | 13.1000 | From TNG GO+
+2026-04-30 | TNG eWallet | transfer | out | 9.9000 | 3.2000 | To LEON WEI JUN
+2026-05-01 | TNG eWallet | transport | out | 2.3000 | 0.9000 | Payment to PLUS - JAWI 01/05/2026 08:31 AM RM2.30 RM0.90
+2026-05-01 | TNG eWallet | transfer | in | 10.5000 | 11.4000 | From TNG GO+
+2026-05-01 | TNG eWallet | purchase | out | 10.5000 | 0.9000 | Payment to Tealive
+2026-05-02 | TNG eWallet | transfer | in | 3.8000 | 4.7000 | From TNG GO+
+2026-05-02 | TNG eWallet | purchase | out | 3.8000 | 0.9000 | Payment to GTB - QR POS SMART-ACC SOLUTIONS SDN BHD
+2026-05-03 | TNG eWallet | transfer | in | 2.3000 | 3.2000 | From TNG GO+
+2026-05-03 | TNG eWallet | transport | out | 2.3000 | 0.9000 | Payment to PLUS - JURU 03/05/2026 06:04 PM RM2.30 RM0.90
+2026-05-04 | TNG eWallet | transfer | in | 3.5000 | 4.4000 | From TNG GO+
+2026-05-04 | TNG eWallet | transfer | out | 3.5000 | 0.9000 | To TAN JIT PAY
+2026-05-04 | TNG eWallet | transfer | in | 100.0000 | 100.9000 | TNG reload - source pending
+2026-05-04 | TNG eWallet | transfer | out | 100.9000 | 0.0000 | To TNG GO+
+2026-05-04 | TNG eWallet | transfer | in | 19.0000 | 19.0000 | From TNG GO+
+2026-05-04 | TNG eWallet | purchase | out | 19.0000 | 0.0000 | Payment to Lotuss Seberang Jaya
+2026-05-05 | TNG eWallet | transfer | in | 30.6000 | 30.6000 | From TNG GO+
+2026-05-05 | TNG eWallet | purchase | out | 30.6000 | 0.0000 | Payment to McDonald's
+2026-05-05 | TNG eWallet | transfer | in | 19.0000 | 19.0000 | From KHOR YING XIN
+2026-05-05 | TNG eWallet | transfer | out | 19.0000 | 0.0000 | To TNG GO+
+2026-05-06 | TNG eWallet | transfer | in | 6.0000 | 6.0000 | From TNG GO+
+2026-05-06 | TNG eWallet | transfer | out | 6.0000 | 0.0000 | To SALAEMAE HANISAH
+2026-05-07 | TNG eWallet | transfer | in | 3.0000 | 3.0000 | From TNG GO+
+2026-05-07 | TNG eWallet | purchase | out | 3.0000 | 0.0000 | Payment to sin hong restaurant
+2026-05-07 | TNG eWallet | transfer | in | 17.0000 | 17.0000 | From TNG GO+
+2026-05-07 | TNG eWallet | purchase | out | 17.0000 | 0.0000 | Payment to QSR STORES SDN BHD
+2026-05-07 | TNG eWallet | transfer | in | 8.0000 | 8.0000 | From KHOR YING XIN
+2026-05-07 | TNG eWallet | transfer | in | 11.7000 | 19.7000 | From TNG GO+
+2026-05-07 | TNG eWallet | purchase | out | 11.7000 | 8.0000 | Payment to Lotuss Seberang Jaya
+2026-05-07 | TNG eWallet | purchase | out | 2.9000 | 5.1000 | Payment to MR DIY (H) SDN BHD
+2026-05-07 | TNG eWallet | transport | out | 2.3000 | 2.8000 | Payment to PLUS - JAWI 07/05/2026 09:27 PM RM2.30 RM2.80
+2026-05-08 | TNG eWallet | transfer | in | 100.0000 | 102.8000 | TNG reload - source pending
+2026-05-08 | TNG eWallet | transfer | out | 102.8000 | 0.0000 | To TNG GO+
+2026-05-08 | TNG eWallet | transfer | in | 200.0000 | 200.0000 | TNG reload - source pending
+2026-05-08 | TNG eWallet | transfer | out | 200.0000 | 0.0000 | To TNG GO+
+2026-05-08 | TNG eWallet | transfer | in | 280.0000 | 280.0000 | From TNG GO+
+2026-05-08 | TNG eWallet | transfer | out | 280.0000 | 0.0000 | To ANG KIEN SENG
+2026-05-08 | TNG eWallet | transfer | in | 29.8300 | 29.8300 | From TNG GO+
+2026-05-08 | TNG eWallet | purchase | out | 29.8300 | 0.0000 | Payment to GWP
+2026-05-08 | TNG eWallet | transfer | in | 20.3900 | 20.3900 | From TNG GO+
+2026-05-08 | TNG eWallet | purchase | out | 20.3900 | 0.0000 | Payment to GWP
+2026-05-09 | TNG eWallet | transfer | in | 200.0000 | 200.0000 | TNG reload - source pending
+2026-05-09 | TNG eWallet | transfer | out | 200.0000 | 0.0000 | To TNG GO+
+2026-05-09 | TNG eWallet | transfer | in | 7.0500 | 7.0500 | From TNG GO+
+2026-05-09 | TNG eWallet | transport | out | 7.0500 | 0.0000 | Payment to PLUS - IPOH UTARA 09/05/2026 12:44 PM RM7.05 RM0.00
+2026-05-10 | TNG eWallet | transfer | in | 7.0500 | 7.0500 | From TNG GO+
+2026-05-10 | TNG eWallet | transport | out | 7.0500 | 0.0000 | Payment to PLUS - TAIPING UTARA 10/05/2026 11:26 AM RM7.05 RM0.00
+2026-05-11 | TNG eWallet | transfer | in | 2.3000 | 2.3000 | From TNG GO+
+2026-05-11 | TNG eWallet | transport | out | 2.3000 | 0.0000 | Payment to PLUS - JURU 11/05/2026 02:47 PM RM2.30 RM0.00
+2026-05-12 | TNG eWallet | transfer | in | 8.0000 | 8.0000 | From TNG GO+
+2026-05-12 | TNG eWallet | purchase | out | 8.0000 | 0.0000 | Payment to QSR STORES SDN BHD
+2026-05-12 | TNG eWallet | transfer | in | 9.0000 | 9.0000 | From TNG GO+
+2026-05-12 | TNG eWallet | purchase | out | 9.0000 | 0.0000 | Payment to Lotuss Seberang Jaya
+2026-05-13 | TNG eWallet | transfer | in | 3.0000 | 3.0000 | From TNG GO+
+2026-05-13 | TNG eWallet | purchase | out | 3.0000 | 0.0000 | Payment to sin hong restaurant
+2026-05-13 | TNG eWallet | transfer | in | 9.9000 | 9.9000 | From TNG GO+
+2026-05-13 | TNG eWallet | transfer | out | 9.9000 | 0.0000 | To LEON WEI JUN
+2026-05-13 | TNG eWallet | transfer | in | 9.5000 | 9.5000 | From TNG GO+
+2026-05-13 | TNG eWallet | purchase | out | 9.5000 | 0.0000 | Payment to SUMMER DESSERT
+2026-05-13 | TNG eWallet | transfer | in | 6.0000 | 6.0000 | From TNG GO+
+2026-05-13 | TNG eWallet | purchase | out | 6.0000 | 0.0000 | Payment to Wan Tan Mee
+2026-05-13 | TNG eWallet | transfer | in | 3.5000 | 3.5000 | From TNG GO+
+2026-05-13 | TNG eWallet | purchase | out | 3.5000 | 0.0000 | Payment to TANG SEONG CHEA
+2026-05-13 | TNG eWallet | transfer | in | 6.5000 | 6.5000 | From TNG GO+
+2026-05-13 | TNG eWallet | purchase | out | 6.5000 | 0.0000 | Payment to 99 Speedmart
+2026-05-14 | TNG eWallet | transfer | in | 8.0000 | 8.0000 | From TNG GO+
+2026-05-14 | TNG eWallet | purchase | out | 8.0000 | 0.0000 | Payment to QSR STORES SDN BHD
+2026-05-15 | TNG eWallet | transfer | in | 4.0000 | 4.0000 | From TNG GO+
+2026-05-15 | TNG eWallet | transfer | out | 4.0000 | 0.0000 | To TAN JIT PAY
+2026-05-15 | TNG eWallet | transfer | in | 6.5000 | 6.5000 | From TNG GO+
+2026-05-15 | TNG eWallet | purchase | out | 6.5000 | 0.0000 | Payment to HO CHIA YEONG
+2026-05-16 | TNG eWallet | transfer | in | 2.3000 | 2.3000 | From TNG GO+
+2026-05-16 | TNG eWallet | transport | out | 2.3000 | 0.0000 | Payment to PLUS - JAWI 16/05/2026 08:32 AM RM2.30 RM0.00
+2026-05-16 | TNG eWallet | transfer | in | 60.0000 | 60.0000 | From TNG GO+
+2026-05-16 | TNG eWallet | transfer | out | 60.0000 | 0.0000 | To Fund Transfer
+2026-05-17 | TNG eWallet | transfer | in | 40.0000 | 40.0000 | From TNG GO+
+2026-05-17 | TNG eWallet | purchase | out | 40.0000 | 0.0000 | Payment to U Mobile Sdn Bhd
+2026-05-17 | TNG eWallet | transfer | in | 2.0000 | 2.0000 | From TNG GO+
+2026-05-17 | TNG eWallet | purchase | out | 2.0000 | 0.0000 | Payment to Penang Port Sdn. Bhd.
+2026-05-17 | TNG eWallet | transfer | in | 2.3000 | 2.3000 | From TNG GO+
+2026-05-17 | TNG eWallet | transport | out | 2.3000 | 0.0000 | Payment to PLUS - JURU 17/05/2026 08:35 PM RM2.30 RM0.00
+2026-05-17 | TNG eWallet | transfer | in | 50.0000 | 50.0000 | TNG reload - source pending
+2026-05-17 | TNG eWallet | transfer | out | 50.0000 | 0.0000 | To TNG GO+
+2026-05-17 | TNG eWallet | transfer | in | 30.0000 | 30.0000 | From TNG GO+
+2026-05-17 | TNG eWallet | transfer | out | 30.0000 | 0.0000 | To Fund Transfer
+2026-05-19 | TNG eWallet | transfer | in | 8.5000 | 8.5000 | From TNG GO+
+2026-05-19 | TNG eWallet | purchase | out | 8.5000 | 0.0000 | Payment to NASI AYAM
+2026-05-19 | TNG eWallet | transfer | in | 5.5000 | 5.5000 | From TNG GO+
+2026-05-19 | TNG eWallet | purchase | out | 5.5000 | 0.0000 | Payment to Lotuss Seberang Jaya
+2026-05-22 | TNG eWallet | transfer | in | 50.0000 | 50.0000 | TNG reload - source pending
+2026-05-22 | TNG eWallet | transfer | out | 50.0000 | 0.0000 | To TNG GO+
+2026-05-22 | TNG eWallet | transfer | in | 22.3100 | 22.3100 | From TNG GO+
+2026-05-22 | TNG eWallet | purchase | out | 22.3100 | 0.0000 | Payment to GWP
+2026-05-23 | TNG eWallet | transfer | in | 2.0000 | 2.0000 | From TNG GO+
+2026-05-23 | TNG eWallet | purchase | out | 2.0000 | 0.0000 | Payment to Sunway Integrated Parking Sdn Bhd
+2026-05-23 | TNG eWallet | transfer | in | 8.0000 | 8.0000 | From TNG GO+
+2026-05-23 | TNG eWallet | purchase | out | 8.0000 | 0.0000 | Payment to QSR STORES SDN BHD
+2026-05-24 | TNG eWallet | transfer | in | 8.0000 | 8.0000 | From TNG GO+
+2026-05-24 | TNG eWallet | purchase | out | 8.0000 | 0.0000 | Payment to QSR STORES SDN BHD
+2026-05-26 | TNG eWallet | transfer | in | 7.0000 | 7.0000 | From TNG GO+
+2026-05-26 | TNG eWallet | purchase | out | 7.0000 | 0.0000 | Payment to LEE AUN PENG
+2026-05-27 | TNG eWallet | transfer | in | 10.0000 | 10.0000 | From TNG GO+
+2026-05-27 | TNG eWallet | purchase | out | 10.0000 | 0.0000 | Payment to QSR STORES SDN BHD
+2026-05-28 | TNG eWallet | transfer | in | 2.5000 | 2.5000 | From TNG GO+
+2026-05-28 | TNG eWallet | purchase | out | 2.5000 | 0.0000 | Payment to MR DIY (H) SDN BHD
+2026-05-29 | TNG eWallet | transfer | in | 6.0000 | 6.0000 | From TNG GO+
+2026-05-29 | TNG eWallet | transfer | out | 6.0000 | 0.0000 | To ONG SWEE ENG
+2026-05-29 | TNG eWallet | transfer | in | 50.0000 | 50.0000 | TNG reload - source pending
+2026-05-29 | TNG eWallet | transfer | out | 50.0000 | 0.0000 | To TNG GO+
+2026-05-29 | TNG eWallet | transfer | in | 5.0000 | 5.0000 | From TNG GO+
+2026-05-29 | TNG eWallet | transfer | out | 5.0000 | 0.0000 | To ONG SWEE ENG
+2026-05-29 | TNG eWallet | transfer | in | 2.0000 | 2.0000 | From TNG GO+
+2026-05-29 | TNG eWallet | purchase | out | 2.0000 | 0.0000 | Payment to Sunway Integrated Parking Sdn Bhd
+2026-05-30 | TNG eWallet | transfer | in | 2.3000 | 2.3000 | From TNG GO+
+2026-05-30 | TNG eWallet | transport | out | 2.3000 | 0.0000 | Payment to PLUS - JAWI 30/05/2026 08:27 AM RM2.30 RM0.00
+2026-05-31 | TNG eWallet | transfer | in | 40.3500 | 40.3500 | From TNG GO+
+2026-05-31 | TNG eWallet | purchase | out | 40.3500 | 0.0000 | Payment to GWP
+2026-06-01 | TNG eWallet | transfer | in | 50.0000 | 50.0000 | TNG reload - source pending
+2026-06-01 | TNG eWallet | transfer | out | 50.0000 | 0.0000 | To TNG GO+
+2026-06-01 | TNG eWallet | transfer | in | 2.3000 | 2.3000 | From TNG GO+
+2026-06-01 | TNG eWallet | transport | out | 2.3000 | 0.0000 | Payment to PLUS - JURU 01/06/2026 03:08 PM RM2.30 RM0.00
+2026-06-01 | TNG eWallet | transfer | in | 8.3900 | 8.3900 | From TNG GO+
+2026-06-01 | TNG eWallet | purchase | out | 8.3900 | 0.0000 | Payment to GWP
+2026-06-02 | TNG eWallet | transfer | in | 6.0000 | 6.0000 | From TNG GO+
+2026-06-02 | TNG eWallet | purchase | out | 6.0000 | 0.0000 | Payment to NG CHEY HUA
+2026-06-04 | TNG eWallet | transfer | in | 3.5000 | 3.5000 | From TNG GO+
+2026-06-04 | TNG eWallet | purchase | out | 3.5000 | 0.0000 | Payment to TANG SEONG CHEA
+2026-06-06 | TNG eWallet | transfer | in | 2.3000 | 2.3000 | From TNG GO+
+2026-06-06 | TNG eWallet | transport | out | 2.3000 | 0.0000 | Payment to PLUS - JAWI 06/06/2026 08:48 AM RM2.30 RM0.00
+2026-06-07 | TNG eWallet | transfer | in | 2.3000 | 2.3000 | From TNG GO+
+2026-06-07 | TNG eWallet | transport | out | 2.3000 | 0.0000 | Payment to PLUS - JURU 07/06/2026 04:47 PM RM2.30 RM0.00
+2026-06-08 | TNG eWallet | transfer | in | 5.0000 | 5.0000 | From TNG GO+
+2026-06-08 | TNG eWallet | purchase | out | 5.0000 | 0.0000 | Payment to HEITECH PADU BERHAD
+2026-06-08 | TNG eWallet | transfer | in | 7.0000 | 7.0000 | From TNG GO+
+2026-06-08 | TNG eWallet | purchase | out | 7.0000 | 0.0000 | Payment to NG CHEY HUA
+2026-06-10 | TNG eWallet | transfer | in | 3.0000 | 3.0000 | From TNG GO+
+2026-06-10 | TNG eWallet | purchase | out | 3.0000 | 0.0000 | Payment to sin hong restaurant
+2026-06-13 | TNG eWallet | transfer | in | 2.3000 | 2.3000 | From TNG GO+
+2026-06-13 | TNG eWallet | transport | out | 2.3000 | 0.0000 | Payment to PLUS - JAWI 13/06/2026 08:44 AM RM2.30 RM0.00
+2026-06-14 | TNG eWallet | transfer | in | 2.3000 | 2.3000 | From TNG GO+
+2026-06-14 | TNG eWallet | transport | out | 2.3000 | 0.0000 | Payment to PLUS - JURU 14/06/2026 05:22 PM RM2.30 RM0.00
+2026-06-14 | TNG eWallet | transfer | in | 100.0000 | 100.0000 | TNG reload - source pending
+2026-06-14 | TNG eWallet | transfer | out | 100.0000 | 0.0000 | To TNG GO+
+2026-06-14 | TNG eWallet | transfer | in | 60.0000 | 60.0000 | From TNG GO+
+2026-06-14 | TNG eWallet | transfer | out | 60.0000 | 0.0000 | To Fund Transfer
+2026-06-16 | TNG eWallet | transfer | in | 6.5000 | 6.5000 | From KHOR YING XIN
+2026-06-16 | TNG eWallet | transfer | in | 12.5000 | 19.0000 | From TNG GO+
+2026-06-16 | TNG eWallet | purchase | out | 12.5000 | 6.5000 | Payment to Blue Crystal Aquarium & Pets Sdn Bhd
+2026-06-17 | TNG eWallet | transfer | in | 11.0000 | 17.5000 | From KHOR YING XIN
+2026-06-17 | TNG eWallet | transfer | out | 17.5000 | 0.0000 | To TNG GO+
+2026-06-19 | TNG eWallet | transfer | in | 5.5000 | 5.5000 | From TNG GO+
+2026-06-19 | TNG eWallet | purchase | out | 5.5000 | 0.0000 | Payment to Empire Sushi Sdn Bhd
+2026-06-19 | TNG eWallet | transfer | in | 2.0000 | 2.0000 | From TNG GO+
+2026-06-19 | TNG eWallet | purchase | out | 2.0000 | 0.0000 | Payment to Sunway Integrated Parking Sdn Bhd
+2026-06-20 | TNG eWallet | transfer | in | 2.3000 | 2.3000 | From TNG GO+
+2026-06-20 | TNG eWallet | transport | out | 2.3000 | 0.0000 | Payment to PLUS - JAWI 20/06/2026 08:39 AM RM2.30 RM0.00
+2026-06-21 | TNG eWallet | transfer | in | 2.3000 | 2.3000 | From TNG GO+
+2026-06-21 | TNG eWallet | transport | out | 2.3000 | 0.0000 | Payment to PLUS - JURU 21/06/2026 03:59 PM RM2.30 RM0.00
+2026-06-22 | TNG eWallet | transfer | in | 5.0000 | 5.0000 | From TNG GO+
+2026-06-22 | TNG eWallet | purchase | out | 5.0000 | 0.0000 | Payment to HEITECH PADU BERHAD
+2026-06-22 | TNG eWallet | transfer | in | 0.9000 | 0.9000 | From TNG GO+
+2026-06-22 | TNG eWallet | transport | out | 0.9000 | 0.0000 | Payment to PLUS - BUKIT TAMBUN SELATAN 22/06/2026 01:23 PM RM0.90 RM0.00
+2026-06-22 | TNG eWallet | transfer | in | 1.7500 | 1.7500 | From TNG GO+
+2026-06-22 | TNG eWallet | transport | out | 1.7500 | 0.0000 | Payment to PLUS - JURU 22/06/2026 03:17 PM RM1.75 RM0.00
+2026-06-25 | TNG eWallet | transfer | in | 2.0000 | 2.0000 | From TNG GO+
+2026-06-25 | TNG eWallet | purchase | out | 2.0000 | 0.0000 | Payment to Sunway Integrated Parking Sdn Bhd
+2026-06-26 | TNG eWallet | transfer | in | 10.0000 | 10.0000 | From TNG GO+
+2026-06-26 | TNG eWallet | purchase | out | 10.0000 | 0.0000 | Payment to COOLBLOG ENTERPRISE SDN BHD
+2026-06-27 | TNG eWallet | transfer | in | 7.9900 | 7.9900 | From TNG GO+
+2026-06-27 | TNG eWallet | purchase | out | 7.9900 | 0.0000 | Payment to QSR STORES SDN BHD
+2026-06-27 | TNG eWallet | transfer | in | 100.0000 | 100.0000 | TNG reload - source pending
+2026-06-27 | TNG eWallet | transfer | out | 100.0000 | 0.0000 | To TNG GO+
+2026-06-27 | TNG eWallet | transfer | in | 83.7900 | 83.7900 | From TNG GO+
+2026-06-27 | TNG eWallet | purchase | out | 83.7900 | 0.0000 | Payment to GWP
+2026-06-28 | TNG eWallet | transfer | in | 30.0000 | 30.0000 | From KHOR YING XIN
+2026-06-28 | TNG eWallet | transfer | out | 30.0000 | 0.0000 | To TNG GO+
+2026-06-28 | TNG eWallet | transfer | in | 10.9000 | 10.9000 | From TNG GO+
+2026-06-28 | TNG eWallet | purchase | out | 10.9000 | 0.0000 | Payment to GWP
+2026-06-28 | TNG eWallet | transfer | in | 8.3100 | 8.3100 | From TNG GO+
+2026-06-28 | TNG eWallet | purchase | out | 8.3100 | 0.0000 | Payment to GWP
+2026-06-29 | TNG eWallet | transfer | in | 15.0000 | 15.0000 | From TNG GO+
+2026-06-29 | TNG eWallet | purchase | out | 15.0000 | 0.0000 | Payment to HEITECH PADU BERHAD
+2026-06-30 | TNG eWallet | transfer | in | 5.0000 | 5.0000 | From TNG GO+
+2026-06-30 | TNG eWallet | purchase | out | 5.0000 | 0.0000 | Payment to HEITECH PADU BERHAD
+2026-06-30 | TNG eWallet | transfer | in | 64.0000 | 64.0000 | From KHOR YING XIN
+2026-06-30 | TNG eWallet | transfer | out | 64.0000 | 0.0000 | To TNG GO+
+2026-06-30 | TNG eWallet | transfer | in | 2.3000 | 2.3000 | From TNG GO+
+2026-06-30 | TNG eWallet | transport | out | 2.3000 | 0.0000 | Payment to PLUS - JAWI 30/06/2026 08:05 PM RM2.30 RM0.00
+2026-07-02 | TNG eWallet | transfer | in | 2.3000 | 2.3000 | From TNG GO+
+2026-07-02 | TNG eWallet | transport | out | 2.3000 | 0.0000 | Payment to PLUS - JURU 02/07/2026 10:30 AM RM2.30 RM0.00
+2026-07-02 | TNG eWallet | transfer | in | 2.9500 | 2.9500 | From TNG GO+
+2026-07-02 | TNG eWallet | transport | out | 2.9500 | 0.0000 | Payment to PLUS - SUNGAI PETANI SELATAN 02/07/2026 01:12 PM RM2.95 RM0.00
+2026-07-02 | TNG eWallet | transfer | in | 2.9500 | 2.9500 | From TNG GO+
+2026-07-02 | TNG eWallet | transport | out | 2.9500 | 0.0000 | Payment to PLUS - SUNGAI DUA 02/07/2026 03:15 PM RM2.95 RM0.00
+2026-07-04 | TNG eWallet | transfer | in | 48.2000 | 48.2000 | From TNG GO+
+2026-07-04 | TNG eWallet | purchase | out | 48.2000 | 0.0000 | Payment to Golden Screen Cinemas Sdn Bhd
+2026-07-04 | TNG eWallet | transfer | in | 4.0000 | 4.0000 | From TNG GO+
+2026-07-04 | TNG eWallet | purchase | out | 4.0000 | 0.0000 | Payment to Koong Woh Tong (Sunw
+2026-07-05 | TNG eWallet | transfer | in | 6.5000 | 6.5000 | From TNG GO+
+2026-07-05 | TNG eWallet | purchase | out | 6.5000 | 0.0000 | Payment to HO CHIA YEONG
+2026-07-06 | TNG eWallet | transfer | in | 5.0000 | 5.0000 | From TNG GO+
+2026-07-06 | TNG eWallet | purchase | out | 5.0000 | 0.0000 | Payment to HEITECH PADU BERHAD
+2026-07-06 | TNG eWallet | transfer | in | 6.0000 | 6.0000 | From TNG GO+
+2026-07-06 | TNG eWallet | transfer | out | 6.0000 | 0.0000 | To SAE LEE NAJU
+2026-07-06 | TNG eWallet | transfer | in | 100.0000 | 100.0000 | TNG reload - source pending
+2026-07-06 | TNG eWallet | transfer | out | 100.0000 | 0.0000 | To TNG GO+
+2026-07-06 | TNG eWallet | transfer | in | 5.0000 | 5.0000 | From TNG GO+
+2026-07-06 | TNG eWallet | purchase | out | 5.0000 | 0.0000 | Payment to Maxis
+2026-07-07 | TNG eWallet | transfer | in | 2.3000 | 2.3000 | From TNG GO+
+2026-07-07 | TNG eWallet | transport | out | 2.3000 | 0.0000 | Payment to PLUS - JAWI 07/07/2026 04:36 PM RM2.30 RM0.00
+2026-07-12 | TNG eWallet | transfer | in | 2.3000 | 2.3000 | From TNG GO+
+2026-07-12 | TNG eWallet | transport | out | 2.3000 | 0.0000 | Payment to PLUS - JURU 12/07/2026 11:34 AM RM2.30 RM0.00
+2026-07-13 | TNG eWallet | transfer | in | 13.4200 | 13.4200 | From TNG GO+
+2026-07-13 | TNG eWallet | purchase | out | 13.4200 | 0.0000 | Payment to XBL
+2026-07-13 | TNG eWallet | transfer | in | 10.9000 | 10.9000 | From TNG GO+
+2026-07-13 | TNG eWallet | purchase | out | 10.9000 | 0.0000 | Payment to MR DIY (H) SDN BHD
+2026-07-13 | TNG eWallet | transfer | in | 100.0000 | 100.0000 | TNG reload - source pending
+2026-07-13 | TNG eWallet | transfer | out | 100.0000 | 0.0000 | To TNG GO+
+2026-07-13 | TNG eWallet | transfer | in | 122.5200 | 122.5200 | From TNG GO+
+2026-07-13 | TNG eWallet | purchase | out | 122.5200 | 0.0000 | Payment to GWP
+2026-07-14 | TNG eWallet | transfer | in | 5.0000 | 5.0000 | From TNG GO+
+2026-07-14 | TNG eWallet | purchase | out | 5.0000 | 0.0000 | Payment to HEITECH PADU BERHAD
+2026-07-14 | TNG eWallet | transfer | in | 32.1500 | 32.1500 | From TNG GO+
+2026-07-14 | TNG eWallet | purchase | out | 32.1500 | 0.0000 | Payment to GWP
+2026-07-15 | TNG eWallet | transfer | in | 50.0000 | 50.0000 | TNG reload - source pending
+2026-07-15 | TNG eWallet | transfer | out | 50.0000 | 0.0000 | To TNG GO+
+2026-07-15 | TNG eWallet | transfer | in | 10.7000 | 10.7000 | From TNG GO+
+2026-07-15 | TNG eWallet | purchase | out | 10.7000 | 0.0000 | Payment to MR DIY (H) SDN BHD
+2026-07-15 | TNG eWallet | transfer | in | 3.0000 | 3.0000 | From TNG GO+
+2026-07-15 | TNG eWallet | purchase | out | 3.0000 | 0.0000 | Payment to Sunway Integrated Parking Sdn Bhd
+2026-07-16 | TNG eWallet | transfer | in | 2.3000 | 2.3000 | From TNG GO+
+2026-07-16 | TNG eWallet | transport | out | 2.3000 | 0.0000 | Payment to PLUS - JAWI 16/07/2026 01:28 PM RM2.30 RM0.00
+2026-07-16 | TNG eWallet | transfer | in | 8.5000 | 8.5000 | From TNG GO+
+2026-07-16 | TNG eWallet | purchase | out | 8.5000 | 0.0000 | Payment to MR DIY (KK) Sdn Bhd
+2026-07-17 | TNG eWallet | refund | in | 15.9300 | 15.9300 | Refund from PINDUODUO
+2026-07-17 | TNG eWallet | transfer | out | 15.9300 | 0.0000 | To TNG GO+
+2026-07-19 | TNG eWallet | transfer | in | 2.3000 | 2.3000 | From TNG GO+
+2026-07-19 | TNG eWallet | transport | out | 2.3000 | 0.0000 | Payment to PLUS - JURU 19/07/2026 02:23 PM RM2.30 RM0.00
+2026-07-19 | TNG eWallet | transfer | in | 5.7400 | 5.7400 | From TNG GO+
+2026-07-19 | TNG eWallet | transport | out | 5.7400 | 0.0000 | Payment to JPP - JAMBATAN PULAU PINANG 19/07/2026 06:53 PM RM5.74 RM0.00
+2026-07-19 | TNG eWallet | transfer | in | 30.0000 | 30.0000 | From TNG GO+
+2026-07-19 | TNG eWallet | transfer | out | 30.0000 | 0.0000 | To Fund Transfer
+2026-07-21 | TNG eWallet | transfer | in | 50.0000 | 50.0000 | TNG reload - source pending
+2026-07-21 | TNG eWallet | transfer | out | 50.0000 | 0.0000 | To TNG GO+
+2026-07-21 | TNG eWallet | transfer | in | 50.0000 | 50.0000 | From TNG GO+
+2026-07-21 | TNG eWallet | transfer | out | 50.0000 | 0.0000 | To Fund Transfer
+2026-07-24 | TNG eWallet | transfer | in | 6.0000 | 6.0000 | From TNG GO+
+2026-07-24 | TNG eWallet | purchase | out | 6.0000 | 0.0000 | Payment to sin hong restaurant
+2026-07-25 | TNG eWallet | transfer | in | 2.3000 | 2.3000 | From TNG GO+
+2026-07-25 | TNG eWallet | transport | out | 2.3000 | 0.0000 | Payment to PLUS - JAWI 25/07/2026 08:42 AM RM2.30 RM0.00
+2026-07-26 | TNG eWallet | transfer | in | 2.3000 | 2.3000 | From TNG GO+
+2026-07-26 | TNG eWallet | transport | out | 2.3000 | 0.0000 | Payment to PLUS - JURU 26/07/2026 10:51 AM RM2.30 RM0.00
+2026-07-28 | TNG eWallet | transfer | in | 50.0000 | 50.0000 | TNG reload - source pending
+2026-07-28 | TNG eWallet | transfer | out | 50.0000 | 0.0000 | To TNG GO+
+2026-07-28 | TNG eWallet | transfer | in | 10.0000 | 10.0000 | From TNG GO+
+2026-07-28 | TNG eWallet | purchase | out | 10.0000 | 0.0000 | Payment to HEITECH PADU BERHAD
+2026-07-29 | TNG eWallet | transfer | in | 30.0000 | 30.0000 | From TNG GO+
+2026-07-29 | TNG eWallet | purchase | out | 30.0000 | 0.0000 | Payment to HEITECH PADU BERHAD
+2026-08-01 | TNG eWallet | transfer | in | 6.0000 | 6.0000 | From TNG GO+
+2026-08-01 | TNG eWallet | transfer | out | 6.0000 | 0.0000 | To SAE LEE NAJU
+2026-08-01 | TNG eWallet | transfer | in | 50.0000 | 50.0000 | TNG reload - source pending
+2026-08-01 | TNG eWallet | transfer | out | 50.0000 | 0.0000 | To TNG GO+
+2026-08-01 | TNG eWallet | transfer | in | 40.2000 | 40.2000 | From TNG GO+
+2026-08-01 | TNG eWallet | purchase | out | 40.2000 | 0.0000 | Payment to Lotuss Seberang Jaya
+2026-08-01 | TNG eWallet | transfer | in | 3.4000 | 3.4000 | From TNG GO+
+2026-08-01 | TNG eWallet | purchase | out | 3.4000 | 0.0000 | Payment to Blissful Bites Bakery
+2026-08-03 | TNG eWallet | transfer | in | 50.0000 | 50.0000 | From PBE
+2026-08-03 | TNG eWallet | transfer | out | 50.0000 | 0.0000 | To TNG GO+
+2026-08-03 | TNG eWallet | transfer | in | 19.1600 | 19.1600 | From TNG GO+
+2026-08-03 | TNG eWallet | transfer | out | 19.1600 | 0.0000 | To Fund Transfer
+2026-08-07 | TNG eWallet | transfer | in | 6.9900 | 6.9900 | From TNG GO+
+2026-08-07 | TNG eWallet | purchase | out | 6.9900 | 0.0000 | Payment to QSR STORES SDN BHD
+2026-08-08 | TNG eWallet | transfer | in | 2.3000 | 2.3000 | From TNG GO+
+2026-08-08 | TNG eWallet | transport | out | 2.3000 | 0.0000 | Payment to PLUS - JAWI 08/08/2026 08:27 AM RM2.30 RM0.00
+2026-08-09 | TNG eWallet | transfer | in | 2.3000 | 2.3000 | From TNG GO+
+2026-08-09 | TNG eWallet | transport | out | 2.3000 | 0.0000 | Payment to PLUS - JURU 09/08/2026 10:39 AM RM2.30 RM0.00
+2026-08-09 | TNG eWallet | transfer | in | 3.0000 | 3.0000 | From TNG GO+
+2026-08-09 | TNG eWallet | purchase | out | 3.0000 | 0.0000 | Payment to Sunway Integrated Parking Sdn Bhd
+2026-08-12 | TNG eWallet | transfer | in | 29.7400 | 29.7400 | From TNG GO+
+2026-08-12 | TNG eWallet | purchase | out | 29.7400 | 0.0000 | Payment to GWP
+2026-08-12 | TNG eWallet | transfer | in | 50.0000 | 50.0000 | TNG reload - source pending
+2026-08-12 | TNG eWallet | transfer | out | 50.0000 | 0.0000 | To TNG GO+
+2026-08-12 | TNG eWallet | transfer | in | 3.2400 | 3.2400 | From TNG GO+
+2026-08-12 | TNG eWallet | purchase | out | 3.2400 | 0.0000 | Payment to GWP
+2026-08-13 | TNG eWallet | transfer | in | 12.6000 | 12.6000 | From TNG GO+
+2026-08-13 | TNG eWallet | transfer | out | 12.6000 | 0.0000 | To KHOR CHING LEE
+2026-08-14 | TNG eWallet | transfer | in | 6.5000 | 6.5000 | From TNG GO+
+2026-08-14 | TNG eWallet | purchase | out | 6.5000 | 0.0000 | Payment to LIM HOW KHIAM
+2026-08-14 | TNG eWallet | transfer | in | 3.9700 | 3.9700 | From TNG GO+
+2026-08-14 | TNG eWallet | purchase | out | 3.9700 | 0.0000 | Payment to GWP
+2026-08-15 | TNG eWallet | transfer | in | 2.3000 | 2.3000 | From TNG GO+
+2026-08-15 | TNG eWallet | transport | out | 2.3000 | 0.0000 | Payment to PLUS - JAWI 15/08/2026 08:24 AM RM2.30 RM0.00
+2026-08-16 | TNG eWallet | transfer | in | 2.3000 | 2.3000 | From TNG GO+
+2026-08-16 | TNG eWallet | transport | out | 2.3000 | 0.0000 | Payment to PLUS - JURU 16/08/2026 03:42 PM RM2.30 RM0.00
+2026-08-18 | TNG eWallet | transfer | in | 7.9900 | 7.9900 | From TNG GO+
+2026-08-18 | TNG eWallet | purchase | out | 7.9900 | 0.0000 | Payment to QSR STORES SDN BHD
+2026-08-20 | TNG eWallet | transfer | in | 7.9900 | 7.9900 | From TNG GO+
+2026-08-20 | TNG eWallet | purchase | out | 7.9900 | 0.0000 | Payment to QSR STORES SDN BHD
+2026-08-22 | TNG eWallet | transfer | in | 2.3000 | 2.3000 | From TNG GO+
+2026-08-22 | TNG eWallet | transport | out | 2.3000 | 0.0000 | Payment to PLUS - JAWI 22/08/2026 08:33 AM RM2.30 RM0.00
+2026-08-22 | TNG eWallet | transfer | in | 50.0000 | 50.0000 | From VEFROM OOI CHIN PING
+2026-08-22 | TNG eWallet | transfer | out | 50.0000 | 0.0000 | To TNG GO+
+2026-08-22 | TNG eWallet | transfer | in | 40.0000 | 40.0000 | From TNG GO+
+2026-08-22 | TNG eWallet | transfer | out | 40.0000 | 0.0000 | To Fund Transfer
+2026-08-23 | TNG eWallet | transfer | in | 2.3000 | 2.3000 | From TNG GO+
+2026-08-23 | TNG eWallet | transport | out | 2.3000 | 0.0000 | Payment to PLUS - JURU 23/08/2026 12:27 PM RM2.30 RM0.00
+2026-08-24 | TNG eWallet | transfer | in | 6.0000 | 6.0000 | From TNG GO+
+2026-08-24 | TNG eWallet | transfer | out | 6.0000 | 0.0000 | To SAE LEE NAJU
+2026-08-27 | TNG eWallet | transfer | in | 100.0000 | 100.0000 | From VEFROM OOI CHIN PING
+2026-08-27 | TNG eWallet | transfer | out | 100.0000 | 0.0000 | To TNG GO+
+2026-08-27 | TNG eWallet | transfer | in | 25.5300 | 25.5300 | From TNG GO+
+2026-08-27 | TNG eWallet | purchase | out | 25.5300 | 0.0000 | Payment to GWP
+2026-08-27 | TNG eWallet | transfer | in | 4.9100 | 4.9100 | From TNG GO+
+2026-08-27 | TNG eWallet | purchase | out | 4.9100 | 0.0000 | Payment to GWP
+2026-08-27 | TNG eWallet | transfer | in | 6.9900 | 6.9900 | From TNG GO+
+2026-08-27 | TNG eWallet | purchase | out | 6.9900 | 0.0000 | Payment to QSR STORES SDN BHD
+2026-08-29 | TNG eWallet | transfer | in | 2.3000 | 2.3000 | From TNG GO+
+2026-08-29 | TNG eWallet | transport | out | 2.3000 | 0.0000 | Payment to PLUS - JAWI 29/08/2026 08:27 AM RM2.30 RM0.00
+2026-08-29 | TNG eWallet | transfer | in | 7.0000 | 7.0000 | From TNG GO+
+2026-08-29 | TNG eWallet | purchase | out | 7.0000 | 0.0000 | Payment to GTB - QR POS SMART-ACC SOLUTIONS SDN BHD
+2026-08-29 | TNG eWallet | transfer | in | 40.0000 | 40.0000 | From TNG GO+
+2026-08-29 | TNG eWallet | transfer | out | 40.0000 | 0.0000 | To Fund Transfer
+2026-08-30 | TNG eWallet | transfer | in | 2.3000 | 2.3000 | From TNG GO+
+2026-08-30 | TNG eWallet | transport | out | 2.3000 | 0.0000 | Payment to PLUS - JURU 30/08/2026 03:13 PM RM2.30 RM0.00
+2026-08-30 | TNG eWallet | transfer | in | 6.0000 | 6.0000 | From TNG GO+
+2026-08-30 | TNG eWallet | transfer | out | 6.0000 | 0.0000 | To LUM YEW CHEONG
+2026-11-01 | TNG eWallet | transfer | in | 7.9900 | 15.1900 | From TNG GO+
+2026-11-01 | TNG eWallet | purchase | out | 7.9900 | 7.2000 | Payment to QSR STORES SDN BHD
+2026-11-01 | TNG eWallet | purchase | out | 1.0000 | 6.2000 | Payment to YouTubePremium
+2026-11-01 | TNG eWallet | refund | in | 1.0000 | 7.2000 | Refund from Google
+2026-11-06 | TNG eWallet | purchase | out | 6.3000 | 0.9000 | Payment to Leomag Waffle Sdn Bhd
+2026-11-07 | TNG eWallet | transfer | in | 1.1500 | 2.0500 | From TNG GO+
+2026-11-07 | TNG eWallet | transport | out | 1.1500 | 0.9000 | Payment to PLUS - JAWI 07/11/2026 08:28 AM TNGOW3MY1
+2026-11-07 | TNG eWallet | transfer | in | 50.0000 | 50.9000 | From OOI CHIN PING
+2026-11-07 | TNG eWallet | transfer | out | 50.9000 | 0.0000 | To TNG GO+
+2026-11-07 | TNG eWallet | transfer | in | 50.0000 | 50.0000 | From TNG GO+
+2026-11-07 | TNG eWallet | transfer | out | 50.0000 | 0.0000 | To Fund Transfer
+2026-11-09 | TNG eWallet | transfer | in | 2.3000 | 2.3000 | From TNG GO+
+2026-11-09 | TNG eWallet | transport | out | 2.3000 | 0.0000 | Payment to PLUS - JURU 09/11/2026 03:27 PM TNGOW3MY1
+2026-11-11 | TNG eWallet | transfer | in | 14.0000 | 14.0000 | From ONG CHUN ZHAO
+2026-11-11 | TNG eWallet | transfer | out | 14.0000 | 0.0000 | To TNG GO+
+2026-11-12 | TNG eWallet | transfer | in | 10.0000 | 10.0000 | From TNG GO+
+2026-11-12 | TNG eWallet | transfer | out | 10.0000 | 0.0000 | To Fund Transfer
+2026-11-13 | TNG eWallet | transfer | in | 7.1000 | 7.1000 | From TNG GO+
+2026-11-13 | TNG eWallet | purchase | out | 7.1000 | 0.0000 | Payment to Leomag Waffle Sdn Bhd
+2026-11-14 | TNG eWallet | transfer | in | 100.0000 | 100.0000 | From OOI CHIN PING
+2026-11-14 | TNG eWallet | transfer | out | 100.0000 | 0.0000 | To TNG GO+
+2026-11-14 | TNG eWallet | transfer | in | 2.3000 | 2.3000 | From TNG GO+
+2026-11-14 | TNG eWallet | transport | out | 2.3000 | 0.0000 | Payment to PLUS - JAWI 14/11/2026 08:25 AM TNGOW3MY1
+2026-11-14 | TNG eWallet | transfer | in | 10.1400 | 10.1400 | From TNG GO+
+2026-11-14 | TNG eWallet | purchase | out | 10.1400 | 0.0000 | Payment to TNG merchant (not named in PDF)
+2026-11-15 | TNG eWallet | transfer | in | 2.6900 | 2.6900 | From TNG GO+
+2026-11-15 | TNG eWallet | purchase | out | 2.6900 | 0.0000 | Payment to TNG merchant (not named in PDF)
+2026-11-15 | TNG eWallet | transfer | in | 43.2000 | 43.2000 | From TNG GO+
+2026-11-15 | TNG eWallet | purchase | out | 43.2000 | 0.0000 | Payment to TNG merchant (not named in PDF)
+2026-11-15 | TNG eWallet | transfer | in | 2.3000 | 2.3000 | From TNG GO+
+2026-11-15 | TNG eWallet | transport | out | 2.3000 | 0.0000 | Payment to PLUS - JURU 15/11/2026 04:02 PM TNGOW3MY1
+2025-11-01 | TNG GO+ | interest | in | 0.0023 | 120.2900 | GO+ daily interest
+2025-11-02 | TNG GO+ | interest | in | 0.0097 | 117.8000 | GO+ daily interest
+2025-11-03 | TNG GO+ | interest | in | 0.0095 | 82.8100 | GO+ daily interest
+2025-11-04 | TNG GO+ | interest | in | 0.0057 | 36.3100 | GO+ daily interest
+2025-11-04 | TNG GO+ | transfer | in | 13.6500 | 49.9600 | From TNG eWallet
+2025-11-05 | TNG GO+ | interest | in | 0.0027 | 33.9600 | GO+ daily interest
+2025-11-06 | TNG GO+ | interest | in | 0.0024 | 14.2700 | GO+ daily interest
+2025-11-07 | TNG GO+ | interest | in | 0.0011 | 14.2700 | GO+ daily interest
+2025-11-07 | TNG GO+ | transfer | in | 41.1400 | 55.4100 | From TNG eWallet
+2025-11-07 | TNG GO+ | transfer | in | 10.9000 | 66.3100 | From TNG eWallet
+2025-11-08 | TNG GO+ | interest | in | 0.0053 | 36.3100 | GO+ daily interest
+2025-11-08 | TNG GO+ | transfer | in | 100.0000 | 101.3100 | From TNG eWallet
+2025-11-09 | TNG GO+ | interest | in | 0.0029 | 101.3200 | GO+ daily interest
+2025-11-10 | TNG GO+ | interest | in | 0.0045 | 56.4700 | GO+ daily interest
+2025-11-11 | TNG GO+ | interest | in | 0.0030 | 38.0700 | GO+ daily interest
+2025-11-11 | TNG GO+ | transfer | in | 100.0000 | 101.5700 | From TNG eWallet
+2025-11-12 | TNG GO+ | interest | in | 0.0028 | 101.5800 | GO+ daily interest
+2025-11-13 | TNG GO+ | interest | in | 0.0072 | 89.0800 | GO+ daily interest
+2025-11-13 | TNG GO+ | transfer | in | 12.5000 | 86.5800 | From TNG eWallet
+2025-11-14 | TNG GO+ | interest | in | 0.0060 | 58.0400 | GO+ daily interest
+2025-11-15 | TNG GO+ | interest | in | 0.0033 | 41.8400 | GO+ daily interest
+2025-11-16 | TNG GO+ | interest | in | 0.0033 | 41.8500 | GO+ daily interest
+2025-11-16 | TNG GO+ | transfer | in | 100.0000 | 111.8500 | From TNG eWallet
+2025-11-17 | TNG GO+ | interest | in | 0.0034 | 111.8500 | GO+ daily interest
+2025-11-18 | TNG GO+ | interest | in | 0.0082 | 80.8600 | GO+ daily interest
+2025-11-19 | TNG GO+ | interest | in | 0.0055 | 67.8600 | GO+ daily interest
+2025-11-20 | TNG GO+ | interest | in | 0.0050 | 61.8700 | GO+ daily interest
+2025-11-20 | TNG GO+ | transfer | in | 100.3000 | 118.5700 | From TNG eWallet
+2025-11-20 | TNG GO+ | transfer | in | 20.0000 | 138.5700 | From TNG eWallet
+2025-11-21 | TNG GO+ | interest | in | 0.0111 | 136.5800 | GO+ daily interest
+2025-11-21 | TNG GO+ | transfer | out | 11.0000 | 125.5800 | From TNG eWallet
+2025-11-22 | TNG GO+ | interest | in | 0.0102 | 111.5900 | GO+ daily interest
+2025-11-23 | TNG GO+ | interest | in | 0.0046 | 56.5900 | GO+ daily interest
+2025-11-23 | TNG GO+ | transfer | in | 100.0000 | 106.0900 | From TNG eWallet
+2025-11-24 | TNG GO+ | interest | in | 0.0046 | 106.1000 | GO+ daily interest
+2025-11-25 | TNG GO+ | interest | in | 0.0084 | 103.1100 | GO+ daily interest
+2025-11-26 | TNG GO+ | interest | in | 0.0079 | 96.9600 | GO+ daily interest
+2025-11-27 | TNG GO+ | interest | in | 0.0070 | 79.4700 | GO+ daily interest
+2025-11-27 | TNG GO+ | transfer | in | 10.9000 | 72.5200 | From TNG eWallet
+2025-11-27 | TNG GO+ | transfer | in | 2200.0000 | 2272.5200 | From TNG eWallet
+2025-11-28 | TNG GO+ | interest | in | 0.0059 | 2270.5300 | GO+ daily interest
+2025-11-29 | TNG GO+ | interest | in | 0.0039 | 48.5300 | GO+ daily interest
+2025-11-30 | TNG GO+ | interest | in | 0.0039 | 44.5300 | GO+ daily interest
+2025-11-30 | TNG GO+ | transfer | in | 100.0000 | 104.5300 | From TNG eWallet
+2025-11-30 | TNG GO+ | transfer | in | 200.0000 | 285.6500 | From TNG eWallet
+2025-12-01 | TNG GO+ | interest | in | 0.0036 | 285.6600 | GO+ daily interest
+2025-12-02 | TNG GO+ | interest | in | 0.0215 | 263.6800 | GO+ daily interest
+2025-12-03 | TNG GO+ | interest | in | 0.0210 | 257.7000 | GO+ daily interest
+2025-12-04 | TNG GO+ | interest | in | 0.0206 | 251.7200 | GO+ daily interest
+2025-12-05 | TNG GO+ | interest | in | 0.0205 | 251.7400 | GO+ daily interest
+2025-12-06 | TNG GO+ | interest | in | 0.0205 | 251.7600 | GO+ daily interest
+2025-12-07 | TNG GO+ | interest | in | 0.0196 | 241.6000 | GO+ daily interest
+2025-12-08 | TNG GO+ | interest | in | 0.0157 | 193.0700 | GO+ daily interest
+2025-12-09 | TNG GO+ | interest | in | 0.0157 | 193.0800 | GO+ daily interest
+2025-12-10 | TNG GO+ | interest | in | 0.0147 | 180.1000 | GO+ daily interest
+2025-12-11 | TNG GO+ | interest | in | 0.0142 | 154.2100 | GO+ daily interest
+2025-12-12 | TNG GO+ | interest | in | 0.0112 | 136.2200 | GO+ daily interest
+2025-12-12 | TNG GO+ | transfer | in | 12.5000 | 124.7700 | From TNG eWallet
+2025-12-13 | TNG GO+ | interest | in | 0.0092 | 124.7800 | GO+ daily interest
+2025-12-14 | TNG GO+ | transfer | in | 58.0000 | 124.7800 | From TNG eWallet
+2025-12-14 | TNG GO+ | interest | in | 0.0102 | 124.7900 | GO+ daily interest
+2025-12-15 | TNG GO+ | interest | in | 0.0078 | 94.8000 | GO+ daily interest
+2025-12-16 | TNG GO+ | interest | in | 0.0064 | 77.8100 | GO+ daily interest
+2025-12-17 | TNG GO+ | interest | in | 0.0061 | 74.8100 | GO+ daily interest
+2025-12-18 | TNG GO+ | interest | in | 0.0051 | 52.9200 | GO+ daily interest
+2025-12-19 | TNG GO+ | interest | in | 0.0043 | 52.9200 | GO+ daily interest
+2025-12-20 | TNG GO+ | interest | in | 0.0043 | 52.9300 | GO+ daily interest
+2025-12-20 | TNG GO+ | transfer | in | 101.5000 | 114.2300 | From TNG eWallet
+2025-12-21 | TNG GO+ | interest | in | 0.0091 | 37.2400 | GO+ daily interest
+2025-12-21 | TNG GO+ | transfer | in | 100.0000 | 107.2400 | From TNG eWallet
+2025-12-22 | TNG GO+ | interest | in | 0.0031 | 13.6400 | GO+ daily interest
+2025-12-22 | TNG GO+ | transfer | in | 100.0000 | 113.6400 | From TNG eWallet
+2025-12-23 | TNG GO+ | interest | in | 0.0071 | 79.6500 | GO+ daily interest
+2025-12-23 | TNG GO+ | transfer | in | 13.8500 | 77.6000 | From TNG eWallet
+2025-12-24 | TNG GO+ | interest | in | 0.0061 | 75.6000 | GO+ daily interest
+2025-12-24 | TNG GO+ | transfer | in | 101.0000 | 164.6000 | From TNG eWallet
+2025-12-25 | TNG GO+ | interest | in | 0.0058 | 62.6100 | GO+ daily interest
+2025-12-26 | TNG GO+ | interest | in | 0.0050 | 62.6100 | GO+ daily interest
+2025-12-27 | TNG GO+ | interest | in | 0.0051 | 62.6200 | GO+ daily interest
+2025-12-28 | TNG GO+ | interest | in | 0.0026 | 32.6200 | GO+ daily interest
+2025-12-28 | TNG GO+ | transfer | in | 100.0000 | 132.6200 | From TNG eWallet
+2025-12-29 | TNG GO+ | interest | in | 0.0026 | 112.6200 | GO+ daily interest
+2025-12-30 | TNG GO+ | interest | in | 0.0087 | 97.1300 | GO+ daily interest
+2025-12-31 | TNG GO+ | interest | in | 0.0068 | 82.7400 | GO+ daily interest
+2025-12-31 | TNG GO+ | transfer | in | 13.7000 | 30.1400 | From TNG eWallet
+2026-01-01 | TNG GO+ | interest | in | 0.0028 | 30.1400 | GO+ daily interest
+2026-01-02 | TNG GO+ | interest | in | 0.0019 | 24.1400 | GO+ daily interest
+2026-01-03 | TNG GO+ | interest | in | 0.0005 | 6.3400 | GO+ daily interest
+2026-01-04 | TNG GO+ | interest | in | 0.0005 | 6.3400 | GO+ daily interest
+2026-01-04 | TNG GO+ | transfer | in | 208.9000 | 215.2400 | From TNG eWallet
+2026-01-05 | TNG GO+ | interest | in | 0.0053 | 65.2500 | GO+ daily interest
+2026-01-06 | TNG GO+ | interest | in | 0.0046 | 19.7500 | GO+ daily interest
+2026-01-06 | TNG GO+ | transfer | in | 200.0000 | 202.7500 | From TNG eWallet
+2026-01-07 | TNG GO+ | interest | in | 0.0158 | 194.2700 | GO+ daily interest
+2026-01-08 | TNG GO+ | interest | in | 0.0147 | 180.8900 | GO+ daily interest
+2026-01-09 | TNG GO+ | interest | in | 0.0148 | 177.7000 | GO+ daily interest
+2026-01-10 | TNG GO+ | interest | in | 0.0134 | 164.7100 | GO+ daily interest
+2026-01-11 | TNG GO+ | interest | in | 0.0134 | 164.7300 | GO+ daily interest
+2026-01-11 | TNG GO+ | transfer | in | 15.7000 | 115.4300 | From TNG eWallet
+2026-01-12 | TNG GO+ | interest | in | 0.0079 | 63.1300 | GO+ daily interest
+2026-01-13 | TNG GO+ | interest | in | 0.0046 | 50.9900 | GO+ daily interest
+2026-01-13 | TNG GO+ | transfer | in | 12.2000 | 48.7900 | From TNG eWallet
+2026-01-13 | TNG GO+ | transfer | in | 50.0000 | 88.9900 | From TNG eWallet
+2026-01-14 | TNG GO+ | interest | in | 0.0032 | 66.2400 | GO+ daily interest
+2026-01-15 | TNG GO+ | interest | in | 0.0051 | 63.2500 | GO+ daily interest
+2026-01-16 | TNG GO+ | interest | in | 0.0046 | 49.2500 | GO+ daily interest
+2026-01-16 | TNG GO+ | transfer | in | 14.0000 | 37.9500 | From TNG eWallet
+2026-01-17 | TNG GO+ | interest | in | 0.0031 | 4.4600 | GO+ daily interest
+2026-01-17 | TNG GO+ | transfer | in | 200.0000 | 204.4600 | From TNG eWallet
+2026-01-18 | TNG GO+ | interest | in | 0.0167 | 204.4700 | GO+ daily interest
+2026-01-19 | TNG GO+ | interest | in | 0.0167 | 204.4900 | GO+ daily interest
+2026-01-19 | TNG GO+ | transfer | in | 12.0000 | 164.8900 | From TNG eWallet
+2026-01-20 | TNG GO+ | interest | in | 0.0135 | 145.6500 | GO+ daily interest
+2026-01-21 | TNG GO+ | interest | in | 0.0113 | 138.6600 | GO+ daily interest
+2026-01-22 | TNG GO+ | interest | in | 0.0094 | 105.2700 | GO+ daily interest
+2026-01-23 | TNG GO+ | interest | in | 0.0083 | 72.2800 | GO+ daily interest
+2026-01-24 | TNG GO+ | interest | in | 0.0045 | 54.8900 | GO+ daily interest
+2026-01-25 | TNG GO+ | interest | in | 0.0032 | 39.0900 | GO+ daily interest
+2026-01-26 | TNG GO+ | interest | in | 0.0019 | 4.5400 | GO+ daily interest
+2026-01-26 | TNG GO+ | transfer | in | 200.4000 | 204.9400 | From TNG eWallet
+2026-01-27 | TNG GO+ | interest | in | 0.0156 | 190.5600 | GO+ daily interest
+2026-01-28 | TNG GO+ | interest | in | 0.0145 | 137.8700 | GO+ daily interest
+2026-01-29 | TNG GO+ | interest | in | 0.0108 | 131.7300 | GO+ daily interest
+2026-01-30 | TNG GO+ | interest | in | 0.0100 | 116.2400 | GO+ daily interest
+2026-01-31 | TNG GO+ | interest | in | 0.0087 | 106.7500 | GO+ daily interest
+2026-02-01 | TNG GO+ | interest | in | 0.0077 | 94.7600 | GO+ daily interest
+2026-02-01 | TNG GO+ | transfer | in | 15.2000 | 79.9600 | From TNG eWallet
+2026-02-02 | TNG GO+ | interest | in | 0.0052 | 79.9600 | GO+ daily interest
+2026-02-03 | TNG GO+ | interest | in | 0.0056 | 24.0700 | GO+ daily interest
+2026-02-04 | TNG GO+ | interest | in | 0.0017 | 21.0700 | GO+ daily interest
+2026-02-05 | TNG GO+ | interest | in | 0.0010 | 4.7200 | GO+ daily interest
+2026-02-05 | TNG GO+ | transfer | in | 100.0000 | 104.7200 | From TNG eWallet
+2026-02-06 | TNG GO+ | interest | in | 0.0080 | 94.7300 | GO+ daily interest
+2026-02-07 | TNG GO+ | interest | in | 0.0069 | 84.6400 | GO+ daily interest
+2026-02-08 | TNG GO+ | interest | in | 0.0068 | 84.6400 | GO+ daily interest
+2026-02-09 | TNG GO+ | interest | in | 0.0068 | 84.6500 | GO+ daily interest
+2026-02-10 | TNG GO+ | interest | in | 0.0022 | 27.2500 | GO+ daily interest
+2026-02-10 | TNG GO+ | transfer | in | 12.3000 | 13.5500 | From TNG eWallet
+2026-02-10 | TNG GO+ | transfer | in | 100.0000 | 102.6500 | From TNG eWallet
+2026-02-11 | TNG GO+ | interest | in | 0.0002 | 102.6500 | GO+ daily interest
+2026-02-12 | TNG GO+ | interest | in | 0.0072 | 88.6600 | GO+ daily interest
+2026-02-13 | TNG GO+ | interest | in | 0.0037 | 35.5600 | GO+ daily interest
+2026-02-14 | TNG GO+ | interest | in | 0.0028 | 35.5700 | GO+ daily interest
+2026-02-15 | TNG GO+ | interest | in | 0.0024 | 29.5700 | GO+ daily interest
+2026-02-15 | TNG GO+ | transfer | in | 100.3000 | 129.8700 | From TNG eWallet
+2026-02-15 | TNG GO+ | transfer | in | 100.0000 | 189.8700 | From TNG eWallet
+2026-02-15 | TNG GO+ | transfer | in | 200.0000 | 289.8700 | From TNG eWallet
+2026-02-16 | TNG GO+ | interest | in | 0.0023 | 289.8700 | GO+ daily interest
+2026-02-16 | TNG GO+ | transfer | in | 16.8000 | 289.8700 | From TNG eWallet
+2026-02-17 | TNG GO+ | interest | in | 0.0235 | 289.8900 | GO+ daily interest
+2026-02-18 | TNG GO+ | interest | in | 0.0234 | 289.9200 | GO+ daily interest
+2026-02-19 | TNG GO+ | interest | in | 0.0226 | 279.9400 | GO+ daily interest
+2026-02-20 | TNG GO+ | interest | in | 0.0229 | 279.9600 | GO+ daily interest
+2026-02-21 | TNG GO+ | interest | in | 0.0228 | 279.9900 | GO+ daily interest
+2026-02-22 | TNG GO+ | interest | in | 0.0229 | 280.0100 | GO+ daily interest
+2026-02-23 | TNG GO+ | interest | in | 0.0172 | 210.0300 | GO+ daily interest
+2026-02-24 | TNG GO+ | interest | in | 0.0140 | 170.6400 | GO+ daily interest
+2026-02-24 | TNG GO+ | transfer | in | 16.7000 | 172.9400 | From TNG eWallet
+2026-02-24 | TNG GO+ | transfer | in | 3000.0000 | 3172.9400 | From TNG eWallet
+2026-02-25 | TNG GO+ | interest | in | 0.0128 | 3166.9500 | GO+ daily interest
+2026-02-26 | TNG GO+ | interest | in | 0.2601 | 3161.2100 | GO+ daily interest
+2026-02-27 | TNG GO+ | interest | in | 0.0205 | 248.8300 | GO+ daily interest
+2026-02-28 | TNG GO+ | interest | in | 0.0200 | 237.9000 | GO+ daily interest
+2026-03-01 | TNG GO+ | interest | in | 0.0178 | 219.7200 | GO+ daily interest
+2026-03-02 | TNG GO+ | interest | in | 0.0178 | 219.7400 | GO+ daily interest
+2026-03-03 | TNG GO+ | interest | in | 0.0168 | 199.8600 | GO+ daily interest
+2026-03-03 | TNG GO+ | transfer | in | 502.0000 | 690.9600 | From TNG eWallet
+2026-03-04 | TNG GO+ | interest | in | 0.0154 | 690.9700 | GO+ daily interest
+2026-03-04 | TNG GO+ | transfer | in | 12.5500 | 703.5200 | From TNG eWallet
+2026-03-05 | TNG GO+ | interest | in | 0.0540 | 703.5800 | GO+ daily interest
+2026-03-06 | TNG GO+ | interest | in | 0.0568 | 192.7300 | GO+ daily interest
+2026-03-06 | TNG GO+ | transfer | in | 22.0000 | 181.7300 | From TNG eWallet
+2026-03-07 | TNG GO+ | interest | in | 0.0148 | 167.3500 | GO+ daily interest
+2026-03-08 | TNG GO+ | interest | in | 0.0087 | 107.3600 | GO+ daily interest
+2026-03-09 | TNG GO+ | interest | in | 0.0087 | 105.0600 | GO+ daily interest
+2026-03-10 | TNG GO+ | interest | in | 0.0081 | 98.9200 | GO+ daily interest
+2026-03-11 | TNG GO+ | interest | in | 0.0078 | 91.7300 | GO+ daily interest
+2026-03-12 | TNG GO+ | interest | in | 0.0064 | 77.8400 | GO+ daily interest
+2026-03-13 | TNG GO+ | interest | in | 0.0054 | 32.1300 | GO+ daily interest
+2026-03-13 | TNG GO+ | transfer | in | 100.2000 | 124.8300 | From TNG eWallet
+2026-03-13 | TNG GO+ | transfer | in | 19.8000 | 117.5800 | From TNG eWallet
+2026-03-14 | TNG GO+ | interest | in | 0.0095 | 114.0900 | GO+ daily interest
+2026-03-14 | TNG GO+ | transfer | in | 100.0000 | 211.7900 | From TNG eWallet
+2026-03-15 | TNG GO+ | interest | in | 0.0025 | 31.7900 | GO+ daily interest
+2026-03-15 | TNG GO+ | transfer | in | 100.0000 | 126.7900 | From TNG eWallet
+2026-03-16 | TNG GO+ | interest | in | 0.0021 | 93.2500 | GO+ daily interest
+2026-03-17 | TNG GO+ | interest | in | 0.0068 | 83.6000 | GO+ daily interest
+2026-03-18 | TNG GO+ | interest | in | 0.0055 | 68.4100 | GO+ daily interest
+2026-03-18 | TNG GO+ | transfer | in | 12.0000 | 16.9100 | From TNG eWallet
+2026-03-19 | TNG GO+ | interest | in | 0.0013 | 16.9100 | GO+ daily interest
+2026-03-19 | TNG GO+ | transfer | in | 100.0000 | 116.9100 | From TNG eWallet
+2026-03-20 | TNG GO+ | interest | in | 0.0013 | 95.0600 | GO+ daily interest
+2026-03-21 | TNG GO+ | interest | in | 0.0075 | 92.7700 | GO+ daily interest
+2026-03-22 | TNG GO+ | interest | in | 0.0075 | 92.7800 | GO+ daily interest
+2026-03-23 | TNG GO+ | interest | in | 0.0075 | 92.7800 | GO+ daily interest
+2026-03-24 | TNG GO+ | interest | in | 0.0075 | 50.4900 | GO+ daily interest
+2026-03-25 | TNG GO+ | interest | in | 0.0036 | 44.3400 | GO+ daily interest
+2026-03-26 | TNG GO+ | interest | in | 0.0023 | 8.8500 | GO+ daily interest
+2026-03-26 | TNG GO+ | transfer | in | 108.0000 | 116.8500 | From TNG eWallet
+2026-03-27 | TNG GO+ | interest | in | 0.0085 | 104.3100 | GO+ daily interest
+2026-03-28 | TNG GO+ | interest | in | 0.0076 | 87.4100 | GO+ daily interest
+2026-03-29 | TNG GO+ | interest | in | 0.0063 | 76.9200 | GO+ daily interest
+2026-03-30 | TNG GO+ | interest | in | 0.0063 | 76.9300 | GO+ daily interest
+2026-03-31 | TNG GO+ | interest | in | 0.0053 | 64.9300 | GO+ daily interest
+2026-03-31 | TNG GO+ | transfer | in | 100.2000 | 107.6300 | From TNG eWallet
+2026-04-01 | TNG GO+ | interest | in | 0.0006 | 60.6300 | GO+ daily interest
+2026-04-02 | TNG GO+ | interest | in | 0.0046 | 56.6400 | GO+ daily interest
+2026-04-03 | TNG GO+ | interest | in | 0.0032 | 39.1400 | GO+ daily interest
+2026-04-04 | TNG GO+ | interest | in | 0.0016 | 20.5400 | GO+ daily interest
+2026-04-05 | TNG GO+ | interest | in | 0.0016 | 20.5400 | GO+ daily interest
+2026-04-06 | TNG GO+ | interest | in | 0.0016 | 18.2400 | GO+ daily interest
+2026-04-07 | TNG GO+ | interest | in | 0.0010 | 13.2500 | GO+ daily interest
+2026-04-08 | TNG GO+ | interest | in | 0.0002 | 3.3500 | GO+ daily interest
+2026-04-08 | TNG GO+ | transfer | in | 101.4500 | 104.8000 | From TNG eWallet
+2026-04-09 | TNG GO+ | interest | in | 0.0076 | 87.9000 | GO+ daily interest
+2026-04-10 | TNG GO+ | interest | in | 0.0071 | 81.9100 | GO+ daily interest
+2026-04-10 | TNG GO+ | transfer | in | 11.0000 | 70.9600 | From TNG eWallet
+2026-04-11 | TNG GO+ | interest | in | 0.0058 | 61.4700 | GO+ daily interest
+2026-04-12 | TNG GO+ | interest | in | 0.0036 | 44.1700 | GO+ daily interest
+2026-04-13 | TNG GO+ | interest | in | 0.0036 | 41.8700 | GO+ daily interest
+2026-04-14 | TNG GO+ | interest | in | 0.0029 | 25.8300 | GO+ daily interest
+2026-04-14 | TNG GO+ | transfer | in | 100.0000 | 122.8300 | From TNG eWallet
+2026-04-14 | TNG GO+ | transfer | in | 11.0000 | 112.0300 | From TNG eWallet
+2026-04-15 | TNG GO+ | interest | in | 0.0092 | 112.0400 | GO+ daily interest
+2026-04-16 | TNG GO+ | interest | in | 0.0073 | 89.5400 | GO+ daily interest
+2026-04-17 | TNG GO+ | interest | in | 0.0062 | 76.1000 | GO+ daily interest
+2026-04-18 | TNG GO+ | interest | in | 0.0014 | 17.7000 | GO+ daily interest
+2026-04-18 | TNG GO+ | transfer | in | 104.9000 | 122.6000 | From TNG eWallet
+2026-04-18 | TNG GO+ | transfer | in | 70.0000 | 162.6000 | From TNG eWallet
+2026-04-19 | TNG GO+ | interest | in | 0.0076 | 159.6100 | GO+ daily interest
+2026-04-20 | TNG GO+ | interest | in | 0.0131 | 154.8200 | GO+ daily interest
+2026-04-21 | TNG GO+ | interest | in | 0.0050 | 61.2300 | GO+ daily interest
+2026-04-22 | TNG GO+ | interest | in | 0.0045 | 54.7300 | GO+ daily interest
+2026-04-23 | TNG GO+ | interest | in | 0.0035 | 37.3800 | GO+ daily interest
+2026-04-24 | TNG GO+ | interest | in | 0.0016 | 10.3900 | GO+ daily interest
+2026-04-24 | TNG GO+ | transfer | in | 100.0000 | 110.3900 | From TNG eWallet
+2026-04-25 | TNG GO+ | interest | in | 0.0068 | 73.3900 | GO+ daily interest
+2026-04-26 | TNG GO+ | interest | in | 0.0058 | 71.1000 | GO+ daily interest
+2026-04-27 | TNG GO+ | interest | in | 0.0058 | 68.8000 | GO+ daily interest
+2026-04-28 | TNG GO+ | interest | in | 0.0049 | 59.8600 | GO+ daily interest
+2026-04-29 | TNG GO+ | interest | in | 0.0034 | 41.4600 | GO+ daily interest
+2026-04-30 | TNG GO+ | interest | in | 0.0027 | 33.4600 | GO+ daily interest
+2026-05-01 | TNG GO+ | interest | in | 0.0019 | 23.5700 | GO+ daily interest
+2026-05-02 | TNG GO+ | interest | in | 0.0010 | 13.0700 | GO+ daily interest
+2026-05-03 | TNG GO+ | interest | in | 0.0010 | 9.2700 | GO+ daily interest
+2026-05-04 | TNG GO+ | interest | in | 0.0007 | 6.9700 | GO+ daily interest
+2026-05-04 | TNG GO+ | transfer | in | 100.9000 | 104.3700 | From TNG eWallet
+2026-05-05 | TNG GO+ | interest | in | 0.0002 | 85.3700 | GO+ daily interest
+2026-05-05 | TNG GO+ | transfer | in | 19.0000 | 73.7700 | From TNG eWallet
+2026-05-06 | TNG GO+ | interest | in | 0.0060 | 73.7800 | GO+ daily interest
+2026-05-07 | TNG GO+ | interest | in | 0.0055 | 67.7800 | GO+ daily interest
+2026-05-08 | TNG GO+ | interest | in | 0.0027 | 36.0800 | GO+ daily interest
+2026-05-08 | TNG GO+ | transfer | in | 102.8000 | 138.8800 | From TNG eWallet
+2026-05-08 | TNG GO+ | transfer | in | 200.0000 | 338.8800 | From TNG eWallet
+2026-05-09 | TNG GO+ | interest | in | 0.0048 | 8.6700 | GO+ daily interest
+2026-05-09 | TNG GO+ | transfer | in | 200.0000 | 208.6700 | From TNG eWallet
+2026-05-10 | TNG GO+ | interest | in | 0.0165 | 201.6400 | GO+ daily interest
+2026-05-11 | TNG GO+ | interest | in | 0.0159 | 194.6000 | GO+ daily interest
+2026-05-12 | TNG GO+ | interest | in | 0.0158 | 192.3200 | GO+ daily interest
+2026-05-13 | TNG GO+ | interest | in | 0.0144 | 175.3300 | GO+ daily interest
+2026-05-14 | TNG GO+ | interest | in | 0.0126 | 136.9400 | GO+ daily interest
+2026-05-15 | TNG GO+ | interest | in | 0.0106 | 128.9500 | GO+ daily interest
+2026-05-16 | TNG GO+ | interest | in | 0.0097 | 118.4600 | GO+ daily interest
+2026-05-17 | TNG GO+ | interest | in | 0.0096 | 56.1700 | GO+ daily interest
+2026-05-17 | TNG GO+ | transfer | in | 50.0000 | 61.8700 | From TNG eWallet
+2026-05-18 | TNG GO+ | interest | in | 0.0011 | 31.8700 | GO+ daily interest
+2026-05-19 | TNG GO+ | interest | in | 0.0026 | 31.8800 | GO+ daily interest
+2026-05-20 | TNG GO+ | interest | in | 0.0026 | 17.8800 | GO+ daily interest
+2026-05-21 | TNG GO+ | interest | in | 0.0014 | 17.8800 | GO+ daily interest
+2026-05-22 | TNG GO+ | interest | in | 0.0014 | 17.8800 | GO+ daily interest
+2026-05-22 | TNG GO+ | transfer | in | 50.0000 | 67.8800 | From TNG eWallet
+2026-05-23 | TNG GO+ | interest | in | 0.0014 | 45.5700 | GO+ daily interest
+2026-05-24 | TNG GO+ | interest | in | 0.0036 | 35.5800 | GO+ daily interest
+2026-05-25 | TNG GO+ | interest | in | 0.0023 | 27.5800 | GO+ daily interest
+2026-05-26 | TNG GO+ | interest | in | 0.0021 | 27.5800 | GO+ daily interest
+2026-05-27 | TNG GO+ | interest | in | 0.0022 | 20.5800 | GO+ daily interest
+2026-05-28 | TNG GO+ | interest | in | 0.0016 | 10.5900 | GO+ daily interest
+2026-05-29 | TNG GO+ | interest | in | 0.0006 | 8.0900 | GO+ daily interest
+2026-05-29 | TNG GO+ | transfer | in | 50.0000 | 52.0900 | From TNG eWallet
+2026-05-30 | TNG GO+ | interest | in | 0.0036 | 45.0900 | GO+ daily interest
+2026-05-31 | TNG GO+ | interest | in | 0.0034 | 42.7900 | GO+ daily interest
+2026-06-01 | TNG GO+ | interest | in | 0.0035 | 2.4500 | GO+ daily interest
+2026-06-01 | TNG GO+ | transfer | in | 50.0000 | 52.4500 | From TNG eWallet
+2026-06-02 | TNG GO+ | interest | in | 0.0041 | 41.7600 | GO+ daily interest
+2026-06-03 | TNG GO+ | interest | in | 0.0029 | 35.7600 | GO+ daily interest
+2026-06-04 | TNG GO+ | interest | in | 0.0029 | 35.7700 | GO+ daily interest
+2026-06-05 | TNG GO+ | interest | in | 0.0029 | 32.2700 | GO+ daily interest
+2026-06-06 | TNG GO+ | interest | in | 0.0026 | 32.2700 | GO+ daily interest
+2026-06-07 | TNG GO+ | interest | in | 0.0024 | 29.9700 | GO+ daily interest
+2026-06-08 | TNG GO+ | interest | in | 0.0024 | 27.6800 | GO+ daily interest
+2026-06-09 | TNG GO+ | interest | in | 0.0012 | 15.6800 | GO+ daily interest
+2026-06-10 | TNG GO+ | interest | in | 0.0013 | 15.6800 | GO+ daily interest
+2026-06-11 | TNG GO+ | interest | in | 0.0010 | 12.6800 | GO+ daily interest
+2026-06-12 | TNG GO+ | interest | in | 0.0010 | 12.6800 | GO+ daily interest
+2026-06-13 | TNG GO+ | interest | in | 0.0010 | 12.6800 | GO+ daily interest
+2026-06-14 | TNG GO+ | interest | in | 0.0008 | 10.3800 | GO+ daily interest
+2026-06-14 | TNG GO+ | transfer | in | 100.0000 | 108.0800 | From TNG eWallet
+2026-06-15 | TNG GO+ | interest | in | 0.0008 | 48.0800 | GO+ daily interest
+2026-06-16 | TNG GO+ | interest | in | 0.0040 | 48.0900 | GO+ daily interest
+2026-06-17 | TNG GO+ | interest | in | 0.0039 | 35.5900 | GO+ daily interest
+2026-06-17 | TNG GO+ | transfer | in | 17.5000 | 53.0900 | From TNG eWallet
+2026-06-18 | TNG GO+ | interest | in | 0.0044 | 53.1000 | GO+ daily interest
+2026-06-19 | TNG GO+ | interest | in | 0.0044 | 53.1000 | GO+ daily interest
+2026-06-20 | TNG GO+ | interest | in | 0.0044 | 45.6100 | GO+ daily interest
+2026-06-21 | TNG GO+ | interest | in | 0.0035 | 43.3100 | GO+ daily interest
+2026-06-22 | TNG GO+ | interest | in | 0.0034 | 41.0100 | GO+ daily interest
+2026-06-23 | TNG GO+ | interest | in | 0.0027 | 33.3700 | GO+ daily interest
+2026-06-24 | TNG GO+ | interest | in | 0.0027 | 33.3700 | GO+ daily interest
+2026-06-25 | TNG GO+ | interest | in | 0.0027 | 33.3700 | GO+ daily interest
+2026-06-26 | TNG GO+ | interest | in | 0.0026 | 31.3700 | GO+ daily interest
+2026-06-27 | TNG GO+ | interest | in | 0.0017 | 21.3700 | GO+ daily interest
+2026-06-27 | TNG GO+ | transfer | in | 100.0000 | 113.3800 | From TNG eWallet
+2026-06-28 | TNG GO+ | interest | in | 0.0011 | 29.6000 | GO+ daily interest
+2026-06-28 | TNG GO+ | transfer | in | 30.0000 | 59.6000 | From TNG eWallet
+2026-06-29 | TNG GO+ | interest | in | 0.0049 | 40.3900 | GO+ daily interest
+2026-06-30 | TNG GO+ | interest | in | 0.0021 | 25.3900 | GO+ daily interest
+2026-06-30 | TNG GO+ | transfer | in | 64.0000 | 84.3900 | From TNG eWallet
+2026-07-01 | TNG GO+ | interest | in | 0.0016 | 82.0900 | GO+ daily interest
+2026-07-02 | TNG GO+ | interest | in | 0.0067 | 82.1000 | GO+ daily interest
+2026-07-03 | TNG GO+ | interest | in | 0.0060 | 73.9100 | GO+ daily interest
+2026-07-04 | TNG GO+ | interest | in | 0.0060 | 73.9100 | GO+ daily interest
+2026-07-05 | TNG GO+ | interest | in | 0.0017 | 21.7100 | GO+ daily interest
+2026-07-06 | TNG GO+ | interest | in | 0.0012 | 15.2200 | GO+ daily interest
+2026-07-06 | TNG GO+ | transfer | in | 100.0000 | 104.2200 | From TNG eWallet
+2026-07-07 | TNG GO+ | interest | in | 0.0082 | 99.2200 | GO+ daily interest
+2026-07-08 | TNG GO+ | interest | in | 0.0082 | 96.9300 | GO+ daily interest
+2026-07-09 | TNG GO+ | interest | in | 0.0080 | 96.9400 | GO+ daily interest
+2026-07-10 | TNG GO+ | interest | in | 0.0080 | 96.9500 | GO+ daily interest
+2026-07-11 | TNG GO+ | interest | in | 0.0080 | 96.9600 | GO+ daily interest
+2026-07-12 | TNG GO+ | interest | in | 0.0080 | 96.9600 | GO+ daily interest
+2026-07-13 | TNG GO+ | interest | in | 0.0078 | 81.2500 | GO+ daily interest
+2026-07-13 | TNG GO+ | transfer | in | 100.0000 | 170.3500 | From TNG eWallet
+2026-07-14 | TNG GO+ | interest | in | 0.0058 | 47.8400 | GO+ daily interest
+2026-07-15 | TNG GO+ | interest | in | 0.0008 | 10.6900 | GO+ daily interest
+2026-07-15 | TNG GO+ | transfer | in | 50.0000 | 60.6900 | From TNG eWallet
+2026-07-16 | TNG GO+ | interest | in | 0.0039 | 46.9900 | GO+ daily interest
+2026-07-17 | TNG GO+ | interest | in | 0.0037 | 36.2000 | GO+ daily interest
+2026-07-17 | TNG GO+ | transfer | in | 15.9300 | 52.1300 | From TNG eWallet
+2026-07-18 | TNG GO+ | interest | in | 0.0030 | 52.1300 | GO+ daily interest
+2026-07-19 | TNG GO+ | interest | in | 0.0043 | 52.1300 | GO+ daily interest
+2026-07-20 | TNG GO+ | interest | in | 0.0041 | 14.1000 | GO+ daily interest
+2026-07-21 | TNG GO+ | interest | in | 0.0011 | 14.1000 | GO+ daily interest
+2026-07-21 | TNG GO+ | transfer | in | 50.0000 | 64.1000 | From TNG eWallet
+2026-07-22 | TNG GO+ | interest | in | 0.0011 | 14.1000 | GO+ daily interest
+2026-07-23 | TNG GO+ | interest | in | 0.0011 | 14.1000 | GO+ daily interest
+2026-07-24 | TNG GO+ | interest | in | 0.0012 | 14.1000 | GO+ daily interest
+2026-07-25 | TNG GO+ | interest | in | 0.0006 | 8.1000 | GO+ daily interest
+2026-07-26 | TNG GO+ | interest | in | 0.0004 | 5.8000 | GO+ daily interest
+2026-07-27 | TNG GO+ | interest | in | 0.0002 | 3.5000 | GO+ daily interest
+2026-07-28 | TNG GO+ | interest | in | 0.0002 | 3.5000 | GO+ daily interest
+2026-07-28 | TNG GO+ | transfer | in | 50.0000 | 53.5000 | From TNG eWallet
+2026-07-29 | TNG GO+ | interest | in | 0.0036 | 43.5100 | GO+ daily interest
+2026-07-30 | TNG GO+ | interest | in | 0.0011 | 13.5100 | GO+ daily interest
+2026-07-31 | TNG GO+ | interest | in | 0.0011 | 13.5100 | GO+ daily interest
+2026-08-01 | TNG GO+ | interest | in | 0.0011 | 13.5100 | GO+ daily interest
+2026-08-01 | TNG GO+ | transfer | in | 50.0000 | 57.5100 | From TNG eWallet
+2026-08-02 | TNG GO+ | interest | in | 0.0006 | 13.9100 | GO+ daily interest
+2026-08-03 | TNG GO+ | interest | in | 0.0011 | 13.9100 | GO+ daily interest
+2026-08-03 | TNG GO+ | transfer | in | 50.0000 | 63.9100 | From TNG eWallet
+2026-08-04 | TNG GO+ | interest | in | 0.0037 | 44.7600 | GO+ daily interest
+2026-08-05 | TNG GO+ | interest | in | 0.0037 | 44.7600 | GO+ daily interest
+2026-08-06 | TNG GO+ | interest | in | 0.0037 | 44.7600 | GO+ daily interest
+2026-08-07 | TNG GO+ | interest | in | 0.0037 | 44.7700 | GO+ daily interest
+2026-08-08 | TNG GO+ | interest | in | 0.0037 | 37.7800 | GO+ daily interest
+2026-08-09 | TNG GO+ | interest | in | 0.0029 | 35.4800 | GO+ daily interest
+2026-08-10 | TNG GO+ | interest | in | 0.0025 | 30.1900 | GO+ daily interest
+2026-08-11 | TNG GO+ | interest | in | 0.0025 | 30.1900 | GO+ daily interest
+2026-08-12 | TNG GO+ | interest | in | 0.0025 | 30.1900 | GO+ daily interest
+2026-08-12 | TNG GO+ | transfer | in | 50.0000 | 50.4500 | From TNG eWallet
+2026-08-13 | TNG GO+ | interest | in | 0.0025 | 47.2100 | GO+ daily interest
+2026-08-14 | TNG GO+ | interest | in | 0.0029 | 34.6200 | GO+ daily interest
+2026-08-15 | TNG GO+ | interest | in | 0.0023 | 24.1500 | GO+ daily interest
+2026-08-16 | TNG GO+ | interest | in | 0.0018 | 21.8500 | GO+ daily interest
+2026-08-17 | TNG GO+ | interest | in | 0.0016 | 19.5500 | GO+ daily interest
+2026-08-18 | TNG GO+ | interest | in | 0.0016 | 19.5500 | GO+ daily interest
+2026-08-19 | TNG GO+ | interest | in | 0.0016 | 11.5700 | GO+ daily interest
+2026-08-20 | TNG GO+ | interest | in | 0.0009 | 11.5700 | GO+ daily interest
+2026-08-21 | TNG GO+ | interest | in | 0.0009 | 3.5800 | GO+ daily interest
+2026-08-22 | TNG GO+ | interest | in | 0.0003 | 3.5800 | GO+ daily interest
+2026-08-22 | TNG GO+ | transfer | in | 50.0000 | 51.2800 | From TNG eWallet
+2026-08-23 | TNG GO+ | interest | in | 0.0001 | 11.2800 | GO+ daily interest
+2026-08-24 | TNG GO+ | interest | in | 0.0007 | 8.9800 | GO+ daily interest
+2026-08-25 | TNG GO+ | interest | in | 0.0002 | 2.9800 | GO+ daily interest
+2026-08-26 | TNG GO+ | interest | in | 0.0002 | 2.9800 | GO+ daily interest
+2026-08-27 | TNG GO+ | interest | in | 0.0002 | 2.9800 | GO+ daily interest
+2026-08-27 | TNG GO+ | transfer | in | 100.0000 | 102.9800 | From TNG eWallet
+2026-08-28 | TNG GO+ | interest | in | 0.0060 | 65.5600 | GO+ daily interest
+2026-08-29 | TNG GO+ | interest | in | 0.0054 | 65.5600 | GO+ daily interest
+2026-08-30 | TNG GO+ | interest | in | 0.0052 | 16.2700 | GO+ daily interest
+2026-08-31 | TNG GO+ | interest | in | 0.0011 | 7.9700 | GO+ daily interest
+2026-11-01 | TNG GO+ | interest | in | 0.0012 | 15.1500 | GO+ daily interest
+2026-11-02 | TNG GO+ | interest | in | 0.0013 | 7.1600 | GO+ daily interest
+2026-11-03 | TNG GO+ | interest | in | 0.0006 | 7.1600 | GO+ daily interest
+2026-11-04 | TNG GO+ | interest | in | 0.0006 | 7.1600 | GO+ daily interest
+2026-11-05 | TNG GO+ | interest | in | 0.0006 | 7.1600 | GO+ daily interest
+2026-11-06 | TNG GO+ | interest | in | 0.0006 | 7.1600 | GO+ daily interest
+2026-11-07 | TNG GO+ | interest | in | 0.0006 | 7.1600 | GO+ daily interest
+2026-11-07 | TNG GO+ | transfer | in | 50.9000 | 56.9100 | From TNG eWallet
+2026-11-08 | TNG GO+ | interest | in | 0.0005 | 6.9100 | GO+ daily interest
+2026-11-09 | TNG GO+ | interest | in | 0.0005 | 6.9100 | GO+ daily interest
+2026-11-10 | TNG GO+ | interest | in | 0.0003 | 4.6100 | GO+ daily interest
+2026-11-11 | TNG GO+ | interest | in | 0.0003 | 4.6100 | GO+ daily interest
+2026-11-11 | TNG GO+ | transfer | in | 14.0000 | 18.6100 | From TNG eWallet
+2026-11-12 | TNG GO+ | interest | in | 0.0016 | 18.6200 | GO+ daily interest
+2026-11-13 | TNG GO+ | interest | in | 0.0016 | 8.6200 | GO+ daily interest
+2026-11-14 | TNG GO+ | interest | in | 0.0001 | 1.5200 | GO+ daily interest
+2026-11-14 | TNG GO+ | transfer | in | 100.0000 | 101.5200 | From TNG eWallet
+2026-11-15 | TNG GO+ | interest | in | 0.0085 | 89.0900 | GO+ daily interest
+2026-02-16 | PBE Visa | purchase | out | 150.0000 | not printed | Bank/card fee
+2026-02-25 | PBE Visa | refund | in | 150.0000 | not printed | Cash rebate / refund
+2026-02-28 | PBE Visa | purchase | out | 3.6000 | not printed | Payment to AEON CO-BUKIT MERTAJAM BUKIT MERTAJAM MY
+2026-02-28 | PBE Visa | purchase | out | 10.0000 | not printed | Payment to AEON CO-BUKIT MERTAJAM BUKIT MERTAJAM MY
+2026-02-28 | PBE Visa | purchase | out | 8.4000 | not printed | Payment to AEON CO-BUKIT MERTAJAM BUKIT MERTAJAM MY
+2026-03-01 | PBE Visa | purchase | out | 6.8000 | not printed | Payment to MR DIY (H)-TPR PENANG MY
+2026-03-01 | PBE Visa | purchase | out | 10.0000 | not printed | Payment to KFC-TESCO EXTRA PRAI PRAI MY
+2026-03-01 | PBE Visa | purchase | out | 19.3000 | not printed | Payment to LOTUS'S SEBERANG JAYA PENANG MY
+2026-03-01 | PBE Visa | purchase | out | 20.0000 | not printed | Payment to CTX CO AANYS SS SEBERANG JAYA MY
+2026-03-01 | PBE Visa | purchase | out | 42.4600 | not printed | Payment to SPAYLATER REPAYMENT-EC SPKUALA LUMPUR MY
+2026-03-02 | PBE Visa | purchase | out | 20.0000 | not printed | Payment to SHELL-FUZA PETROL MART SEBERANG JAYA MY
+2026-03-02 | PBE Visa | purchase | out | 8.2000 | not printed | Payment to 99 SPEEDMART - 2577 PULAU PINANG MY
+2026-03-03 | PBE Visa | purchase | out | 12.3000 | not printed | Payment to LOTUS'S SEBERANG JAYA PENANG MY
+2026-03-03 | PBE Visa | purchase | out | 12.0000 | not printed | Payment to KFC-INDERAWASIH PRAI MY
+2026-03-04 | PBE Visa | purchase | out | 19.8000 | not printed | Payment to PHD-PIZZA HUT 2 -EC PETALING JAYA MY
+2026-03-07 | PBE Visa | cc_payment | in | 192.8600 | not printed | Credit card payment received
+2026-03-07 | PBE Visa | purchase | out | 25.0000 | not printed | Card service tax
+2026-03-16 | PBE Visa | refund | in | 0.1500 | not printed | Cash rebate / refund
+2026-03-27 | PBE Visa | cc_payment | in | 24.8500 | not printed | Credit card payment received
+2026-05-30 | PBE Visa | purchase | out | 40.0000 | not printed | Payment to CTX RO PRAI SS PENANG MY
+2026-05-31 | PBE Visa | cc_payment | in | 40.0000 | not printed | Credit card payment received
+2026-10-14 | PBE Mastercard | purchase | out | 25.0000 | not printed | Card service tax
+2026-10-24 | PBE Mastercard | purchase | out | 50.0000 | not printed | Payment to CTX RO PRAI SS PENANG MYS
+2026-10-25 | PBE Mastercard | purchase | out | 16.9000 | not printed | Payment to MR DIY (H)-TPR PENANG MYS
+2026-11-01 | PBE Mastercard | cc_payment | in | 91.9000 | not printed | From PBE
+2026-02-11 | MBB Visa | purchase | out | 1883.4200 | not printed | Payment to IMMIGRATION - WHS WELLINGTON NZ
+2026-03-01 | MBB Visa | purchase | out | 25.0000 | not printed | Card service tax
+2026-03-01 | MBB Visa | cc_payment | in | 1883.4200 | not printed | From MBB
+2026-03-27 | MBB Visa | cc_payment | in | 25.0000 | not printed | From MBB
+2026-04-07 | MBB Visa | purchase | out | 9.2000 | not printed | Payment to SUMMERBAKERY (CHAI LENG P PULAU PINANG MY
+2026-04-08 | MBB Visa | purchase | out | 6.8000 | not printed | Payment to SUMMERBAKERY (CHAI LENG P PULAU PINANG MY
+2026-05-03 | MBB Visa | cc_payment | in | 16.0000 | not printed | From MBB
+2026-05-31 | MBB Visa | purchase | out | 195.7900 | not printed | Payment to APPLE ONLINE-E24 :001/024
+2026-06-03 | MBB Visa | purchase | out | 8.9500 | not printed | Payment to LOTUS'S SEBERANG JAYA PENANG MY
+2026-06-03 | MBB Visa | purchase | out | 8.0000 | not printed | Payment to KFC-LOTUS EXTRA PRAI PRAI MY
+2026-06-04 | MBB Visa | purchase | out | 37.8000 | not printed | Payment to LOTUS'S SEBERANG JAYA PENANG MY
+2026-06-06 | MBB Visa | purchase | out | 40.0000 | not printed | Payment to CTX RO PRAI SS PENANG MY
+2026-06-07 | MBB Visa | purchase | out | 195.7900 | not printed | Payment to APPLE ONLINE-E24 :002/024
+2026-06-12 | MBB Visa | cc_payment | in | 486.3300 | not printed | From MBB
+2026-06-13 | MBB Visa | purchase | out | 40.0000 | not printed | Payment to CTX RO PRAI SS PENANG MY
+2026-06-20 | MBB Visa | purchase | out | 40.0000 | not printed | Payment to CTX RO PRAI SS PENANG MY
+2026-06-20 | MBB Visa | purchase | out | 65.0000 | not printed | Payment to KLINIK INDERAWASIH PERAI MY
+2026-06-25 | MBB Visa | purchase | out | 16.3000 | not printed | Payment to EMPIRE SUSHI SUNWAY CARNI PULAU PINANG MY
+2026-06-26 | MBB Visa | purchase | out | 4.9500 | not printed | Payment to LOTUS'S SEBERANG JAYA PENANG MY
+2026-06-27 | MBB Visa | purchase | out | 40.0000 | not printed | Payment to CTX RO PRAI SS PENANG MY
+2026-07-02 | MBB Visa | purchase | out | 11.5000 | not printed | Payment to LOTUS'S SEBERANG JAYA PENANG MY
+2026-07-04 | MBB Visa | cc_payment | in | 217.7500 | not printed | From MBB
+2026-07-07 | MBB Visa | purchase | out | 195.7900 | not printed | Payment to APPLE ONLINE-E24 :003/024
+2026-07-13 | MBB Visa | cc_payment | in | 195.7900 | not printed | From MBB
+2026-07-15 | MBB Visa | purchase | out | 23.1000 | not printed | Payment to EMPIRE SUSHI SUNWAY CARNI PULAU PINANG MY
+2026-07-25 | MBB Visa | purchase | out | 40.0000 | not printed | Payment to CTX RO PRAI SS PENANG MY
+2026-08-04 | MBB Visa | purchase | out | 13.6000 | not printed | Payment to SUMMERBAKERY (CHAI LENG P PULAU PINANG MY
+2026-08-06 | MBB Visa | cc_payment | in | 76.7000 | not printed | From MBB
+2026-08-07 | MBB Visa | purchase | out | 195.7900 | not printed | Payment to APPLE ONLINE-E24 :004/024
+2026-08-09 | MBB Visa | purchase | out | 40.0000 | not printed | Payment to CTX RO PRAI SS PENANG MY
+2026-08-19 | MBB Visa | purchase | out | 21.4000 | not printed | Payment to MR DIY (H)-TCL PENANG MY
+2026-08-22 | MBB Visa | cc_payment | in | 257.1900 | not printed | From MBB
+2026-08-25 | MBB Visa | purchase | out | 8.3000 | not printed | Payment to MR DIY (H)-TPR PENANG MY
+2026-08-25 | MBB Visa | purchase | out | 21.2000 | not printed | Payment to LOTUS'S SEBERANG JAYA PENANG MY
+2026-09-05 | MBB Visa | purchase | out | 7.2000 | not printed | Payment to LOTUS'S SEBERANG JAYA PENANG MY
+2026-09-06 | MBB Visa | purchase | out | 7.3000 | not printed | Payment to EMPIRE SUSHI SUNWAY CARNI PULAU PINANG MY
+2026-09-06 | MBB Visa | purchase | out | 31.9000 | not printed | Payment to BIG PHARMACY CHAI LENG PA PENANG MY
+2026-09-07 | MBB Visa | purchase | out | 195.7900 | not printed | Payment to APPLE ONLINE-E24 :005/024
+2026-09-13 | MBB Visa | purchase | out | 42.2000 | not printed | Payment to LE MAN TANG RESTAURANT Simpang Ampat MY
+2026-09-13 | MBB Visa | purchase | out | 17.9500 | not printed | Payment to OC DESIGN VILLAGE OUTLET PULAU PINANG MY
+2026-09-22 | MBB Visa | purchase | out | 7.9900 | not printed | Payment to KFC-INDERAWASIH PRAI MY
+2026-09-25 | MBB Visa | purchase | out | 10.7000 | not printed | Payment to MCDONALDS-CALTEX 00181320 SEBERANG JAYA MY
+2026-09-26 | MBB Visa | cc_payment | in | 339.8300 | not printed | From MBB
+2026-10-03 | MBB Visa | cc_payment | in | 10.7000 | not printed | From MBB
+2026-10-07 | MBB Visa | purchase | out | 195.7900 | not printed | Payment to APPLE ONLINE-E24 :006/024
+2026-10-10 | MBB Visa | purchase | out | 40.0000 | not printed | Payment to BHPETROL PARIT BUNTAR PERAK MY
+2026-10-11 | MBB Visa | purchase | out | 12.3500 | not printed | Payment to LOTUS'S SEBERANG JAYA PENANG MY
+2026-10-25 | MBB Visa | purchase | out | 23.3000 | not printed | Payment to LOTUS'S SEBERANG JAYA PENANG MY
+2026-10-26 | MBB Visa | cc_payment | in | 248.1400 | not printed | From MBB
+2026-11-01 | MBB Visa | cc_payment | in | 23.3000 | not printed | Credit card payment received
+2025-11-02 | MBB Amex | cc_payment | in | 541.8200 | not printed | From MBB
+2025-11-02 | MBB Amex | purchase | out | 27.5700 | not printed | Payment to Shopee Malaysia KUALA LUMPUR MY
+2025-11-22 | MBB Amex | purchase | out | 520.1100 | not printed | Payment to SPAYLATER REPAYMENT-EC SPKUALA LUMPUR
+2025-11-30 | MBB Amex | transfer | out | 202.0000 | not printed | To account (pending match)
+2025-11-30 | MBB Amex | refund | in | 27.3700 | not printed | Cash rebate / refund
+2025-12-12 | MBB Amex | cc_payment | in | 722.3100 | not printed | From MBB
+2025-12-14 | MBB Amex | purchase | out | 21.6500 | not printed | Payment to Shopee Malaysia KUALA LUMPUR MY
+2025-12-20 | MBB Amex | transfer | out | 101.0000 | not printed | To account (pending match)
+2025-12-21 | MBB Amex | transfer | out | 101.0000 | not printed | To account (pending match)
+2025-12-22 | MBB Amex | transfer | out | 101.0000 | not printed | To account (pending match)
+2025-12-22 | MBB Amex | cc_payment | in | 223.6500 | not printed | From MBB
+2025-12-24 | MBB Amex | transfer | out | 101.0000 | not printed | To account (pending match)
+2025-12-29 | MBB Amex | cc_payment | in | 202.0000 | not printed | From MBB
+2025-12-31 | MBB Amex | transfer | out | 20.2000 | not printed | To account (pending match)
+2025-12-31 | MBB Amex | refund | in | 1.0800 | not printed | Cash rebate / refund
+2026-01-04 | MBB Amex | cc_payment | in | 19.1200 | not printed | From MBB
+2026-01-04 | MBB Amex | purchase | out | 626.4600 | not printed | Payment to SPAYLATER REPAYMENT-EC SPKUALA LUMPUR
+2026-01-06 | MBB Amex | cc_payment | in | 626.4600 | not printed | From MBB
+2026-01-10 | MBB Amex | purchase | out | 190.2000 | not printed | Payment to BEA*WEIXIN*PANDUO PLATFORSHENZHEN
+2026-01-10 | MBB Amex | purchase | out | 39.5700 | not printed | Payment to BEA*WEIXIN*PANDUO PLATFORSHENZHEN
+2026-01-17 | MBB Amex | transfer | out | 9.0900 | not printed | To account (pending match)
+2026-01-22 | MBB Amex | refund | in | 3.5200 | not printed | Refund from BEA*WEIXIN*PANDUO PLATFORSHENZHEN
+2026-01-22 | MBB Amex | refund | in | 5.4800 | not printed | Refund from BEA*WEIXIN*PANDUO PLATFORSHENZHEN
+2026-01-22 | MBB Amex | refund | in | 6.0500 | not printed | Refund from BEA*WEIXIN*PANDUO PLATFORSHENZHEN
+2026-01-22 | MBB Amex | refund | in | 9.1300 | not printed | Refund from BEA*WEIXIN*PANDUO PLATFORSHENZHEN
+2026-01-22 | MBB Amex | refund | in | 9.3800 | not printed | Refund from BEA*WEIXIN*PANDUO PLATFORSHENZHEN
+2026-01-22 | MBB Amex | refund | in | 9.8800 | not printed | Refund from BEA*WEIXIN*PANDUO PLATFORSHENZHEN
+2026-01-22 | MBB Amex | refund | in | 11.6300 | not printed | Refund from BEA*WEIXIN*PANDUO PLATFORSHENZHEN
+2026-01-22 | MBB Amex | refund | in | 11.6300 | not printed | Refund from BEA*WEIXIN*PANDUO PLATFORSHENZHEN
+2026-01-22 | MBB Amex | refund | in | 11.9600 | not printed | Refund from BEA*WEIXIN*PANDUO PLATFORSHENZHEN
+2026-01-22 | MBB Amex | refund | in | 18.3500 | not printed | Refund from BEA*WEIXIN*PANDUO PLATFORSHENZHEN
+2026-01-22 | MBB Amex | refund | in | 18.3500 | not printed | Refund from BEA*WEIXIN*PANDUO PLATFORSHENZHEN
+2026-01-22 | MBB Amex | refund | in | 36.8200 | not printed | Refund from BEA*WEIXIN*PANDUO PLATFORSHENZHEN
+2026-01-22 | MBB Amex | purchase | out | 39.7800 | not printed | Payment to BEA*WEIXIN*PANDUO PLATFORSHENZHEN
+2026-01-31 | MBB Amex | refund | in | 42.8000 | not printed | Cash rebate / refund
+2026-02-05 | MBB Amex | cc_payment | in | 83.6600 | not printed | From MBB
+2026-02-10 | MBB Amex | transfer | out | 6.0600 | not printed | To account (pending match)
+2026-02-18 | MBB Amex | interest | out | 0.4700 | not printed | Credit card finance charge
+2026-03-01 | MBB Amex | purchase | out | 25.0000 | not printed | Card service tax
+2026-03-01 | MBB Amex | cc_payment | in | 6.5300 | not printed | From MBB
+2026-03-13 | MBB Amex | purchase | out | 15.0100 | not printed | Payment to PSS-MK1 BDR SUNWAY SEBERANG JAYA
+2026-03-15 | MBB Amex | purchase | out | 40.0000 | not printed | Payment to SHELL-SANG HUP TRADING NIBONG TEBAL
+2026-03-23 | MBB Amex | purchase | out | 40.0000 | not printed | Payment to SHELL-SANG HUP TRADING NIBONG TEBAL
+2026-03-25 | MBB Amex | transfer | out | 9.0900 | not printed | To account (pending match)
+2026-03-27 | MBB Amex | cc_payment | in | 129.1000 | not printed | From MBB
+2026-03-29 | MBB Amex | purchase | out | 40.0000 | not printed | Payment to SHELL-SANG HUP TRADING NIBONG TEBAL
+2026-03-31 | MBB Amex | refund | in | 4.0000 | not printed | Cash rebate / refund
+2026-04-04 | MBB Amex | purchase | out | 90.6600 | not printed | Payment to SPAYLATER REPAYMENT-EC SPKUALA LUMPUR
+2026-04-08 | MBB Amex | purchase | out | 40.0000 | not printed | Payment to SHELL-FUZA PETROL MART SEBERANG JAYA
+2026-04-12 | MBB Amex | purchase | out | 30.0000 | not printed | Payment to SHELL-SANG HUP TRADING NIBONG TEBAL
+2026-04-19 | MBB Amex | purchase | out | 30.0000 | not printed | Payment to SHELL-SANG HUP TRADING NIBONG TEBAL
+2026-04-25 | MBB Amex | purchase | out | 25.4900 | not printed | Payment to SPAYLATER REPAYMENT-EC SPKUALA LUMPUR
+2026-04-26 | MBB Amex | purchase | out | 40.0000 | not printed | Payment to SHELL-SANG HUP TRADING NIBONG TEBAL
+2026-04-30 | MBB Amex | refund | in | 10.8000 | not printed | Cash rebate / refund
+2026-05-03 | MBB Amex | cc_payment | in | 281.3500 | not printed | From MBB
+2026-05-03 | MBB Amex | purchase | out | 40.0000 | not printed | Payment to SHELL-SANG HUP TRADING NIBONG TEBAL
+2026-05-08 | MBB Amex | purchase | out | 40.0000 | not printed | Payment to SHELL-JALAN BAHAGIA PARIT BUNTAR
+2026-05-13 | MBB Amex | purchase | out | 40.0000 | not printed | Payment to SHELL-FUZA PETROL MART SEBERANG JAYA
+2026-05-16 | MBB Amex | purchase | out | 45.5600 | not printed | Payment to CLOUDFLARE SAN FRANCISCO US
+2026-05-17 | MBB Amex | purchase | out | 39.9000 | not printed | Payment to HANZO-1ST AVENUE PG GEORGETOWN
+2026-05-17 | MBB Amex | purchase | out | 40.0000 | not printed | Payment to SHELL-SANG HUP TRADING NIBONG TEBAL
+2026-05-24 | MBB Amex | purchase | out | 9.9900 | not printed | Payment to SPAYLATER REPAYMENT-EC SPKUALA LUMPUR
+2026-05-24 | MBB Amex | purchase | out | 40.0000 | not printed | Payment to Shopee MY Marketplace KUALA LUMPUR
+2026-05-29 | MBB Amex | cc_payment | in | 295.4500 | not printed | From MBB
+2026-05-31 | MBB Amex | refund | in | 8.4800 | not printed | Cash rebate / refund
+2026-06-24 | MBB Amex | purchase | out | 9.8800 | not printed | Payment to SPAYLATER REPAYMENT-EC SPKUALA LUMPUR
+2026-07-02 | MBB Amex | purchase | out | 40.0000 | not printed | Payment to SHELL-SANG HUP TRADING NIBONG TEBAL
+2026-07-04 | MBB Amex | cc_payment | in | 41.4000 | not printed | From MBB
+2026-07-04 | MBB Amex | purchase | out | 8.0000 | not printed | Payment to Shopee MY Marketplace KUALA LUMPUR
+2026-07-12 | MBB Amex | purchase | out | 40.0000 | not printed | Payment to SHELL-SANG HUP TRADING NIBONG TEBAL
+2026-07-13 | MBB Amex | cc_payment | in | 48.0000 | not printed | From MBB
+2026-07-18 | MBB Amex | purchase | out | 26.6100 | not printed | Payment to Shopee MY Marketplace KUALA LUMPUR
+2026-07-19 | MBB Amex | purchase | out | 40.0000 | not printed | Payment to SHELL-SANG HUP TRADING NIBONG TEBAL
+2026-07-19 | MBB Amex | purchase | out | 7.9000 | not printed | Payment to Shopee MY Marketplace KUALA LUMPUR
+2026-07-31 | MBB Amex | refund | in | 6.1200 | not printed | Cash rebate / refund
+2026-08-03 | MBB Amex | purchase | out | 21.7000 | not printed | Payment to SPAYLATER REPAYMENT-EC SPKUALA LUMPUR
+2026-08-05 | MBB Amex | purchase | out | 40.0000 | not printed | Payment to PSS-CHAI LENG PARK SBRG PERAI
+2026-08-06 | MBB Amex | cc_payment | in | 130.0900 | not printed | From MBB
+2026-08-11 | MBB Amex | purchase | out | 5.4500 | not printed | Payment to Shopee MY Marketplace KUALA LUMPUR
+2026-08-16 | MBB Amex | purchase | out | 40.0000 | not printed | Payment to SHELL-SANG HUP TRADING NIBONG TEBAL
+2026-08-17 | MBB Amex | transport | out | 6.8600 | not printed | Payment to GRAB-EC PETALING JAYA MY
+2026-08-17 | MBB Amex | purchase | out | 10.2500 | not printed | Payment to Shopee MY Marketplace KUALA LUMPUR
+2026-08-18 | MBB Amex | purchase | out | 5.6500 | not printed | Payment to Shopee MY Marketplace KUALA LUMPUR
+2026-08-18 | MBB Amex | purchase | out | 22.4500 | not printed | Payment to Shopee MY Marketplace KUALA LUMPUR
+2026-08-20 | MBB Amex | transport | out | 14.8400 | not printed | Payment to GRAB-EC PETALING JAYA MY
+2026-08-21 | MBB Amex | transport | out | 9.9500 | not printed | Payment to GRAB-EC PETALING JAYA MY
+2026-08-22 | MBB Amex | purchase | out | 16.7700 | not printed | Payment to Shopee MY Marketplace KUALA LUMPUR
+2026-08-22 | MBB Amex | cc_payment | in | 115.4500 | not printed | From MBB
+2026-08-23 | MBB Amex | purchase | out | 40.0000 | not printed | Payment to SHELL-SANG HUP TRADING NIBONG TEBAL
+2026-08-28 | MBB Amex | transport | out | 7.9900 | not printed | Payment to GRAB-EC PETALING JAYA MY
+2026-08-30 | MBB Amex | purchase | out | 40.0000 | not printed | Payment to SHELL-EZY MILE STATION PERAI
+2026-08-31 | MBB Amex | refund | in | 6.8300 | not printed | Cash rebate / refund
+2026-09-08 | MBB Amex | transport | out | 7.4900 | not printed | Payment to GRAB-EC PETALING JAYA MY
+2026-09-12 | MBB Amex | purchase | out | 40.0000 | not printed | Payment to SHELL-APPLE LEAF ENT NIBONG TEBAL
+2026-09-13 | MBB Amex | purchase | out | 40.0000 | not printed | Payment to SHELL-FUZA PETROL MART SEBERANG JAYA
+2026-09-16 | MBB Amex | purchase | out | 48.8000 | not printed | Payment to LAZADA-EC KUALA LUMPUR MY
+2026-09-19 | MBB Amex | purchase | out | 40.0000 | not printed | Payment to SHELL-SANG HUP TRADING NIBONG TEBAL
+2026-09-19 | MBB Amex | purchase | out | 83.8300 | not printed | Payment to CURSOR, AI POWERED IDE SAN FRANCISCO US
+2026-09-21 | MBB Amex | refund | in | 48.8000 | not printed | Refund from LAZADA-EC KUALA LUMPUR MY
+2026-09-26 | MBB Amex | cc_payment | in | 309.2500 | not printed | From MBB
+2026-09-27 | MBB Amex | purchase | out | 40.0000 | not printed | Payment to SHELL-SANG HUP TRADING NIBONG TEBAL
+2026-09-28 | MBB Amex | purchase | out | 67.6700 | not printed | Payment to SPAYLATER REPAYMENT-EC SPKUALA LUMPUR
+2026-09-30 | MBB Amex | refund | in | 15.5700 | not printed | Cash rebate / refund
+2026-10-03 | MBB Amex | cc_payment | in | 92.1000 | not printed | From MBB
+2026-10-03 | MBB Amex | purchase | out | 15.0000 | not printed | Payment to Shopee MY Marketplace KUALA LUMPUR
+2026-10-03 | MBB Amex | purchase | out | 7.5800 | not printed | Payment to SPAYLATER REPAYMENT-EC SPKUALA LUMPUR
+2026-10-03 | MBB Amex | purchase | out | 12.7500 | not printed | Payment to Shopee MY Marketplace KUALA LUMPUR
+2026-10-04 | MBB Amex | purchase | out | 40.0000 | not printed | Payment to SHELL-EZY MILE STATION PERAI
+2026-10-11 | MBB Amex | purchase | out | 0.8000 | not printed | Payment to ShopeeFood MY KUALA LUMPUR
+2026-10-11 | MBB Amex | telco | out | 40.0000 | not printed | Mobile top up
+2026-10-14 | MBB Amex | purchase | out | 9.9000 | not printed | Payment to ShopeeFood MY KUALA LUMPUR
+2026-10-14 | MBB Amex | purchase | out | 2.0000 | not printed | Payment to ShopeeFood MY KUALA LUMPUR
+2026-10-18 | MBB Amex | purchase | out | 12.4000 | not printed | Payment to ShopeeFood MY KUALA LUMPUR
+2026-10-18 | MBB Amex | purchase | out | 40.0000 | not printed | Payment to SHELL-SANG HUP TRADING NIBONG TEBAL
+2026-10-26 | MBB Amex | cc_payment | in | 180.4300 | not printed | From MBB
+2026-10-31 | MBB Amex | purchase | out | 10.4600 | not printed | Payment to ShopeeFood MY KUALA LUMPUR
+2026-10-31 | MBB Amex | refund | in | 8.8900 | not printed | Cash rebate / refund
+2026-11-01 | MBB Amex | purchase | out | 40.0000 | not printed | Payment to SHELL-EZY MILE STATION PERAI
+2026-11-01 | MBB Amex | cc_payment | in | 10.4600 | not printed | Credit card payment received
+2026-11-04 | MBB Amex | transport | out | 8.4600 | not printed | Payment to GRAB-EC PETALING JAYA MY

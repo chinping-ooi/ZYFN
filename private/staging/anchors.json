@@ -1,0 +1,470 @@
+[
+  {
+    "account": 2,
+    "date": "2026-09-01",
+    "balance": "3972.8100",
+    "kind": "workbook_balance_only",
+    "evidence": {
+      "file": "Transaction.xlsx",
+      "sheet": "HLB",
+      "row": 2
+    }
+  },
+  {
+    "account": 1,
+    "date": "2025-11-01",
+    "balance": "6102.2600",
+    "kind": "workbook_balance_only",
+    "evidence": {
+      "file": "Transaction.xlsx",
+      "sheet": "PBE",
+      "row": 2
+    }
+  },
+  {
+    "account": 3,
+    "date": "2025-11-30",
+    "balance": "2298.08",
+    "kind": "calendar_month_closing",
+    "evidence": {
+      "folder": "MBB Saving",
+      "files": [
+        "144956"
+      ]
+    }
+  },
+  {
+    "account": 3,
+    "date": "2025-12-31",
+    "balance": "49.18",
+    "kind": "calendar_month_closing",
+    "evidence": {
+      "folder": "MBB Saving",
+      "files": [
+        "144946"
+      ]
+    }
+  },
+  {
+    "account": 3,
+    "date": "2026-01-31",
+    "balance": "3.60",
+    "kind": "calendar_month_closing",
+    "evidence": {
+      "folder": "MBB Saving",
+      "files": [
+        "144928"
+      ]
+    }
+  },
+  {
+    "account": 3,
+    "date": "2026-02-28",
+    "balance": "945.69",
+    "kind": "calendar_month_closing",
+    "evidence": {
+      "folder": "MBB Saving",
+      "files": [
+        "144919"
+      ]
+    }
+  },
+  {
+    "account": 3,
+    "date": "2026-03-31",
+    "balance": "435.59",
+    "kind": "calendar_month_closing",
+    "evidence": {
+      "folder": "MBB Saving",
+      "files": [
+        "144856",
+        "144906"
+      ]
+    }
+  },
+  {
+    "account": 3,
+    "date": "2026-04-30",
+    "balance": "235.60",
+    "kind": "calendar_month_closing",
+    "evidence": {
+      "folder": "MBB Saving",
+      "files": [
+        "144840"
+      ]
+    }
+  },
+  {
+    "account": 3,
+    "date": "2026-05-31",
+    "balance": "42.81",
+    "kind": "calendar_month_closing",
+    "evidence": {
+      "folder": "MBB Saving",
+      "files": [
+        "144829"
+      ]
+    }
+  },
+  {
+    "account": 3,
+    "date": "2026-06-30",
+    "balance": "4107.93",
+    "kind": "calendar_month_closing",
+    "evidence": {
+      "folder": "MBB Saving",
+      "files": [
+        "144816"
+      ]
+    }
+  },
+  {
+    "account": 3,
+    "date": "2026-07-31",
+    "balance": "605.02",
+    "kind": "calendar_month_closing",
+    "evidence": {
+      "folder": "MBB Saving",
+      "files": [
+        "144802"
+      ]
+    }
+  },
+  {
+    "account": 3,
+    "date": "2026-08-31",
+    "balance": "25.60",
+    "kind": "calendar_month_closing",
+    "evidence": {
+      "folder": "MBB Saving",
+      "files": [
+        "144747"
+      ]
+    }
+  },
+  {
+    "account": 3,
+    "date": "2026-09-30",
+    "balance": "2930.22",
+    "kind": "calendar_month_closing",
+    "evidence": {
+      "folder": "MBB Saving",
+      "files": [
+        "144737"
+      ]
+    }
+  },
+  {
+    "account": 3,
+    "date": "2026-10-31",
+    "balance": "48.88",
+    "kind": "calendar_month_closing",
+    "evidence": {
+      "folder": "MBB Saving",
+      "files": [
+        "144714",
+        "144722"
+      ]
+    }
+  },
+  {
+    "account": 8,
+    "kind": "card_statement_closing_not_month_end",
+    "balance": "0.00",
+    "context_month": "2025-11",
+    "evidence": {
+      "file": "154636"
+    },
+    "date": null
+  },
+  {
+    "account": 9,
+    "kind": "card_statement_closing_not_month_end",
+    "balance": "27.57",
+    "context_month": "2025-11",
+    "evidence": {
+      "file": "154642"
+    },
+    "date": null
+  },
+  {
+    "account": 8,
+    "kind": "card_statement_closing_not_month_end",
+    "balance": "0.00",
+    "context_month": "2025-12",
+    "evidence": {
+      "file": "154617"
+    },
+    "date": null
+  },
+  {
+    "account": 9,
+    "kind": "card_statement_closing_not_month_end",
+    "balance": "21.65",
+    "context_month": "2025-12",
+    "evidence": {
+      "file": "154623"
+    },
+    "date": null
+  },
+  {
+    "account": 8,
+    "kind": "card_statement_closing_not_month_end",
+    "balance": "0.00",
+    "context_month": "2026-01",
+    "evidence": {
+      "file": "154542"
+    },
+    "date": null
+  },
+  {
+    "account": 9,
+    "kind": "card_statement_closing_not_month_end",
+    "balance": "238.86",
+    "context_month": "2026-01",
+    "evidence": {
+      "file": "154552"
+    },
+    "date": null
+  },
+  {
+    "account": 8,
+    "kind": "card_statement_closing_not_month_end",
+    "balance": "1883.42",
+    "context_month": "2026-02",
+    "evidence": {
+      "file": "154522"
+    },
+    "date": null
+  },
+  {
+    "account": 9,
+    "kind": "card_statement_closing_not_month_end",
+    "balance": "6.53",
+    "context_month": "2026-02",
+    "evidence": {
+      "file": "154531"
+    },
+    "date": null
+  },
+  {
+    "account": 8,
+    "kind": "card_statement_closing_not_month_end",
+    "balance": "25.00",
+    "context_month": "2026-03",
+    "evidence": {
+      "file": "154500"
+    },
+    "date": null
+  },
+  {
+    "account": 9,
+    "kind": "card_statement_closing_not_month_end",
+    "balance": "80.01",
+    "context_month": "2026-03",
+    "evidence": {
+      "file": "154512"
+    },
+    "date": null
+  },
+  {
+    "account": 8,
+    "kind": "card_statement_closing_not_month_end",
+    "balance": "16.00",
+    "context_month": "2026-04",
+    "evidence": {
+      "file": "154442"
+    },
+    "date": null
+  },
+  {
+    "account": 9,
+    "kind": "card_statement_closing_not_month_end",
+    "balance": "196.66",
+    "context_month": "2026-04",
+    "evidence": {
+      "file": "154449"
+    },
+    "date": null
+  },
+  {
+    "account": 8,
+    "kind": "card_statement_closing_not_month_end",
+    "balance": "250.54",
+    "context_month": "2026-06",
+    "evidence": {
+      "file": "154406"
+    },
+    "date": null
+  },
+  {
+    "account": 9,
+    "kind": "card_statement_closing_not_month_end",
+    "balance": "-8.48",
+    "context_month": "2026-06",
+    "evidence": {
+      "file": "154426"
+    },
+    "date": null
+  },
+  {
+    "account": 8,
+    "kind": "card_statement_closing_not_month_end",
+    "balance": "0.00",
+    "context_month": "2026-07",
+    "evidence": {
+      "file": "154346"
+    },
+    "date": null
+  },
+  {
+    "account": 9,
+    "kind": "card_statement_closing_not_month_end",
+    "balance": "8.00",
+    "context_month": "2026-07",
+    "evidence": {
+      "file": "154353"
+    },
+    "date": null
+  },
+  {
+    "account": 8,
+    "kind": "card_statement_closing_not_month_end",
+    "balance": "0.00",
+    "context_month": "2026-08",
+    "evidence": {
+      "file": "154322"
+    },
+    "date": null
+  },
+  {
+    "account": 9,
+    "kind": "card_statement_closing_not_month_end",
+    "balance": "0.00",
+    "context_month": "2026-08",
+    "evidence": {
+      "file": "154330"
+    },
+    "date": null
+  },
+  {
+    "account": 8,
+    "kind": "card_statement_closing_not_month_end",
+    "balance": "36.70",
+    "context_month": "2026-09",
+    "evidence": {
+      "file": "154304"
+    },
+    "date": null
+  },
+  {
+    "account": 9,
+    "kind": "card_statement_closing_not_month_end",
+    "balance": "97.93",
+    "context_month": "2026-09",
+    "evidence": {
+      "file": "154311"
+    },
+    "date": null
+  },
+  {
+    "account": 8,
+    "kind": "card_statement_closing_not_month_end",
+    "balance": "0.00",
+    "context_month": "2026-10",
+    "evidence": {
+      "file": "154236"
+    },
+    "date": null
+  },
+  {
+    "account": 9,
+    "kind": "card_statement_closing_not_month_end",
+    "balance": "75.33",
+    "context_month": "2026-10",
+    "evidence": {
+      "file": "154243"
+    },
+    "date": null
+  },
+  {
+    "account": 8,
+    "kind": "card_statement_closing_not_month_end",
+    "balance": "0.00",
+    "context_month": "2026-11",
+    "evidence": {
+      "file": "154206"
+    },
+    "date": null
+  },
+  {
+    "account": 9,
+    "kind": "card_statement_closing_not_month_end",
+    "balance": "39.57",
+    "context_month": "2026-11",
+    "evidence": {
+      "file": "154214"
+    },
+    "date": null
+  },
+  {
+    "account": 6,
+    "kind": "card_statement_closing_not_month_end",
+    "balance": "150.00",
+    "context_month": "2026-02",
+    "evidence": {
+      "file": "103144"
+    },
+    "date": null
+  },
+  {
+    "account": 6,
+    "kind": "card_statement_closing_not_month_end",
+    "balance": "24.85",
+    "context_month": "2026-03",
+    "evidence": {
+      "file": "103207"
+    },
+    "date": null
+  },
+  {
+    "account": 6,
+    "kind": "card_statement_closing_not_month_end",
+    "balance": "0.00",
+    "context_month": "2026-04",
+    "evidence": {
+      "file": "103214"
+    },
+    "date": null
+  },
+  {
+    "account": 6,
+    "kind": "card_statement_closing_not_month_end",
+    "balance": "0.00",
+    "context_month": "2026-06",
+    "evidence": {
+      "file": "103221"
+    },
+    "date": null
+  },
+  {
+    "account": 7,
+    "kind": "card_statement_closing_not_month_end",
+    "balance": "25.00",
+    "context_month": "2026-10",
+    "evidence": {
+      "file": "103229"
+    },
+    "date": null
+  },
+  {
+    "account": 7,
+    "kind": "card_statement_closing_not_month_end",
+    "balance": "0.00",
+    "context_month": "2026-11",
+    "evidence": {
+      "file": "103235"
+    },
+    "date": null
+  }
+]

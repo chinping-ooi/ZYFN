@@ -1,0 +1,39 @@
+Summary charts update — edited/created files
+Root: C:/Users/TMS-ChinOoiX5/Documents/Github/ZYFN/
+
+AGENTS.md
+components/cash_flow_summary.tsx
+components/transaction_summary_view.tsx
+components/tng_combined_summary_view.tsx
+components/mbb_2_gold_combined_summary_view.tsx
+components/data_table/display.ts
+components/fixed_deposit_page_view.tsx
+components/fixed_deposit_summary.tsx
+lib/dashboard/calculate_month.ts
+lib/dashboard/fd_balance_for_month.ts
+lib/dashboard/__tests__/spending_breakdown.test.ts
+lib/transactions/account_summary.ts
+lib/transactions/summary_labels.ts
+lib/transactions/__tests__/summary_consistency.test.ts
+lib/credit_cards/mbb_2_gold_breakdown.ts
+lib/credit_cards/mbb_2_gold_combined.ts
+lib/credit_cards/__tests__/mbb_2_gold_breakdown.test.ts
+lib/supabase/transaction_rows.ts
+lib/supabase/__tests__/new_schema_loaders.test.ts
+lib/fixed_deposits/load.ts
+lib/fixed_deposits/load_activity.ts
+lib/fixed_deposits/summary.ts
+lib/fixed_deposits/types.ts
+lib/fixed_deposits/__tests__/activity_summary.test.ts
+
+Generated verification artifacts (private, ignored):
+private/staging/summary_vitest.log
+private/staging/summary_build.log
+private/staging/summary_lint.log
+private/staging/summary_lint_changed.log
+private/staging/summary_charts_changed_files.txt
+
+Verification: 77 test files / 260 tests passed; production build passed;
+full repository ESLint passed; git diff --check passed (line-ending warnings only).
+
+No database writes or source financial file edits performed by this update.

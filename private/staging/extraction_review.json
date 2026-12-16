@@ -1,0 +1,62 @@
+{
+  "issues": [
+    {
+      "kind": "bank_footer_gross_vs_net",
+      "month": "2026-07",
+      "in_difference": "250.5400",
+      "out_difference": "250.5400",
+      "explanation": "Screenshot footer nets the 250.54 payment/reversal pair; ledger rows preserve both."
+    }
+  ],
+  "pdfReport": [
+    {
+      "file": "hlb-saving.pdf",
+      "pages": 7,
+      "parser": "hlb_savings",
+      "rows": 70,
+      "derived_rows": 0,
+      "warning": null
+    },
+    {
+      "file": "mbb-saving.pdf",
+      "pages": 4,
+      "parser": "mbb_savings",
+      "rows": 11,
+      "derived_rows": 0,
+      "warning": null
+    },
+    {
+      "file": "mbb-cc.pdf",
+      "pages": 4,
+      "parser": "mbb_card",
+      "rows": 18,
+      "derived_rows": 0,
+      "warning": null
+    },
+    {
+      "file": "pbe-saving.pdf",
+      "pages": 2,
+      "parser": "pbe_savings",
+      "rows": 7,
+      "derived_rows": 0,
+      "warning": null
+    },
+    {
+      "file": "pbe-cc.pdf",
+      "pages": 4,
+      "parser": "pbe_card",
+      "rows": 3,
+      "derived_rows": 0,
+      "warning": null
+    },
+    {
+      "file": "tng-decrypt.pdf",
+      "pages": 6,
+      "parser": "tng_wallet",
+      "rows": 60,
+      "derived_rows": 11,
+      "warning": null
+    }
+  ],
+  "pbe_exact_overlap": 187
+}

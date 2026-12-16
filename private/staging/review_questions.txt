@@ -1,0 +1,103 @@
+ZYFN supplied-history review / 待确认事项
+This report and SQL are local preparation only; no Supabase writes have been performed.
+Screenshots are authoritative. Old transaction CSV supplies hints only.
+
+AVAILABLE SOURCE COVERAGE (dates with supplied transaction rows, not proof of full periods)
+PBE: 294 rows; 2025-11-02 to 2026-11-04
+HLB: 182 rows; 2026-09-01 to 2026-11-20
+MBB: 88 rows; 2025-11-02 to 2026-10-31
+TNG eWallet: 1199 rows; 2025-11-01 to 2026-11-15
+TNG GO+: 408 rows; 2025-11-01 to 2026-11-15
+PBE Visa: 21 rows; 2026-02-16 to 2026-05-31
+PBE Mastercard: 4 rows; 2026-10-14 to 2026-11-01
+MBB Visa: 50 rows; 2026-02-11 to 2026-11-01
+MBB Amex: 120 rows; 2025-11-02 to 2026-11-04
+
+CONFIRMED USER DECISIONS
+PBE May Paid Card 400 / TNG Reload 750 / Spend 707.39 are monthly summaries: retain, mark pending breakdown, exclude from pairing.
+Annual fees/service tax use purchase; finance charges use interest.
+PBE Visa last4 is 4104; MBB Visa last4 is 1697; screenshots override old CSV.
+PBE 1 Jul 2026 receipt 64 is user-confirmed additional salary. The two 20 transactions remain unclassified/unpaired by user request.
+HLB 7 Nov FD funding remains unanswered; keep the source unknown. GO+ counterpart rows stay missing, not generated, per user.
+MBB FD IDs 18/20 are redeemed; source update dates are not actual withdrawal dates.
+data.txt is user-confirmed original TNG input and included. It ends Aug 2026, leaving Sep/Oct absent.
+1% MBB Amex/TNG reload differences are user-confirmed fees. Fee structure is deferred; these matches are not forced equal.
+
+UNRESOLVED PURPOSES (SQL stores NULL type, without guessing)
+2026-07-20 | account 1 | out 20.0000 | OOI CHIN PING            RM20 | suggested transfer
+2026-08-26 | account 1 | in 20.0000 | OOI CHIN PING            Test | suggested transfer
+
+FD LINKS NEEDING REVIEW
+FD 5: HLB, 2000.0000, placed 2026-11-07; source funding candidates: missing. Need original funding transaction.
+FD 6: MBB, 1000.0000, placed 2025-11-03; source funding candidates: PBE. Same-day same-amount transactions cannot be assigned to individual receipts safely.
+FD 8: MBB, 2000.0000, placed 2025-12-22; source funding candidates: PBE. Same-day same-amount transactions cannot be assigned to individual receipts safely.
+FD 9: MBB, 2000.0000, placed 2025-12-22; source funding candidates: PBE. Same-day same-amount transactions cannot be assigned to individual receipts safely.
+FD 18: MBB, 2000.0000, placed 2026-07-04; source funding candidates: PBE. Same-day same-amount transactions cannot be assigned to individual receipts safely.
+FD 19: MBB, 2000.0000, placed 2026-07-04; source funding candidates: PBE. Same-day same-amount transactions cannot be assigned to individual receipts safely.
+FD 21: PBE, 1000.0000, placed 2025-11-03; source funding candidates: PBE. Same-day same-amount transactions cannot be assigned to individual receipts safely.
+
+TRANSFERS
+138 high-confidence unique same-day source matches; other 70 candidate pairs need review.
+Ambiguous: 2026-09-21 | HLB -> PBE | 50.0000
+Ambiguous: 2026-09-22 | HLB -> PBE | 50.0000
+Ambiguous: 2025-11-02 | PBE -> TNG eWallet | 100.0000
+Ambiguous: 2025-11-02 | PBE -> TNG eWallet | 100.0000
+Ambiguous: 2025-11-07 | PBE -> TNG eWallet | 100.0000
+Ambiguous: 2025-11-07 | PBE -> TNG eWallet | 100.0000
+Ambiguous: 2025-11-07 | PBE -> TNG eWallet | 100.0000
+Ambiguous: 2025-11-07 | PBE -> TNG eWallet | 100.0000
+Ambiguous: 2025-11-07 | PBE -> TNG eWallet | 100.0000
+Ambiguous: 2025-11-07 | PBE -> TNG eWallet | 100.0000
+Ambiguous: 2025-11-10 | PBE -> TNG eWallet | 100.0000
+Ambiguous: 2025-11-10 | PBE -> TNG eWallet | 100.0000
+Ambiguous: 2025-11-13 | PBE -> TNG eWallet | 100.0000
+Ambiguous: 2025-11-13 | PBE -> TNG eWallet | 100.0000
+Ambiguous: 2025-11-18 | PBE -> TNG eWallet | 100.0000
+Ambiguous: 2025-11-18 | PBE -> TNG eWallet | 100.0000
+Ambiguous: 2025-11-22 | PBE -> TNG eWallet | 100.0000
+Ambiguous: 2025-11-22 | PBE -> TNG eWallet | 100.0000
+Ambiguous: 2025-11-25 | PBE -> TNG eWallet | 100.0000
+Ambiguous: 2026-02-07 | PBE -> TNG eWallet | 100.0000
+Ambiguous: 2026-02-07 | PBE -> TNG eWallet | 100.0000
+Ambiguous: 2026-02-12 | PBE -> TNG eWallet | 100.0000
+Ambiguous: 2026-02-12 | PBE -> TNG eWallet | 100.0000
+Ambiguous: 2026-02-12 | PBE -> TNG eWallet | 100.0000
+Ambiguous: 2026-02-17 | PBE -> TNG eWallet | 100.0000
+Ambiguous: 2026-02-17 | PBE -> TNG eWallet | 100.0000
+Ambiguous: 2026-02-17 | PBE -> TNG eWallet | 100.0000
+Ambiguous: 2026-02-17 | PBE -> TNG eWallet | 100.0000
+Ambiguous: 2026-03-16 | PBE -> TNG eWallet | 100.0000
+Ambiguous: 2026-03-16 | PBE -> TNG eWallet | 100.0000
+Ambiguous: 2026-03-16 | PBE -> TNG eWallet | 100.0000
+Ambiguous: 2026-03-17 | PBE -> TNG eWallet | 100.0000
+Ambiguous: 2026-03-17 | PBE -> TNG eWallet | 100.0000
+Ambiguous: 2026-03-21 | PBE -> TNG eWallet | 100.0000
+Ambiguous: 2026-03-28 | PBE -> TNG eWallet | 100.0000
+Ambiguous: 2026-03-28 | PBE -> TNG eWallet | 100.0000
+Ambiguous: 2026-04-02 | PBE -> TNG eWallet | 100.0000
+Ambiguous: 2026-04-16 | PBE -> TNG eWallet | 100.0000
+Ambiguous: 2026-04-16 | PBE -> TNG eWallet | 100.0000
+Ambiguous: 2026-04-20 | PBE -> TNG eWallet | 100.0000
+Ambiguous: 2026-07-31 | PBE -> TNG eWallet | 50.0000
+Ambiguous: 2026-07-31 | PBE -> TNG eWallet | 50.0000
+13 possible gross/net reload pairs require the deferred fee structure and disambiguation.
+Missing counterpart records are not invented. External transfers may have no account in this system.
+
+SOURCE LIMITATIONS
+HLB original rows supplied only Sep-Nov 2026; earlier requested months have no authoritative transaction source here.
+TNG data.txt supplies Nov 2025-Aug 2026 and the PDF covers 1-15 Nov 2026. No source for Sep/Oct 2026 has been located. Old CSV rows are not imported as facts.
+467 in-scope GO+ debit rows are parser-derived from wallet reloads, not printed as separate GO+ rows. They are excluded by user decision; mark missing counterpart.
+PBE May dates mix month-end summaries and daily entries. Preserve printed/source balances; don't recalculate them after date sorting.
+MBB July footer nets a 250.54 payment/reversal pair, while the ledger shows both: preserve both and do not add a balancing entry.
+PBE supplementary sheet says Balance in column E, but it contains continuation text/reference values. It is not a balance column.
+PBE supplementary sheet row 180 has a corrupt amount character; the main PBE sheet already contains the corresponding transaction.
+Two supplementary PBE rows still have ambiguous matches; main-sheet transactions are retained once.
+Three TNG payments have no readable merchant name in the supplied PDF; detail explicitly leaves the merchant unnamed.
+MBB card statement transaction dates/posted dates are preserved separately. Card statement closing balances are not month-end balances.
+Only 12 MBB monthly closings are final; remaining 38 bank/TNG checkpoints stay provisional. Card month-end balances still need verification.
+
+SQL PACKAGE
+private/sql/zyfn_seed_available_history.sql contains 2366 available transactions, monthly checkpoints, transfers and 14 matched FD placement links.
+Run it only after reviewing this coverage and the linked JSON files. It is not a full Nov 2025-Nov 2026 migration.
+It skips identical reruns and stops on conflicting transaction/monthly data. It never overwrites existing records.
+SQL has not been executed on PostgreSQL in this session.

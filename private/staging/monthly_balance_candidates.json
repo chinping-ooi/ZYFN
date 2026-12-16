@@ -1,0 +1,488 @@
+[
+  {
+    "sub_account_id": 2,
+    "month": "2026-09-01",
+    "balance_date": "2026-09-30",
+    "balance": "3670.7000",
+    "status": "provisional",
+    "basis": "last supplied transaction, not proof of calendar month-end",
+    "observed_date": "2026-09-30"
+  },
+  {
+    "sub_account_id": 2,
+    "month": "2026-10-01",
+    "balance_date": "2026-10-31",
+    "balance": "3697.6700",
+    "status": "provisional",
+    "basis": "last supplied transaction, not proof of calendar month-end",
+    "observed_date": "2026-10-31"
+  },
+  {
+    "sub_account_id": 2,
+    "month": "2026-11-01",
+    "balance_date": "2026-11-30",
+    "balance": "546.3400",
+    "status": "provisional",
+    "basis": "last supplied transaction, not proof of calendar month-end",
+    "observed_date": "2026-11-20"
+  },
+  {
+    "sub_account_id": 1,
+    "month": "2025-11-01",
+    "balance_date": "2025-11-30",
+    "balance": "3076.2100",
+    "status": "provisional",
+    "basis": "last supplied transaction, not proof of calendar month-end",
+    "observed_date": "2025-11-30"
+  },
+  {
+    "sub_account_id": 1,
+    "month": "2025-12-01",
+    "balance_date": "2025-12-31",
+    "balance": "894.1100",
+    "status": "provisional",
+    "basis": "last supplied transaction, not proof of calendar month-end",
+    "observed_date": "2025-12-30"
+  },
+  {
+    "sub_account_id": 1,
+    "month": "2026-01-01",
+    "balance_date": "2026-01-31",
+    "balance": "867.4200",
+    "status": "provisional",
+    "basis": "last supplied transaction, not proof of calendar month-end",
+    "observed_date": "2026-01-30"
+  },
+  {
+    "sub_account_id": 1,
+    "month": "2026-02-01",
+    "balance_date": "2026-02-28",
+    "balance": "3413.0400",
+    "status": "provisional",
+    "basis": "last supplied transaction, not proof of calendar month-end",
+    "observed_date": "2026-02-26"
+  },
+  {
+    "sub_account_id": 1,
+    "month": "2026-03-01",
+    "balance_date": "2026-03-31",
+    "balance": "494.9200",
+    "status": "provisional",
+    "basis": "last supplied transaction, not proof of calendar month-end",
+    "observed_date": "2026-03-28"
+  },
+  {
+    "sub_account_id": 1,
+    "month": "2026-04-01",
+    "balance_date": "2026-04-30",
+    "balance": "2338.7700",
+    "status": "provisional",
+    "basis": "last supplied transaction, not proof of calendar month-end",
+    "observed_date": "2026-04-26"
+  },
+  {
+    "sub_account_id": 1,
+    "month": "2026-05-01",
+    "balance_date": "2026-05-31",
+    "balance": "934.5300",
+    "status": "provisional",
+    "basis": "last supplied transaction, not proof of calendar month-end",
+    "observed_date": "2026-05-31"
+  },
+  {
+    "sub_account_id": 1,
+    "month": "2026-06-01",
+    "balance_date": "2026-06-30",
+    "balance": "581.4800",
+    "status": "provisional",
+    "basis": "last supplied transaction, not proof of calendar month-end",
+    "observed_date": "2026-06-30"
+  },
+  {
+    "sub_account_id": 1,
+    "month": "2026-07-01",
+    "balance_date": "2026-07-31",
+    "balance": "287.5300",
+    "status": "provisional",
+    "basis": "last supplied transaction, not proof of calendar month-end",
+    "observed_date": "2026-07-31"
+  },
+  {
+    "sub_account_id": 1,
+    "month": "2026-08-01",
+    "balance_date": "2026-08-31",
+    "balance": "44.9900",
+    "status": "provisional",
+    "basis": "last supplied transaction, not proof of calendar month-end",
+    "observed_date": "2026-08-26"
+  },
+  {
+    "sub_account_id": 1,
+    "month": "2026-09-01",
+    "balance_date": "2026-09-30",
+    "balance": "36.9900",
+    "status": "provisional",
+    "basis": "last supplied transaction, not proof of calendar month-end",
+    "observed_date": "2026-09-26"
+  },
+  {
+    "sub_account_id": 1,
+    "month": "2026-10-01",
+    "balance_date": "2026-10-31",
+    "balance": "22.9900",
+    "status": "provisional",
+    "basis": "last supplied transaction, not proof of calendar month-end",
+    "observed_date": "2026-10-23"
+  },
+  {
+    "sub_account_id": 1,
+    "month": "2026-11-01",
+    "balance_date": "2026-11-30",
+    "balance": "12.0000",
+    "status": "provisional",
+    "basis": "PBE PDF closing balance dated 20 Nov 2026",
+    "observed_date": "2026-11-20"
+  },
+  {
+    "sub_account_id": 3,
+    "month": "2025-11-01",
+    "balance_date": "2025-11-30",
+    "balance": "2298.08",
+    "status": "final",
+    "basis": "screenshot calendar-month closing",
+    "observed_date": "2025-11-30"
+  },
+  {
+    "sub_account_id": 3,
+    "month": "2025-12-01",
+    "balance_date": "2025-12-31",
+    "balance": "49.18",
+    "status": "final",
+    "basis": "screenshot calendar-month closing",
+    "observed_date": "2025-12-31"
+  },
+  {
+    "sub_account_id": 3,
+    "month": "2026-01-01",
+    "balance_date": "2026-01-31",
+    "balance": "3.60",
+    "status": "final",
+    "basis": "screenshot calendar-month closing",
+    "observed_date": "2026-01-31"
+  },
+  {
+    "sub_account_id": 3,
+    "month": "2026-02-01",
+    "balance_date": "2026-02-28",
+    "balance": "945.69",
+    "status": "final",
+    "basis": "screenshot calendar-month closing",
+    "observed_date": "2026-02-28"
+  },
+  {
+    "sub_account_id": 3,
+    "month": "2026-03-01",
+    "balance_date": "2026-03-31",
+    "balance": "435.59",
+    "status": "final",
+    "basis": "screenshot calendar-month closing",
+    "observed_date": "2026-03-31"
+  },
+  {
+    "sub_account_id": 3,
+    "month": "2026-04-01",
+    "balance_date": "2026-04-30",
+    "balance": "235.60",
+    "status": "final",
+    "basis": "screenshot calendar-month closing",
+    "observed_date": "2026-04-30"
+  },
+  {
+    "sub_account_id": 3,
+    "month": "2026-05-01",
+    "balance_date": "2026-05-31",
+    "balance": "42.81",
+    "status": "final",
+    "basis": "screenshot calendar-month closing",
+    "observed_date": "2026-05-31"
+  },
+  {
+    "sub_account_id": 3,
+    "month": "2026-06-01",
+    "balance_date": "2026-06-30",
+    "balance": "4107.93",
+    "status": "final",
+    "basis": "screenshot calendar-month closing",
+    "observed_date": "2026-06-30"
+  },
+  {
+    "sub_account_id": 3,
+    "month": "2026-07-01",
+    "balance_date": "2026-07-31",
+    "balance": "605.02",
+    "status": "final",
+    "basis": "screenshot calendar-month closing",
+    "observed_date": "2026-07-31"
+  },
+  {
+    "sub_account_id": 3,
+    "month": "2026-08-01",
+    "balance_date": "2026-08-31",
+    "balance": "25.60",
+    "status": "final",
+    "basis": "screenshot calendar-month closing",
+    "observed_date": "2026-08-31"
+  },
+  {
+    "sub_account_id": 3,
+    "month": "2026-09-01",
+    "balance_date": "2026-09-30",
+    "balance": "2930.22",
+    "status": "final",
+    "basis": "screenshot calendar-month closing",
+    "observed_date": "2026-09-30"
+  },
+  {
+    "sub_account_id": 3,
+    "month": "2026-10-01",
+    "balance_date": "2026-10-31",
+    "balance": "48.88",
+    "status": "final",
+    "basis": "screenshot calendar-month closing",
+    "observed_date": "2026-10-31"
+  },
+  {
+    "sub_account_id": 4,
+    "month": "2025-11-01",
+    "balance_date": "2025-11-30",
+    "balance": "0.0000",
+    "status": "provisional",
+    "basis": "last supplied balance in data.txt; completeness not assumed",
+    "observed_date": "2025-11-30"
+  },
+  {
+    "sub_account_id": 4,
+    "month": "2025-12-01",
+    "balance_date": "2025-12-31",
+    "balance": "0.0000",
+    "status": "provisional",
+    "basis": "last supplied balance in data.txt; completeness not assumed",
+    "observed_date": "2025-12-31"
+  },
+  {
+    "sub_account_id": 4,
+    "month": "2026-01-01",
+    "balance_date": "2026-01-31",
+    "balance": "0.2000",
+    "status": "provisional",
+    "basis": "last supplied balance in data.txt; completeness not assumed",
+    "observed_date": "2026-01-31"
+  },
+  {
+    "sub_account_id": 4,
+    "month": "2026-02-01",
+    "balance_date": "2026-02-28",
+    "balance": "8.0000",
+    "status": "provisional",
+    "basis": "last supplied balance in data.txt; completeness not assumed",
+    "observed_date": "2026-02-28"
+  },
+  {
+    "sub_account_id": 4,
+    "month": "2026-03-01",
+    "balance_date": "2026-03-31",
+    "balance": "0.0000",
+    "status": "provisional",
+    "basis": "last supplied balance in data.txt; completeness not assumed",
+    "observed_date": "2026-03-31"
+  },
+  {
+    "sub_account_id": 4,
+    "month": "2026-04-01",
+    "balance_date": "2026-04-30",
+    "balance": "3.2000",
+    "status": "provisional",
+    "basis": "last supplied balance in data.txt; completeness not assumed",
+    "observed_date": "2026-04-30"
+  },
+  {
+    "sub_account_id": 4,
+    "month": "2026-05-01",
+    "balance_date": "2026-05-31",
+    "balance": "0.0000",
+    "status": "provisional",
+    "basis": "last supplied balance in data.txt; completeness not assumed",
+    "observed_date": "2026-05-31"
+  },
+  {
+    "sub_account_id": 4,
+    "month": "2026-06-01",
+    "balance_date": "2026-06-30",
+    "balance": "0.0000",
+    "status": "provisional",
+    "basis": "last supplied balance in data.txt; completeness not assumed",
+    "observed_date": "2026-06-30"
+  },
+  {
+    "sub_account_id": 4,
+    "month": "2026-07-01",
+    "balance_date": "2026-07-31",
+    "balance": "0.0000",
+    "status": "provisional",
+    "basis": "last supplied balance in data.txt; completeness not assumed",
+    "observed_date": "2026-07-29"
+  },
+  {
+    "sub_account_id": 4,
+    "month": "2026-08-01",
+    "balance_date": "2026-08-31",
+    "balance": "0.0000",
+    "status": "provisional",
+    "basis": "last supplied balance in data.txt; completeness not assumed",
+    "observed_date": "2026-08-30"
+  },
+  {
+    "sub_account_id": 4,
+    "month": "2026-09-01",
+    "balance_date": "2026-09-30",
+    "balance": "0.0000",
+    "status": "provisional",
+    "basis": "last supplied balance in data.txt; completeness not assumed",
+    "observed_date": "2026-09-30"
+  },
+  {
+    "sub_account_id": 4,
+    "month": "2026-10-01",
+    "balance_date": "2026-10-31",
+    "balance": "7.2000",
+    "status": "provisional",
+    "basis": "last supplied balance in data.txt; completeness not assumed",
+    "observed_date": "2026-10-30"
+  },
+  {
+    "sub_account_id": 4,
+    "month": "2026-11-01",
+    "balance_date": "2026-11-30",
+    "balance": "3.4000",
+    "status": "provisional",
+    "basis": "last supplied balance in data.txt; completeness not assumed",
+    "observed_date": "2026-11-22"
+  },
+  {
+    "sub_account_id": 5,
+    "month": "2025-11-01",
+    "balance_date": "2025-11-30",
+    "balance": "285.6500",
+    "status": "provisional",
+    "basis": "last supplied balance in data.txt; completeness not assumed",
+    "observed_date": "2025-11-30"
+  },
+  {
+    "sub_account_id": 5,
+    "month": "2025-12-01",
+    "balance_date": "2025-12-31",
+    "balance": "30.1400",
+    "status": "provisional",
+    "basis": "last supplied balance in data.txt; completeness not assumed",
+    "observed_date": "2025-12-31"
+  },
+  {
+    "sub_account_id": 5,
+    "month": "2026-01-01",
+    "balance_date": "2026-01-31",
+    "balance": "106.7500",
+    "status": "provisional",
+    "basis": "last supplied balance in data.txt; completeness not assumed",
+    "observed_date": "2026-01-31"
+  },
+  {
+    "sub_account_id": 5,
+    "month": "2026-02-01",
+    "balance_date": "2026-02-28",
+    "balance": "237.9000",
+    "status": "provisional",
+    "basis": "last supplied balance in data.txt; completeness not assumed",
+    "observed_date": "2026-02-28"
+  },
+  {
+    "sub_account_id": 5,
+    "month": "2026-03-01",
+    "balance_date": "2026-03-31",
+    "balance": "107.6300",
+    "status": "provisional",
+    "basis": "last supplied balance in data.txt; completeness not assumed",
+    "observed_date": "2026-03-31"
+  },
+  {
+    "sub_account_id": 5,
+    "month": "2026-04-01",
+    "balance_date": "2026-04-30",
+    "balance": "33.4600",
+    "status": "provisional",
+    "basis": "last supplied balance in data.txt; completeness not assumed",
+    "observed_date": "2026-04-30"
+  },
+  {
+    "sub_account_id": 5,
+    "month": "2026-05-01",
+    "balance_date": "2026-05-31",
+    "balance": "42.7900",
+    "status": "provisional",
+    "basis": "last supplied balance in data.txt; completeness not assumed",
+    "observed_date": "2026-05-31"
+  },
+  {
+    "sub_account_id": 5,
+    "month": "2026-06-01",
+    "balance_date": "2026-06-30",
+    "balance": "84.3900",
+    "status": "provisional",
+    "basis": "last supplied balance in data.txt; completeness not assumed",
+    "observed_date": "2026-06-30"
+  },
+  {
+    "sub_account_id": 5,
+    "month": "2026-07-01",
+    "balance_date": "2026-07-31",
+    "balance": "13.5100",
+    "status": "provisional",
+    "basis": "last supplied balance in data.txt; completeness not assumed",
+    "observed_date": "2026-07-31"
+  },
+  {
+    "sub_account_id": 5,
+    "month": "2026-08-01",
+    "balance_date": "2026-08-31",
+    "balance": "7.9700",
+    "status": "provisional",
+    "basis": "last supplied balance in data.txt; completeness not assumed",
+    "observed_date": "2026-08-31"
+  },
+  {
+    "sub_account_id": 5,
+    "month": "2026-09-01",
+    "balance_date": "2026-09-30",
+    "balance": "24.2600",
+    "status": "provisional",
+    "basis": "last supplied balance in data.txt; completeness not assumed",
+    "observed_date": "2026-09-30"
+  },
+  {
+    "sub_account_id": 5,
+    "month": "2026-10-01",
+    "balance_date": "2026-10-31",
+    "balance": "15.1500",
+    "status": "provisional",
+    "basis": "last supplied balance in data.txt; completeness not assumed",
+    "observed_date": "2026-10-31"
+  },
+  {
+    "sub_account_id": 5,
+    "month": "2026-11-01",
+    "balance_date": "2026-11-30",
+    "balance": "21.0600",
+    "status": "provisional",
+    "basis": "last supplied balance in data.txt; completeness not assumed",
+    "observed_date": "2026-11-23"
+  }
+]

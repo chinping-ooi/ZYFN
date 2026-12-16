@@ -1,0 +1,44 @@
+
+> zyfn@0.1.0 build
+> next build
+
+▲ Next.js 16.4.6 (Turbopack)
+- Environments: .env
+✓ Running next.config.ts took 132ms
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 6.3s
+  Running TypeScript ...
+  Finished TypeScript in 16.3s ...
+  Collecting page data using 11 workers ...
+  Generating static pages using 11 workers (0/41) ...
+  Generating static pages using 11 workers (10/41) 
+  Generating static pages using 11 workers (20/41) 
+  Generating static pages using 11 workers (30/41) 
+✓ Generating static pages using 11 workers (41/41) in 1903ms
+  Finalizing page optimization ...
+
+Route (app)
+┌ ƒ /
+├ ƒ /_not-found
+├ ƒ /api/import/confirm
+├ ƒ /api/import/dedupe
+├ ƒ /credit-cards/[account]
+├ ƒ /credit-cards/[account]/statement
+├ ƒ /credit-cards/[account]/summary
+├ ƒ /credit-cards/mbb-2-gold
+├ ƒ /credit-cards/mbb-2-gold/[card]
+├ ƒ /credit-cards/mbb-2-gold/[card]/statement
+├ ƒ /credit-cards/mbb-2-gold/[card]/summary
+├ ƒ /credit-cards/mbb-2-gold/statement
+├ ƒ /credit-cards/mbb-2-gold/summary
+├ ƒ /fixed-deposits
+├ ƒ /fixed-deposits/[bank]
+├ ƒ /import
+├ ƒ /transactions/[account]
+├ ƒ /transactions/[account]/statement
+└ ƒ /transactions/[account]/summary
+
+
+ƒ  (Dynamic)  server-rendered on demand
+

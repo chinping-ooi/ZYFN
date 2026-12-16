@@ -1,0 +1,16 @@
+Dashboard selected-month amounts / 本轮修改清单
+AGENTS.md
+app/page.tsx
+components/dashboard_view.tsx
+components/dashboard_account_balances_card.tsx
+lib/dashboard/dashboard_balances.ts
+lib/dashboard/metrics.ts
+lib/dashboard/fd_balance_for_month.ts (new)
+lib/dashboard/__tests__/selected_month_balances.test.ts (new)
+lib/fixed_deposits/types.ts
+lib/fixed_deposits/load.ts
+lib/supabase/types.ts
+lib/supabase/load_account_transactions.ts
+private/staging/dashboard_month_changed_files.txt (new)
+
+No database writes, source amount changes or environment edits.
