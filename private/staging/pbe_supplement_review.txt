@@ -1,0 +1,7 @@
+PBE 6-11: 187 matched overlaps already represented once in main-sheet transactions.
+186 rows have nonempty continuation detail, now included in description in the PBE-only SQL.
+May 2026 has no detailed breakdown. Three monthly aggregates retained.
+Two July 4 RM2000 rows have indistinguishable main-sheet candidates. Both financial rows are retained once; these reference assignments remain unresolved:
+2026-07-04 | out | RM 2000.0000 | DR-ECP | 2607042156120740 | MAYBANK BERHAD | 11111111129315400000 | main rows 179, 181
+2026-07-04 | out | RM 2000.0000 | DR-ECP | 2607042154220010 | MAYBANK BERHAD | 11111111129315400000 | main rows 179, 181
+Supplement row 180 has a corrupt amount; corresponding primary-sheet transaction remains included.

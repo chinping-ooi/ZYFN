@@ -1,0 +1,248 @@
+TRANSFER REVIEW - supplied records only
+
+REVIEW | 2026-09-21 | HLB -> PBE | 50.0000 | named account / date evidence
+REVIEW | 2026-09-22 | HLB -> PBE | 50.0000 | named account / date evidence
+REVIEW | 2026-10-04 | HLB -> MBB | 2000.0000 | named account / date evidence
+REVIEW | 2026-10-26 | HLB -> MBB | 100.0000 | named account / date evidence
+CONFIRMED | 2026-11-01 | HLB -> PBE | 88.9100 | named account / date evidence
+CONFIRMED | 2026-11-03 | HLB -> PBE | 2000.0000 | named account / date evidence
+REVIEW | 2026-11-07 | HLB -> TNG eWallet | 50.0000 | named account / date evidence
+REVIEW | 2026-11-14 | HLB -> TNG eWallet | 100.0000 | named account / date evidence
+REVIEW | 2025-11-02 | PBE -> TNG eWallet | 100.0000 | named account / date evidence
+REVIEW | 2025-11-02 | PBE -> TNG eWallet | 100.0000 | named account / date evidence
+CONFIRMED | 2025-11-02 | PBE -> MBB | 500.0000 | named account / date evidence
+REVIEW | 2025-11-07 | PBE -> TNG eWallet | 100.0000 | named account / date evidence
+REVIEW | 2025-11-07 | PBE -> TNG eWallet | 100.0000 | named account / date evidence
+REVIEW | 2025-11-07 | PBE -> TNG eWallet | 100.0000 | named account / date evidence
+REVIEW | 2025-11-07 | PBE -> TNG eWallet | 100.0000 | named account / date evidence
+REVIEW | 2025-11-07 | PBE -> TNG eWallet | 100.0000 | named account / date evidence
+REVIEW | 2025-11-07 | PBE -> TNG eWallet | 100.0000 | named account / date evidence
+REVIEW | 2025-11-10 | PBE -> TNG eWallet | 100.0000 | named account / date evidence
+REVIEW | 2025-11-10 | PBE -> TNG eWallet | 100.0000 | named account / date evidence
+REVIEW | 2025-11-13 | PBE -> TNG eWallet | 100.0000 | named account / date evidence
+REVIEW | 2025-11-13 | PBE -> TNG eWallet | 100.0000 | named account / date evidence
+REVIEW | 2025-11-18 | PBE -> TNG eWallet | 100.0000 | named account / date evidence
+REVIEW | 2025-11-18 | PBE -> TNG eWallet | 100.0000 | named account / date evidence
+REVIEW | 2025-11-22 | PBE -> TNG eWallet | 100.0000 | named account / date evidence
+REVIEW | 2025-11-22 | PBE -> TNG eWallet | 100.0000 | named account / date evidence
+CONFIRMED | 2025-11-22 | PBE -> MBB | 2000.0000 | named account / date evidence
+REVIEW | 2025-11-25 | PBE -> TNG eWallet | 100.0000 | named account / date evidence
+REVIEW | 2025-11-29 | PBE -> TNG eWallet | 200.0000 | named account / date evidence
+REVIEW | 2025-12-02 | PBE -> TNG eWallet | 100.0000 | named account / date evidence
+CONFIRMED | 2025-12-22 | PBE -> MBB | 3000.0000 | named account / date evidence
+REVIEW | 2025-12-30 | PBE -> TNG eWallet | 100.0000 | named account / date evidence
+CONFIRMED | 2026-01-06 | PBE -> TNG eWallet | 200.0000 | named account / date evidence
+CONFIRMED | 2026-01-06 | PBE -> MBB | 600.0000 | named account / date evidence
+REVIEW | 2026-01-07 | PBE -> TNG eWallet | 200.0000 | named account / date evidence
+REVIEW | 2026-01-19 | PBE -> TNG eWallet | 200.0000 | named account / date evidence
+REVIEW | 2026-01-28 | PBE -> TNG eWallet | 200.0000 | named account / date evidence
+REVIEW | 2026-02-07 | PBE -> TNG eWallet | 100.0000 | named account / date evidence
+REVIEW | 2026-02-07 | PBE -> TNG eWallet | 100.0000 | named account / date evidence
+REVIEW | 2026-02-12 | PBE -> TNG eWallet | 100.0000 | named account / date evidence
+REVIEW | 2026-02-12 | PBE -> TNG eWallet | 100.0000 | named account / date evidence
+REVIEW | 2026-02-12 | PBE -> TNG eWallet | 100.0000 | named account / date evidence
+REVIEW | 2026-02-17 | PBE -> TNG eWallet | 100.0000 | named account / date evidence
+REVIEW | 2026-02-17 | PBE -> TNG eWallet | 100.0000 | named account / date evidence
+REVIEW | 2026-02-17 | PBE -> TNG eWallet | 100.0000 | named account / date evidence
+REVIEW | 2026-02-17 | PBE -> TNG eWallet | 100.0000 | named account / date evidence
+CONFIRMED | 2026-02-24 | PBE -> TNG eWallet | 10.0000 | named account / date evidence
+REVIEW | 2026-02-26 | PBE -> TNG eWallet | 3000.0000 | named account / date evidence
+CONFIRMED | 2026-03-01 | PBE -> MBB | 1000.0000 | named account / date evidence
+REVIEW | 2026-03-05 | PBE -> TNG eWallet | 500.0000 | named account / date evidence
+REVIEW | 2026-03-07 | PBE -> PBE Visa | 192.8600 | named account / date evidence
+CONFIRMED | 2026-03-15 | PBE -> TNG eWallet | 100.0000 | named account / date evidence
+REVIEW | 2026-03-16 | PBE -> TNG eWallet | 100.0000 | named account / date evidence
+REVIEW | 2026-03-16 | PBE -> TNG eWallet | 100.0000 | named account / date evidence
+REVIEW | 2026-03-16 | PBE -> TNG eWallet | 100.0000 | named account / date evidence
+REVIEW | 2026-03-17 | PBE -> TNG eWallet | 100.0000 | named account / date evidence
+REVIEW | 2026-03-17 | PBE -> TNG eWallet | 100.0000 | named account / date evidence
+REVIEW | 2026-03-21 | PBE -> TNG eWallet | 100.0000 | named account / date evidence
+REVIEW | 2026-03-27 | PBE -> PBE Visa | 24.8500 | named account / date evidence
+REVIEW | 2026-03-28 | PBE -> TNG eWallet | 100.0000 | named account / date evidence
+REVIEW | 2026-03-28 | PBE -> TNG eWallet | 100.0000 | named account / date evidence
+REVIEW | 2026-04-02 | PBE -> TNG eWallet | 100.0000 | named account / date evidence
+REVIEW | 2026-04-10 | PBE -> TNG eWallet | 100.0000 | named account / date evidence
+REVIEW | 2026-04-16 | PBE -> TNG eWallet | 100.0000 | named account / date evidence
+REVIEW | 2026-04-16 | PBE -> TNG eWallet | 100.0000 | named account / date evidence
+REVIEW | 2026-04-20 | PBE -> TNG eWallet | 100.0000 | named account / date evidence
+REVIEW | 2026-04-26 | PBE -> TNG eWallet | 100.0000 | named account / date evidence
+REVIEW | 2026-06-03 | PBE -> TNG eWallet | 50.0000 | named account / date evidence
+REVIEW | 2026-06-12 | PBE -> MBB | 500.0000 | named account / date evidence
+REVIEW | 2026-06-16 | PBE -> TNG eWallet | 100.0000 | named account / date evidence
+REVIEW | 2026-06-29 | PBE -> TNG eWallet | 100.0000 | named account / date evidence
+REVIEW | 2026-07-08 | PBE -> TNG eWallet | 100.0000 | named account / date evidence
+REVIEW | 2026-07-15 | PBE -> TNG eWallet | 100.0000 | named account / date evidence
+REVIEW | 2026-07-17 | PBE -> TNG eWallet | 50.0000 | named account / date evidence
+REVIEW | 2026-07-23 | PBE -> TNG eWallet | 50.0000 | named account / date evidence
+REVIEW | 2026-07-31 | PBE -> TNG eWallet | 50.0000 | named account / date evidence
+REVIEW | 2026-07-31 | PBE -> TNG eWallet | 50.0000 | named account / date evidence
+CONFIRMED | 2026-08-03 | PBE -> TNG eWallet | 50.0000 | named account / date evidence
+REVIEW | 2026-08-14 | PBE -> TNG eWallet | 50.0000 | named account / date evidence
+CONFIRMED | 2026-11-01 | PBE -> PBE Mastercard | 91.9000 | named account / date evidence
+CONFIRMED | 2025-11-02 | MBB -> MBB Amex | 541.8200 | named account / date evidence
+CONFIRMED | 2025-12-12 | MBB -> MBB Amex | 722.3100 | named account / date evidence
+CONFIRMED | 2025-12-22 | MBB -> MBB Amex | 223.6500 | named account / date evidence
+CONFIRMED | 2025-12-22 | MBB -> PBE | 3000.0000 | named account / date evidence
+CONFIRMED | 2025-12-23 | MBB -> PBE | 1000.0000 | named account / date evidence
+CONFIRMED | 2025-12-29 | MBB -> MBB Amex | 202.0000 | named account / date evidence
+CONFIRMED | 2026-01-04 | MBB -> MBB Amex | 19.1200 | named account / date evidence
+CONFIRMED | 2026-01-06 | MBB -> MBB Amex | 626.4600 | named account / date evidence
+CONFIRMED | 2026-02-05 | MBB -> MBB Amex | 83.6600 | named account / date evidence
+CONFIRMED | 2026-02-24 | MBB -> PBE | 2000.0000 | named account / date evidence
+CONFIRMED | 2026-03-01 | MBB -> MBB Amex | 6.5300 | named account / date evidence
+CONFIRMED | 2026-03-01 | MBB -> MBB Visa | 1883.4200 | named account / date evidence
+CONFIRMED | 2026-03-26 | MBB -> PBE | 3000.0000 | named account / date evidence
+CONFIRMED | 2026-03-27 | MBB -> MBB Amex | 129.1000 | named account / date evidence
+CONFIRMED | 2026-03-27 | MBB -> MBB Visa | 25.0000 | named account / date evidence
+CONFIRMED | 2026-03-27 | MBB -> PBE | 1500.0000 | named account / date evidence
+CONFIRMED | 2026-04-03 | MBB -> PBE | 200.0000 | named account / date evidence
+CONFIRMED | 2026-05-03 | MBB -> MBB Visa | 16.0000 | named account / date evidence
+CONFIRMED | 2026-05-03 | MBB -> MBB Amex | 281.3500 | named account / date evidence
+CONFIRMED | 2026-05-29 | MBB -> MBB Amex | 295.4500 | named account / date evidence
+REVIEW | 2026-06-03 | MBB -> PBE | 2000.0000 | named account / date evidence
+CONFIRMED | 2026-06-12 | MBB -> MBB Visa | 486.3300 | named account / date evidence
+REVIEW | 2026-07-04 | MBB -> PBE | 3000.0000 | named account / date evidence
+CONFIRMED | 2026-07-04 | MBB -> MBB Visa | 217.7500 | named account / date evidence
+CONFIRMED | 2026-07-04 | MBB -> MBB Amex | 41.4000 | named account / date evidence
+CONFIRMED | 2026-07-13 | MBB -> MBB Visa | 195.7900 | named account / date evidence
+CONFIRMED | 2026-07-13 | MBB -> MBB Amex | 48.0000 | named account / date evidence
+CONFIRMED | 2026-08-06 | MBB -> MBB Amex | 130.0900 | named account / date evidence
+CONFIRMED | 2026-08-06 | MBB -> MBB Visa | 76.7000 | named account / date evidence
+CONFIRMED | 2026-08-22 | MBB -> MBB Visa | 257.1900 | named account / date evidence
+CONFIRMED | 2026-08-22 | MBB -> MBB Amex | 115.4500 | named account / date evidence
+CONFIRMED | 2026-09-26 | MBB -> MBB Visa | 339.8300 | named account / date evidence
+CONFIRMED | 2026-09-26 | MBB -> MBB Amex | 309.2500 | named account / date evidence
+CONFIRMED | 2026-10-03 | MBB -> MBB Visa | 10.7000 | named account / date evidence
+CONFIRMED | 2026-10-03 | MBB -> MBB Amex | 92.1000 | named account / date evidence
+CONFIRMED | 2026-10-26 | MBB -> MBB Amex | 180.4300 | named account / date evidence
+CONFIRMED | 2026-10-26 | MBB -> MBB Visa | 248.1400 | named account / date evidence
+CONFIRMED | 2025-11-04 | TNG eWallet -> TNG GO+ | 13.6500 | shared original reference
+CONFIRMED | 2025-11-07 | TNG eWallet -> TNG GO+ | 41.1400 | shared original reference
+CONFIRMED | 2025-11-07 | TNG eWallet -> TNG GO+ | 10.9000 | shared original reference
+CONFIRMED | 2025-11-08 | TNG eWallet -> TNG GO+ | 100.0000 | shared original reference
+CONFIRMED | 2025-11-11 | TNG eWallet -> TNG GO+ | 100.0000 | shared original reference
+CONFIRMED | 2025-11-13 | TNG eWallet -> TNG GO+ | 12.5000 | shared original reference
+CONFIRMED | 2025-11-16 | TNG eWallet -> TNG GO+ | 100.0000 | shared original reference
+CONFIRMED | 2025-11-20 | TNG eWallet -> TNG GO+ | 100.3000 | shared original reference
+CONFIRMED | 2025-11-20 | TNG eWallet -> TNG GO+ | 20.0000 | shared original reference
+REVIEW | 2025-11-21 | TNG GO+ -> TNG eWallet | 11.0000 | named account / date evidence
+CONFIRMED | 2025-11-23 | TNG eWallet -> TNG GO+ | 100.0000 | shared original reference
+CONFIRMED | 2025-11-27 | TNG eWallet -> TNG GO+ | 10.9000 | shared original reference
+CONFIRMED | 2025-11-27 | TNG eWallet -> TNG GO+ | 2200.0000 | shared original reference
+CONFIRMED | 2025-11-28 | TNG eWallet -> PBE | 10.0000 | named account / date evidence
+CONFIRMED | 2025-11-28 | TNG eWallet -> PBE | 2200.0000 | named account / date evidence
+CONFIRMED | 2025-11-30 | TNG eWallet -> TNG GO+ | 100.0000 | shared original reference
+CONFIRMED | 2025-11-30 | TNG eWallet -> TNG GO+ | 200.0000 | shared original reference
+CONFIRMED | 2025-12-12 | TNG eWallet -> TNG GO+ | 12.5000 | shared original reference
+CONFIRMED | 2025-12-14 | TNG eWallet -> TNG GO+ | 58.0000 | shared original reference
+CONFIRMED | 2025-12-20 | TNG eWallet -> TNG GO+ | 101.5000 | shared original reference
+CONFIRMED | 2025-12-21 | TNG eWallet -> TNG GO+ | 100.0000 | shared original reference
+CONFIRMED | 2025-12-22 | TNG eWallet -> TNG GO+ | 100.0000 | shared original reference
+CONFIRMED | 2025-12-23 | TNG eWallet -> TNG GO+ | 13.8500 | shared original reference
+CONFIRMED | 2025-12-24 | TNG eWallet -> TNG GO+ | 101.0000 | shared original reference
+CONFIRMED | 2025-12-28 | TNG eWallet -> TNG GO+ | 100.0000 | shared original reference
+CONFIRMED | 2025-12-31 | TNG eWallet -> TNG GO+ | 13.7000 | shared original reference
+CONFIRMED | 2026-01-04 | TNG eWallet -> TNG GO+ | 208.9000 | shared original reference
+CONFIRMED | 2026-01-06 | TNG eWallet -> TNG GO+ | 200.0000 | shared original reference
+CONFIRMED | 2026-01-11 | TNG eWallet -> TNG GO+ | 15.7000 | shared original reference
+CONFIRMED | 2026-01-13 | TNG eWallet -> TNG GO+ | 12.2000 | shared original reference
+CONFIRMED | 2026-01-13 | TNG eWallet -> TNG GO+ | 50.0000 | shared original reference
+CONFIRMED | 2026-01-16 | TNG eWallet -> TNG GO+ | 14.0000 | shared original reference
+CONFIRMED | 2026-01-17 | TNG eWallet -> TNG GO+ | 200.0000 | shared original reference
+CONFIRMED | 2026-01-19 | TNG eWallet -> TNG GO+ | 12.0000 | shared original reference
+CONFIRMED | 2026-01-26 | TNG eWallet -> TNG GO+ | 200.4000 | shared original reference
+CONFIRMED | 2026-02-01 | TNG eWallet -> TNG GO+ | 15.2000 | shared original reference
+CONFIRMED | 2026-02-05 | TNG eWallet -> TNG GO+ | 100.0000 | shared original reference
+CONFIRMED | 2026-02-10 | TNG eWallet -> TNG GO+ | 12.3000 | shared original reference
+CONFIRMED | 2026-02-10 | TNG eWallet -> TNG GO+ | 100.0000 | shared original reference
+CONFIRMED | 2026-02-15 | TNG eWallet -> TNG GO+ | 100.3000 | shared original reference
+CONFIRMED | 2026-02-15 | TNG eWallet -> TNG GO+ | 100.0000 | shared original reference
+CONFIRMED | 2026-02-15 | TNG eWallet -> TNG GO+ | 200.0000 | shared original reference
+CONFIRMED | 2026-02-16 | TNG eWallet -> TNG GO+ | 16.8000 | shared original reference
+CONFIRMED | 2026-02-24 | TNG eWallet -> TNG GO+ | 16.7000 | shared original reference
+CONFIRMED | 2026-02-24 | TNG eWallet -> TNG GO+ | 3000.0000 | shared original reference
+CONFIRMED | 2026-03-03 | TNG eWallet -> TNG GO+ | 502.0000 | shared original reference
+CONFIRMED | 2026-03-04 | TNG eWallet -> TNG GO+ | 12.5500 | shared original reference
+CONFIRMED | 2026-03-05 | TNG eWallet -> PBE | 500.0000 | named account / date evidence
+CONFIRMED | 2026-03-06 | TNG eWallet -> TNG GO+ | 22.0000 | shared original reference
+CONFIRMED | 2026-03-13 | TNG eWallet -> TNG GO+ | 100.2000 | shared original reference
+CONFIRMED | 2026-03-13 | TNG eWallet -> TNG GO+ | 19.8000 | shared original reference
+CONFIRMED | 2026-03-14 | TNG eWallet -> TNG GO+ | 100.0000 | shared original reference
+CONFIRMED | 2026-03-15 | TNG eWallet -> TNG GO+ | 100.0000 | shared original reference
+CONFIRMED | 2026-03-18 | TNG eWallet -> TNG GO+ | 12.0000 | shared original reference
+CONFIRMED | 2026-03-19 | TNG eWallet -> TNG GO+ | 100.0000 | shared original reference
+CONFIRMED | 2026-03-26 | TNG eWallet -> TNG GO+ | 108.0000 | shared original reference
+CONFIRMED | 2026-03-31 | TNG eWallet -> TNG GO+ | 100.2000 | shared original reference
+CONFIRMED | 2026-04-08 | TNG eWallet -> TNG GO+ | 101.4500 | shared original reference
+CONFIRMED | 2026-04-10 | TNG eWallet -> TNG GO+ | 11.0000 | shared original reference
+CONFIRMED | 2026-04-14 | TNG eWallet -> TNG GO+ | 100.0000 | shared original reference
+CONFIRMED | 2026-04-14 | TNG eWallet -> TNG GO+ | 11.0000 | shared original reference
+CONFIRMED | 2026-04-18 | TNG eWallet -> TNG GO+ | 104.9000 | shared original reference
+CONFIRMED | 2026-04-18 | TNG eWallet -> TNG GO+ | 70.0000 | shared original reference
+CONFIRMED | 2026-04-24 | TNG eWallet -> TNG GO+ | 100.0000 | shared original reference
+CONFIRMED | 2026-05-04 | TNG eWallet -> TNG GO+ | 100.9000 | shared original reference
+CONFIRMED | 2026-05-05 | TNG eWallet -> TNG GO+ | 19.0000 | shared original reference
+CONFIRMED | 2026-05-08 | TNG eWallet -> TNG GO+ | 102.8000 | shared original reference
+CONFIRMED | 2026-05-08 | TNG eWallet -> TNG GO+ | 200.0000 | shared original reference
+CONFIRMED | 2026-05-09 | TNG eWallet -> TNG GO+ | 200.0000 | shared original reference
+CONFIRMED | 2026-05-17 | TNG eWallet -> TNG GO+ | 50.0000 | shared original reference
+CONFIRMED | 2026-05-22 | TNG eWallet -> TNG GO+ | 50.0000 | shared original reference
+CONFIRMED | 2026-05-29 | TNG eWallet -> TNG GO+ | 50.0000 | shared original reference
+CONFIRMED | 2026-06-01 | TNG eWallet -> TNG GO+ | 50.0000 | shared original reference
+CONFIRMED | 2026-06-14 | TNG eWallet -> TNG GO+ | 100.0000 | shared original reference
+CONFIRMED | 2026-06-17 | TNG eWallet -> TNG GO+ | 17.5000 | shared original reference
+CONFIRMED | 2026-06-27 | TNG eWallet -> TNG GO+ | 100.0000 | shared original reference
+CONFIRMED | 2026-06-28 | TNG eWallet -> TNG GO+ | 30.0000 | shared original reference
+CONFIRMED | 2026-06-30 | TNG eWallet -> TNG GO+ | 64.0000 | shared original reference
+CONFIRMED | 2026-07-06 | TNG eWallet -> TNG GO+ | 100.0000 | shared original reference
+CONFIRMED | 2026-07-13 | TNG eWallet -> TNG GO+ | 100.0000 | shared original reference
+CONFIRMED | 2026-07-15 | TNG eWallet -> TNG GO+ | 50.0000 | shared original reference
+CONFIRMED | 2026-07-17 | TNG eWallet -> TNG GO+ | 15.9300 | shared original reference
+CONFIRMED | 2026-07-21 | TNG eWallet -> TNG GO+ | 50.0000 | shared original reference
+CONFIRMED | 2026-07-28 | TNG eWallet -> TNG GO+ | 50.0000 | shared original reference
+CONFIRMED | 2026-08-01 | TNG eWallet -> TNG GO+ | 50.0000 | shared original reference
+CONFIRMED | 2026-08-03 | TNG eWallet -> TNG GO+ | 50.0000 | shared original reference
+CONFIRMED | 2026-08-12 | TNG eWallet -> TNG GO+ | 50.0000 | shared original reference
+CONFIRMED | 2026-08-22 | TNG eWallet -> TNG GO+ | 50.0000 | shared original reference
+CONFIRMED | 2026-08-27 | TNG eWallet -> TNG GO+ | 100.0000 | shared original reference
+CONFIRMED | 2026-11-07 | TNG eWallet -> TNG GO+ | 50.9000 | named account / date evidence
+CONFIRMED | 2026-11-11 | TNG eWallet -> TNG GO+ | 14.0000 | named account / date evidence
+CONFIRMED | 2026-11-14 | TNG eWallet -> TNG GO+ | 100.0000 | named account / date evidence
+
+RELOAD FEES - user confirmed fee meaning; structure deferred
+2025-11-30 | Card 202.0000 -> TNG 200.0000 | Fee 2.0000 | Candidate, not confirmed
+2025-12-20 | Card 101.0000 -> TNG 100.0000 | Fee 1.0000 | Candidate, not confirmed
+2025-12-20 | Card 101.0000 -> TNG 100.0000 | Fee 1.0000 | Candidate, not confirmed
+2025-12-21 | Card 101.0000 -> TNG 100.0000 | Fee 1.0000 | Candidate, not confirmed
+2025-12-21 | Card 101.0000 -> TNG 100.0000 | Fee 1.0000 | Candidate, not confirmed
+2025-12-21 | Card 101.0000 -> TNG 100.0000 | Fee 1.0000 | Candidate, not confirmed
+2025-12-22 | Card 101.0000 -> TNG 100.0000 | Fee 1.0000 | Candidate, not confirmed
+2025-12-22 | Card 101.0000 -> TNG 100.0000 | Fee 1.0000 | Candidate, not confirmed
+2025-12-24 | Card 101.0000 -> TNG 100.0000 | Fee 1.0000 | Candidate, not confirmed
+2025-12-31 | Card 20.2000 -> TNG 20.0000 | Fee 0.2000 | Candidate, not confirmed
+2026-01-17 | Card 9.0900 -> TNG 9.0000 | Fee 0.0900 | Candidate, not confirmed
+2026-02-10 | Card 6.0600 -> TNG 6.0000 | Fee 0.0600 | Candidate, not confirmed
+2026-03-25 | Card 9.0900 -> TNG 9.0000 | Fee 0.0900 | Candidate, not confirmed
+
+FD PLACEMENT FUNDING
+2026-09-26 | FD 1 (HLB) | 2000.0000 | Funding: MBB | linked
+2026-10-03 | FD 2 (HLB) | 2000.0000 | Funding: MBB | linked
+2026-10-04 | FD 3 (HLB) | 2000.0000 | Funding: MBB | linked
+2026-11-03 | FD 4 (HLB) | 2000.0000 | Funding: PBE | linked
+2026-11-07 | FD 5 (HLB) | 2000.0000 | Funding: unknown | individual receipt link pending
+2025-11-03 | FD 6 (MBB) | 1000.0000 | Funding: PBE | individual receipt link pending
+2025-11-23 | FD 7 (MBB) | 2000.0000 | Funding: PBE | linked
+2025-12-22 | FD 8 (MBB) | 2000.0000 | Funding: PBE | individual receipt link pending
+2025-12-22 | FD 9 (MBB) | 2000.0000 | Funding: PBE | individual receipt link pending
+2025-12-23 | FD 10 (MBB) | 1000.0000 | Funding: PBE | linked
+2026-03-01 | FD 11 (MBB) | 2000.0000 | Funding: PBE | linked
+2026-03-26 | FD 12 (MBB) | 3000.0000 | Funding: PBE | linked
+2026-03-26 | FD 13 (MBB) | 2000.0000 | Funding: PBE | linked
+2026-03-27 | FD 14 (MBB) | 2000.0000 | Funding: PBE | linked
+2026-05-06 | FD 15 (MBB) | 2000.0000 | Funding: PBE | linked
+2026-06-03 | FD 16 (MBB) | 2000.0000 | Funding: PBE | linked
+2026-06-12 | FD 17 (MBB) | 1000.0000 | Funding: PBE | linked
+2026-07-04 | FD 18 (MBB) | 2000.0000 | Funding: PBE | individual receipt link pending
+2026-07-04 | FD 19 (MBB) | 2000.0000 | Funding: PBE | individual receipt link pending
+2026-09-02 | FD 20 (MBB) | 2500.0000 | Funding: HLB | linked
+2025-11-03 | FD 21 (PBE) | 1000.0000 | Funding: PBE | individual receipt link pending

@@ -1,0 +1,19 @@
+Monthly balance month-end normalization / 本轮修改清单
+AGENTS.md
+scripts/monthly_balance_dates.mjs (new)
+scripts/build_account_history_seeds.mjs
+scripts/reconcile_history.mjs
+scripts/build_monthly_balance_seed.mjs
+scripts/monthly_balance_seed.test.mjs
+sql/zyfn_standardize_monthly_balance_dates.sql (new)
+sql/zyfn_create_tables_and_seed.sql
+private/staging/monthly_balance_candidates.json
+private/staging/monthly_balance_review.txt
+private/sql/zyfn_insert_monthly_balances.sql
+private/sql/zyfn_insert_tng_history.sql
+private/sql/zyfn_insert_hlb_history.sql
+private/sql/zyfn_insert_mbb_history.sql
+private/sql/zyfn_insert_pbe_history.sql
+private/staging/month_end_changed_files.txt (new)
+
+No live database execution. Financial amounts/statuses and transaction dates remain unchanged.

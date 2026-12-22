@@ -1,0 +1,80 @@
+MONTHLY BALANCE REVIEW / 月度余额核对
+Account | Month | Standard month-end date | Original observation date | Balance (RM) | Status | Source basis
+PBE Savings | 2025-11 | 2025-11-30 | 2025-11-30 | 3076.2100 | provisional | last supplied transaction, not proof of calendar month-end
+PBE Savings | 2025-12 | 2025-12-31 | 2025-12-30 | 894.1100 | provisional | last supplied transaction, not proof of calendar month-end
+PBE Savings | 2026-01 | 2026-01-31 | 2026-01-30 | 867.4200 | provisional | last supplied transaction, not proof of calendar month-end
+PBE Savings | 2026-02 | 2026-02-28 | 2026-02-26 | 3413.0400 | provisional | last supplied transaction, not proof of calendar month-end
+PBE Savings | 2026-03 | 2026-03-31 | 2026-03-28 | 494.9200 | provisional | last supplied transaction, not proof of calendar month-end
+PBE Savings | 2026-04 | 2026-04-30 | 2026-04-26 | 2338.7700 | provisional | last supplied transaction, not proof of calendar month-end
+PBE Savings | 2026-05 | 2026-05-31 | 2026-05-31 | 934.5300 | provisional | last supplied transaction, not proof of calendar month-end
+PBE Savings | 2026-06 | 2026-06-30 | 2026-06-30 | 581.4800 | provisional | last supplied transaction, not proof of calendar month-end
+PBE Savings | 2026-07 | 2026-07-31 | 2026-07-31 | 287.5300 | provisional | last supplied transaction, not proof of calendar month-end
+PBE Savings | 2026-08 | 2026-08-31 | 2026-08-26 | 44.9900 | provisional | last supplied transaction, not proof of calendar month-end
+PBE Savings | 2026-09 | 2026-09-30 | 2026-09-26 | 36.9900 | provisional | last supplied transaction, not proof of calendar month-end
+PBE Savings | 2026-10 | 2026-10-31 | 2026-10-23 | 22.9900 | provisional | last supplied transaction, not proof of calendar month-end
+PBE Savings | 2026-11 | 2026-11-30 | 2026-11-20 | 12.0000 | provisional | PBE PDF closing balance dated 20 Nov 2026
+HLB Savings | 2026-09 | 2026-09-30 | 2026-09-30 | 3670.7000 | provisional | last supplied transaction, not proof of calendar month-end
+HLB Savings | 2026-10 | 2026-10-31 | 2026-10-31 | 3697.6700 | provisional | last supplied transaction, not proof of calendar month-end
+HLB Savings | 2026-11 | 2026-11-30 | 2026-11-20 | 546.3400 | provisional | last supplied transaction, not proof of calendar month-end
+MBB Savings | 2025-11 | 2025-11-30 | 2025-11-30 | 2298.0800 | final | screenshot calendar-month closing
+MBB Savings | 2025-12 | 2025-12-31 | 2025-12-31 | 49.1800 | final | screenshot calendar-month closing
+MBB Savings | 2026-01 | 2026-01-31 | 2026-01-31 | 3.6000 | final | screenshot calendar-month closing
+MBB Savings | 2026-02 | 2026-02-28 | 2026-02-28 | 945.6900 | final | screenshot calendar-month closing
+MBB Savings | 2026-03 | 2026-03-31 | 2026-03-31 | 435.5900 | final | screenshot calendar-month closing
+MBB Savings | 2026-04 | 2026-04-30 | 2026-04-30 | 235.6000 | final | screenshot calendar-month closing
+MBB Savings | 2026-05 | 2026-05-31 | 2026-05-31 | 42.8100 | final | screenshot calendar-month closing
+MBB Savings | 2026-06 | 2026-06-30 | 2026-06-30 | 4107.9300 | final | screenshot calendar-month closing
+MBB Savings | 2026-07 | 2026-07-31 | 2026-07-31 | 605.0200 | final | screenshot calendar-month closing
+MBB Savings | 2026-08 | 2026-08-31 | 2026-08-31 | 25.6000 | final | screenshot calendar-month closing
+MBB Savings | 2026-09 | 2026-09-30 | 2026-09-30 | 2930.2200 | final | screenshot calendar-month closing
+MBB Savings | 2026-10 | 2026-10-31 | 2026-10-31 | 48.8800 | final | screenshot calendar-month closing
+TNG eWallet | 2025-04 | 2025-04-30 | 2025-04-30 | 0.0000 | provisional | last original data.txt balance; month-end completeness not verified
+TNG eWallet | 2025-05 | 2025-05-31 | 2025-05-31 | 0.0000 | provisional | last original data.txt balance; month-end completeness not verified
+TNG eWallet | 2025-06 | 2025-06-30 | 2025-06-30 | 0.0000 | provisional | last original data.txt balance; month-end completeness not verified
+TNG eWallet | 2025-07 | 2025-07-31 | 2025-07-31 | 0.0000 | provisional | last original data.txt balance; month-end completeness not verified
+TNG eWallet | 2025-08 | 2025-08-31 | 2025-08-29 | 0.0000 | provisional | last original data.txt balance; month-end completeness not verified
+TNG eWallet | 2025-09 | 2025-09-30 | 2025-09-30 | 0.0000 | provisional | last original data.txt balance; month-end completeness not verified
+TNG eWallet | 2025-10 | 2025-10-31 | 2025-10-31 | 0.0000 | provisional | last original data.txt balance; month-end completeness not verified
+TNG eWallet | 2025-11 | 2025-11-30 | 2025-11-30 | 0.0000 | provisional | last supplied balance in data.txt; completeness not assumed
+TNG eWallet | 2025-12 | 2025-12-31 | 2025-12-31 | 0.0000 | provisional | last supplied balance in data.txt; completeness not assumed
+TNG eWallet | 2026-01 | 2026-01-31 | 2026-01-31 | 0.2000 | provisional | last supplied balance in data.txt; completeness not assumed
+TNG eWallet | 2026-02 | 2026-02-28 | 2026-02-28 | 8.0000 | provisional | last supplied balance in data.txt; completeness not assumed
+TNG eWallet | 2026-03 | 2026-03-31 | 2026-03-31 | 0.0000 | provisional | last supplied balance in data.txt; completeness not assumed
+TNG eWallet | 2026-04 | 2026-04-30 | 2026-04-30 | 3.2000 | provisional | last supplied balance in data.txt; completeness not assumed
+TNG eWallet | 2026-05 | 2026-05-31 | 2026-05-31 | 0.0000 | provisional | last supplied balance in data.txt; completeness not assumed
+TNG eWallet | 2026-06 | 2026-06-30 | 2026-06-30 | 0.0000 | provisional | last supplied balance in data.txt; completeness not assumed
+TNG eWallet | 2026-07 | 2026-07-31 | 2026-07-29 | 0.0000 | provisional | last supplied balance in data.txt; completeness not assumed
+TNG eWallet | 2026-08 | 2026-08-31 | 2026-08-30 | 0.0000 | provisional | last supplied balance in data.txt; completeness not assumed
+TNG eWallet | 2026-09 | 2026-09-30 | 2026-09-30 | 0.0000 | provisional | last supplied balance in data.txt; completeness not assumed
+TNG eWallet | 2026-10 | 2026-10-31 | 2026-10-30 | 7.2000 | provisional | last supplied balance in data.txt; completeness not assumed
+TNG eWallet | 2026-11 | 2026-11-30 | 2026-11-22 | 3.4000 | provisional | last supplied balance in data.txt; completeness not assumed
+TNG GO+ | 2025-04 | 2025-04-30 | 2025-04-30 | 80.2000 | provisional | last original data.txt balance; month-end completeness not verified
+TNG GO+ | 2025-05 | 2025-05-31 | 2025-05-31 | 91.2000 | provisional | last original data.txt balance; month-end completeness not verified
+TNG GO+ | 2025-06 | 2025-06-30 | 2025-06-30 | 81.1500 | provisional | last original data.txt balance; month-end completeness not verified
+TNG GO+ | 2025-07 | 2025-07-31 | 2025-07-31 | 114.8900 | provisional | last original data.txt balance; month-end completeness not verified
+TNG GO+ | 2025-08 | 2025-08-31 | 2025-08-31 | 40.0500 | provisional | last original data.txt balance; month-end completeness not verified
+TNG GO+ | 2025-09 | 2025-09-30 | 2025-09-30 | 70.5900 | provisional | last original data.txt balance; month-end completeness not verified
+TNG GO+ | 2025-10 | 2025-10-31 | 2025-10-31 | 120.2800 | provisional | last original data.txt balance; month-end completeness not verified
+TNG GO+ | 2025-11 | 2025-11-30 | 2025-11-30 | 285.6500 | provisional | last supplied balance in data.txt; completeness not assumed
+TNG GO+ | 2025-12 | 2025-12-31 | 2025-12-31 | 30.1400 | provisional | last supplied balance in data.txt; completeness not assumed
+TNG GO+ | 2026-01 | 2026-01-31 | 2026-01-31 | 106.7500 | provisional | last supplied balance in data.txt; completeness not assumed
+TNG GO+ | 2026-02 | 2026-02-28 | 2026-02-28 | 237.9000 | provisional | last supplied balance in data.txt; completeness not assumed
+TNG GO+ | 2026-03 | 2026-03-31 | 2026-03-31 | 107.6300 | provisional | last supplied balance in data.txt; completeness not assumed
+TNG GO+ | 2026-04 | 2026-04-30 | 2026-04-30 | 33.4600 | provisional | last supplied balance in data.txt; completeness not assumed
+TNG GO+ | 2026-05 | 2026-05-31 | 2026-05-31 | 42.7900 | provisional | last supplied balance in data.txt; completeness not assumed
+TNG GO+ | 2026-06 | 2026-06-30 | 2026-06-30 | 84.3900 | provisional | last supplied balance in data.txt; completeness not assumed
+TNG GO+ | 2026-07 | 2026-07-31 | 2026-07-31 | 13.5100 | provisional | last supplied balance in data.txt; completeness not assumed
+TNG GO+ | 2026-08 | 2026-08-31 | 2026-08-31 | 7.9700 | provisional | last supplied balance in data.txt; completeness not assumed
+TNG GO+ | 2026-09 | 2026-09-30 | 2026-09-30 | 24.2600 | provisional | last supplied balance in data.txt; completeness not assumed
+TNG GO+ | 2026-10 | 2026-10-31 | 2026-10-31 | 15.1500 | provisional | last supplied balance in data.txt; completeness not assumed
+TNG GO+ | 2026-11 | 2026-11-30 | 2026-11-23 | 21.0600 | provisional | last supplied balance in data.txt; completeness not assumed
+
+KNOWN GAPS / 已知缺口
+PBE, HLB: Excel formula balances are provisional. Verify against original monthly statements before marking final.
+PBE May 2026: transaction details missing; the retained monthly summaries do not certify the closing balance.
+HLB before Sep 2026: supplied original records do not establish monthly balances.
+TNG includes Sep/Oct from the latest user-confirmed Downloads/data.txt; original balances are preserved.
+TNG GO+: use actual printed balances, never calculate missing debit counterparts.
+All credit cards: statement-cycle closing is not automatically a calendar-month closing. No verified calendar-month balances supplied in staging.
+November 2026: partial; all available checkpoints remain provisional.
+No live database writes or execution validation performed by this script.

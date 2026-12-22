@@ -1,0 +1,376 @@
+[
+  {
+    "fd_id": 1,
+    "bank": "HLB",
+    "principal": "2000.0000",
+    "start_date": "2026-09-26",
+    "placement": "53b71214344bbb20ff31fe54370dad2c6ed1933db86c6df4d7e14fee52fc159b",
+    "placement_candidates": [
+      "53b71214344bbb20ff31fe54370dad2c6ed1933db86c6df4d7e14fee52fc159b"
+    ],
+    "funding_accounts": [
+      "MBB"
+    ],
+    "status": "source_match",
+    "interest": [],
+    "redemptions": []
+  },
+  {
+    "fd_id": 2,
+    "bank": "HLB",
+    "principal": "2000.0000",
+    "start_date": "2026-10-03",
+    "placement": "c10de94c9e73b4e8ac4e60fc573b2e3a6a8826c5b400ec296b68f21b669bdbcf",
+    "placement_candidates": [
+      "c10de94c9e73b4e8ac4e60fc573b2e3a6a8826c5b400ec296b68f21b669bdbcf"
+    ],
+    "funding_accounts": [
+      "MBB"
+    ],
+    "status": "source_match",
+    "interest": [],
+    "redemptions": []
+  },
+  {
+    "fd_id": 3,
+    "bank": "HLB",
+    "principal": "2000.0000",
+    "start_date": "2026-10-04",
+    "placement": "9e2bcdeaa6659200f1fa4beba6bb9e24a69291a7499b919076d111237b6b4d5b",
+    "placement_candidates": [
+      "9e2bcdeaa6659200f1fa4beba6bb9e24a69291a7499b919076d111237b6b4d5b"
+    ],
+    "funding_accounts": [
+      "MBB"
+    ],
+    "status": "source_match",
+    "interest": [],
+    "redemptions": []
+  },
+  {
+    "fd_id": 4,
+    "bank": "HLB",
+    "principal": "2000.0000",
+    "start_date": "2026-11-03",
+    "placement": "553f2ad93dc0e64121eadb13471f785d1605eb473adc211633db5c8069efa856",
+    "placement_candidates": [
+      "553f2ad93dc0e64121eadb13471f785d1605eb473adc211633db5c8069efa856"
+    ],
+    "funding_accounts": [
+      "PBE"
+    ],
+    "status": "source_match",
+    "interest": [],
+    "redemptions": []
+  },
+  {
+    "fd_id": 5,
+    "bank": "HLB",
+    "principal": "2000.0000",
+    "start_date": "2026-11-07",
+    "placement": null,
+    "placement_candidates": [],
+    "funding_accounts": [],
+    "status": "needs_review",
+    "interest": [],
+    "redemptions": []
+  },
+  {
+    "fd_id": 6,
+    "bank": "MBB",
+    "principal": "1000.0000",
+    "start_date": "2025-11-03",
+    "placement": null,
+    "placement_candidates": [
+      "81358784f8a4b50aa963cb9eb81515b9ea821eaa51bf92d957f31653d6702850",
+      "0fcd817094c9f7630a5a40ffb1cdde5a9e2924ee1f154b99918c1ae23d5359f7"
+    ],
+    "funding_accounts": [
+      "PBE"
+    ],
+    "status": "needs_review",
+    "interest": [
+      "8e6eeb913fe3d7420fe2cd375e2f80fb0503bc8951abc7314d21f64e48b9ac82"
+    ],
+    "redemptions": [
+      "f3387a96666ea2482787625bf5f88a9eefea52fb0d45177c32610fa3eb04af40"
+    ]
+  },
+  {
+    "fd_id": 7,
+    "bank": "MBB",
+    "principal": "2000.0000",
+    "start_date": "2025-11-23",
+    "placement": "d9acee85b1c14eb8bea11a6157ad3bbe71e53afb9a84fd554e135a7361a862fe",
+    "placement_candidates": [
+      "d9acee85b1c14eb8bea11a6157ad3bbe71e53afb9a84fd554e135a7361a862fe"
+    ],
+    "funding_accounts": [
+      "PBE"
+    ],
+    "status": "source_match",
+    "interest": [
+      "893a19a8a6fc25c549e560916db9e22682225c0a2c4ee4b6d7af4bbc2c768d9e"
+    ],
+    "redemptions": [
+      "2418719624577ac6a5f3bf7ad2236f5706eff752f834e6a009471e6258e72f95"
+    ]
+  },
+  {
+    "fd_id": 8,
+    "bank": "MBB",
+    "principal": "2000.0000",
+    "start_date": "2025-12-22",
+    "placement": null,
+    "placement_candidates": [
+      "453f61b47bca18f68e8f31d0a1cf7bf2b1452d5fa65ed4a8ed8acffa6faeb7aa",
+      "7b5a34fdbb9b9bec67de6d1c2ad86e064aa241c0cd318c030245fba671fa764a"
+    ],
+    "funding_accounts": [
+      "PBE"
+    ],
+    "status": "needs_review",
+    "interest": [
+      "ce4e743f3f4194d3876a89834302c9fa4c8786cb14d52a19160590381d05cfc8"
+    ],
+    "redemptions": [
+      "473973a1a395c6975ed68426ba7d6b31d9e737e3fee14287c1567f929b5080c4"
+    ]
+  },
+  {
+    "fd_id": 9,
+    "bank": "MBB",
+    "principal": "2000.0000",
+    "start_date": "2025-12-22",
+    "placement": null,
+    "placement_candidates": [
+      "453f61b47bca18f68e8f31d0a1cf7bf2b1452d5fa65ed4a8ed8acffa6faeb7aa",
+      "7b5a34fdbb9b9bec67de6d1c2ad86e064aa241c0cd318c030245fba671fa764a"
+    ],
+    "funding_accounts": [
+      "PBE"
+    ],
+    "status": "needs_review",
+    "interest": [
+      "678b21bb91876cfcb9ebc561bcde622f637c27817062a941b5674001ea96c4bc"
+    ],
+    "redemptions": [
+      "93bea38ad7cf7ec14dde5a6b36b19fd2bd988607c8356406db40ad1c7cb6fe2d"
+    ]
+  },
+  {
+    "fd_id": 10,
+    "bank": "MBB",
+    "principal": "1000.0000",
+    "start_date": "2025-12-23",
+    "placement": "f7c68bf59dbc9d80303e6f99dc293aa49194508f0b9d45be7a64bf15783300d4",
+    "placement_candidates": [
+      "f7c68bf59dbc9d80303e6f99dc293aa49194508f0b9d45be7a64bf15783300d4"
+    ],
+    "funding_accounts": [
+      "PBE"
+    ],
+    "status": "source_match",
+    "interest": [
+      "d5f1138bb39390687ed6817014aeb2af7e43b0a8a3041dfbe221c9a10df8dcae"
+    ],
+    "redemptions": [
+      "e59db07909a3ff4124d7a3531d53dfd08687fd220dca3302713e3a72f2d6b837"
+    ]
+  },
+  {
+    "fd_id": 11,
+    "bank": "MBB",
+    "principal": "2000.0000",
+    "start_date": "2026-03-01",
+    "placement": "8ce14a785cb79c62644079abdbc67c5a4ae3ef36f4774f93ab147cbf9768dd08",
+    "placement_candidates": [
+      "8ce14a785cb79c62644079abdbc67c5a4ae3ef36f4774f93ab147cbf9768dd08"
+    ],
+    "funding_accounts": [
+      "PBE"
+    ],
+    "status": "source_match",
+    "interest": [
+      "e16c6792608d710b70376d48112f407d98ce3ed8802d083c2d8ec4228fb55711"
+    ],
+    "redemptions": [
+      "9efe62c4500997cbd1e04fd95451f19e78468acb5d70e05a19321fd31b12dd7c"
+    ]
+  },
+  {
+    "fd_id": 12,
+    "bank": "MBB",
+    "principal": "3000.0000",
+    "start_date": "2026-03-26",
+    "placement": "b6f5ad647c80e362d4fd99ed0deb86cb719b4ad2fdd10779fb502166cfcbff83",
+    "placement_candidates": [
+      "b6f5ad647c80e362d4fd99ed0deb86cb719b4ad2fdd10779fb502166cfcbff83"
+    ],
+    "funding_accounts": [
+      "PBE"
+    ],
+    "status": "source_match",
+    "interest": [
+      "15dff16c2085fb7cb935f1f051e3eef1b75d3bb37510267e89445b3b85a8f803"
+    ],
+    "redemptions": [
+      "033fc4357d982647200773e0f4907442662b87ba709c52e33a1889db97f36c2a"
+    ]
+  },
+  {
+    "fd_id": 13,
+    "bank": "MBB",
+    "principal": "2000.0000",
+    "start_date": "2026-03-26",
+    "placement": "97e7204b716f33991bc5ecd7104d289f75720898c8054159fb92abaeadb7c4f2",
+    "placement_candidates": [
+      "97e7204b716f33991bc5ecd7104d289f75720898c8054159fb92abaeadb7c4f2"
+    ],
+    "funding_accounts": [
+      "PBE"
+    ],
+    "status": "source_match",
+    "interest": [
+      "c17ad6ec5af4ac0cac247983a513f317be7b3cd611553047fd0f3e41ac438dd3"
+    ],
+    "redemptions": [
+      "e298e11ed64925968298b48dcdcfac26b2f900779462d62c9174f22baf35e8f2"
+    ]
+  },
+  {
+    "fd_id": 14,
+    "bank": "MBB",
+    "principal": "2000.0000",
+    "start_date": "2026-03-27",
+    "placement": "f98d06e13c2ef3bf1231a0ec7c6d04b80a611e490e3f562c164328aeeec01ae1",
+    "placement_candidates": [
+      "f98d06e13c2ef3bf1231a0ec7c6d04b80a611e490e3f562c164328aeeec01ae1"
+    ],
+    "funding_accounts": [
+      "PBE"
+    ],
+    "status": "source_match",
+    "interest": [
+      "b9a08df09994c4c30a68be687a8efdf58ab981570f12a98003e18ad08f70d736"
+    ],
+    "redemptions": [
+      "fcb6da533579e1b133dc84be36795505b5b403c515b95d3bdb586cba89be785a"
+    ]
+  },
+  {
+    "fd_id": 15,
+    "bank": "MBB",
+    "principal": "2000.0000",
+    "start_date": "2026-05-06",
+    "placement": "2993f2a53dd61f2fbd6222c6fbb632c80e6b350f1a13f34df5cac1323c41bf2b",
+    "placement_candidates": [
+      "2993f2a53dd61f2fbd6222c6fbb632c80e6b350f1a13f34df5cac1323c41bf2b"
+    ],
+    "funding_accounts": [
+      "PBE"
+    ],
+    "status": "source_match",
+    "interest": [],
+    "redemptions": []
+  },
+  {
+    "fd_id": 16,
+    "bank": "MBB",
+    "principal": "2000.0000",
+    "start_date": "2026-06-03",
+    "placement": "557c4c1be4cf7a92e0b4de4db903bf970ab2b323eea0bbbcc815fa3e122ecd03",
+    "placement_candidates": [
+      "557c4c1be4cf7a92e0b4de4db903bf970ab2b323eea0bbbcc815fa3e122ecd03"
+    ],
+    "funding_accounts": [
+      "PBE"
+    ],
+    "status": "source_match",
+    "interest": [],
+    "redemptions": []
+  },
+  {
+    "fd_id": 17,
+    "bank": "MBB",
+    "principal": "1000.0000",
+    "start_date": "2026-06-12",
+    "placement": "f33a5cfcabcb3e75b8c360ae0e6e3b1fc9bc71d89bb51350c215e68c6a874ba8",
+    "placement_candidates": [
+      "f33a5cfcabcb3e75b8c360ae0e6e3b1fc9bc71d89bb51350c215e68c6a874ba8"
+    ],
+    "funding_accounts": [
+      "PBE"
+    ],
+    "status": "source_match",
+    "interest": [],
+    "redemptions": []
+  },
+  {
+    "fd_id": 18,
+    "bank": "MBB",
+    "principal": "2000.0000",
+    "start_date": "2026-07-04",
+    "placement": null,
+    "placement_candidates": [
+      "f899bd1a2a573ba774eb6767d8509b0fc2e6d26191a4917bc3e7f1ba03b5a0a6",
+      "d40ebe81c848210555959c8bef947672094f7bf1bb60b0c47d7a55725986db86"
+    ],
+    "funding_accounts": [
+      "PBE"
+    ],
+    "status": "needs_review",
+    "interest": [],
+    "redemptions": []
+  },
+  {
+    "fd_id": 19,
+    "bank": "MBB",
+    "principal": "2000.0000",
+    "start_date": "2026-07-04",
+    "placement": null,
+    "placement_candidates": [
+      "f899bd1a2a573ba774eb6767d8509b0fc2e6d26191a4917bc3e7f1ba03b5a0a6",
+      "d40ebe81c848210555959c8bef947672094f7bf1bb60b0c47d7a55725986db86"
+    ],
+    "funding_accounts": [
+      "PBE"
+    ],
+    "status": "needs_review",
+    "interest": [],
+    "redemptions": []
+  },
+  {
+    "fd_id": 20,
+    "bank": "MBB",
+    "principal": "2500.0000",
+    "start_date": "2026-09-02",
+    "placement": "24d509fa1587723f3ffcee82e5ff5698fd654d1e294656017c8dde1a6f9ae196",
+    "placement_candidates": [
+      "24d509fa1587723f3ffcee82e5ff5698fd654d1e294656017c8dde1a6f9ae196"
+    ],
+    "funding_accounts": [
+      "HLB"
+    ],
+    "status": "source_match",
+    "interest": [],
+    "redemptions": []
+  },
+  {
+    "fd_id": 21,
+    "bank": "PBE",
+    "principal": "1000.0000",
+    "start_date": "2025-11-03",
+    "placement": null,
+    "placement_candidates": [
+      "81358784f8a4b50aa963cb9eb81515b9ea821eaa51bf92d957f31653d6702850",
+      "0fcd817094c9f7630a5a40ffb1cdde5a9e2924ee1f154b99918c1ae23d5359f7"
+    ],
+    "funding_accounts": [
+      "PBE"
+    ],
+    "status": "needs_review",
+    "interest": [],
+    "redemptions": []
+  }
+]

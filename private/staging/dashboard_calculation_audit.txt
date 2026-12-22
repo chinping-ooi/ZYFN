@@ -1,0 +1,95 @@
+DASHBOARD CALCULATION AUDIT / 计算核对
+Original TNG: C:\Users\TMS-ChinOoiX5\Downloads\data.txt
+TNG original transaction count: 2757
+Month | External receipts RM | Spending RM | Net cash flow RM | Daily/categories agree
+2025-04 | 0.06 | 62.55 | -62.49 | YES
+2025-05 | 0.20 | 289.25 | -289.05 | YES
+2025-06 | 0.20 | 177.75 | -177.55 | YES
+2025-07 | 20.19 | 282.00 | -261.81 | YES
+2025-08 | 0.21 | 262.35 | -262.14 | YES
+2025-09 | 20.18 | 397.14 | -376.96 | YES
+2025-10 | 0.20 | 734.36 | -734.16 | YES
+2025-11 | 2323.72 | 2237.21 | 86.51 | YES
+2025-12 | 2396.26 | 996.74 | 1399.52 | YES
+2026-01 | 2346.35 | 2153.51 | 192.84 | YES
+2026-02 | 2477.37 | 3593.64 | -1116.27 | YES
+2026-03 | 2695.79 | 1604.63 | 1091.16 | YES
+2026-04 | 2705.29 | 1154.60 | 1550.69 | YES
+2026-05 | 3011.20 | 2185.11 | 826.09 | YES
+2026-06 | 2700.88 | 1881.00 | 819.88 | YES
+2026-07 | 3042.10 | 2474.84 | 567.26 | YES
+2026-08 | 6.91 | 1670.59 | -1663.68 | YES
+2026-09 | 4036.89 | 2334.05 | 1702.84 | YES
+2026-10 | 3640.73 | 2014.18 | 1626.55 | YES
+2026-11 | 1.04 | 1083.81 | -1082.77 | YES
+
+BALANCE ROLLFORWARD / 期初加净流动与原文余额核对
+account 1 | 2025-12 | MATCH | Original source balance retained; discrepancies require source review.
+account 1 | 2026-01 | MATCH | Original source balance retained; discrepancies require source review.
+account 1 | 2026-02 | MATCH | Original source balance retained; discrepancies require source review.
+account 1 | 2026-03 | MATCH | Original source balance retained; discrepancies require source review.
+account 1 | 2026-04 | MATCH | Original source balance retained; discrepancies require source review.
+account 1 | 2026-05 | MATCH | Original source balance retained; discrepancies require source review.
+account 1 | 2026-06 | MATCH | Original source balance retained; discrepancies require source review.
+account 1 | 2026-07 | MATCH | Original source balance retained; discrepancies require source review.
+account 1 | 2026-08 | MATCH | Original source balance retained; discrepancies require source review.
+account 1 | 2026-09 | MATCH | Original source balance retained; discrepancies require source review.
+account 1 | 2026-10 | MATCH | Original source balance retained; discrepancies require source review.
+account 1 | 2026-11 | MATCH | Original source balance retained; discrepancies require source review.
+account 2 | 2026-10 | MATCH | Original source balance retained; discrepancies require source review.
+account 2 | 2026-11 | MATCH | Original source balance retained; discrepancies require source review.
+account 3 | 2025-12 | MATCH | Original source balance retained; discrepancies require source review.
+account 3 | 2026-01 | MATCH | Original source balance retained; discrepancies require source review.
+account 3 | 2026-02 | MATCH | Original source balance retained; discrepancies require source review.
+account 3 | 2026-03 | MATCH | Original source balance retained; discrepancies require source review.
+account 3 | 2026-04 | MATCH | Original source balance retained; discrepancies require source review.
+account 3 | 2026-05 | MATCH | Original source balance retained; discrepancies require source review.
+account 3 | 2026-06 | MATCH | Original source balance retained; discrepancies require source review.
+account 3 | 2026-07 | MATCH | Original source balance retained; discrepancies require source review.
+account 3 | 2026-08 | MATCH | Original source balance retained; discrepancies require source review.
+account 3 | 2026-09 | MATCH | Original source balance retained; discrepancies require source review.
+account 3 | 2026-10 | MATCH | Original source balance retained; discrepancies require source review.
+account 4 | 2025-05 | MATCH | Original source balance retained; discrepancies require source review.
+account 4 | 2025-06 | MATCH | Original source balance retained; discrepancies require source review.
+account 4 | 2025-07 | REVIEW: difference 200000 in 0.0001 RM units | Original source balance retained; discrepancies require source review.
+account 4 | 2025-08 | MATCH | Original source balance retained; discrepancies require source review.
+account 4 | 2025-09 | REVIEW: difference 200000 in 0.0001 RM units | Original source balance retained; discrepancies require source review.
+account 4 | 2025-10 | MATCH | Original source balance retained; discrepancies require source review.
+account 4 | 2025-11 | MATCH | Original source balance retained; discrepancies require source review.
+account 4 | 2025-12 | MATCH | Original source balance retained; discrepancies require source review.
+account 4 | 2026-01 | REVIEW: difference -50000 in 0.0001 RM units | Original source balance retained; discrepancies require source review.
+account 4 | 2026-02 | MATCH | Original source balance retained; discrepancies require source review.
+account 4 | 2026-03 | MATCH | Original source balance retained; discrepancies require source review.
+account 4 | 2026-04 | MATCH | Original source balance retained; discrepancies require source review.
+account 4 | 2026-05 | MATCH | Original source balance retained; discrepancies require source review.
+account 4 | 2026-06 | MATCH | Original source balance retained; discrepancies require source review.
+account 4 | 2026-07 | MATCH | Original source balance retained; discrepancies require source review.
+account 4 | 2026-08 | MATCH | Original source balance retained; discrepancies require source review.
+account 4 | 2026-09 | MATCH | Original source balance retained; discrepancies require source review.
+account 4 | 2026-10 | MATCH | Original source balance retained; discrepancies require source review.
+account 4 | 2026-11 | MATCH | Original source balance retained; discrepancies require source review.
+account 5 | 2025-05 | REVIEW: difference -3892036 in 0.0001 RM units | Original GO+ balances are retained; unprinted debit counterparts can prevent a full rollforward.
+account 5 | 2025-06 | REVIEW: difference -3118479 in 0.0001 RM units | Original GO+ balances are retained; unprinted debit counterparts can prevent a full rollforward.
+account 5 | 2025-07 | REVIEW: difference -4004485 in 0.0001 RM units | Original GO+ balances are retained; unprinted debit counterparts can prevent a full rollforward.
+account 5 | 2025-08 | REVIEW: difference -4215013 in 0.0001 RM units | Original GO+ balances are retained; unprinted debit counterparts can prevent a full rollforward.
+account 5 | 2025-09 | REVIEW: difference -4764366 in 0.0001 RM units | Original GO+ balances are retained; unprinted debit counterparts can prevent a full rollforward.
+account 5 | 2025-10 | REVIEW: difference -10357848 in 0.0001 RM units | Original GO+ balances are retained; unprinted debit counterparts can prevent a full rollforward.
+account 5 | 2025-11 | REVIEW: difference -29551813 in 0.0001 RM units | Original GO+ balances are retained; unprinted debit counterparts can prevent a full rollforward.
+account 5 | 2025-12 | REVIEW: difference -8563742 in 0.0001 RM units | Original GO+ balances are retained; unprinted debit counterparts can prevent a full rollforward.
+account 5 | 2026-01 | REVIEW: difference -8368513 in 0.0001 RM units | Original GO+ balances are retained; unprinted debit counterparts can prevent a full rollforward.
+account 5 | 2026-02 | REVIEW: difference -35307032 in 0.0001 RM units | Original GO+ balances are retained; unprinted debit counterparts can prevent a full rollforward.
+account 5 | 2026-03 | REVIEW: difference -13073574 in 0.0001 RM units | Original GO+ balances are retained; unprinted debit counterparts can prevent a full rollforward.
+account 5 | 2026-04 | REVIEW: difference -5726538 in 0.0001 RM units | Original GO+ balances are retained; unprinted debit counterparts can prevent a full rollforward.
+account 5 | 2026-05 | REVIEW: difference -7635288 in 0.0001 RM units | Original GO+ balances are retained; unprinted debit counterparts can prevent a full rollforward.
+account 5 | 2026-06 | REVIEW: difference -3199793 in 0.0001 RM units | Original GO+ balances are retained; unprinted debit counterparts can prevent a full rollforward.
+account 5 | 2026-07 | REVIEW: difference -4369267 in 0.0001 RM units | Original GO+ balances are retained; unprinted debit counterparts can prevent a full rollforward.
+account 5 | 2026-08 | REVIEW: difference -3056072 in 0.0001 RM units | Original GO+ balances are retained; unprinted debit counterparts can prevent a full rollforward.
+account 5 | 2026-09 | REVIEW: difference -1216907 in 0.0001 RM units | Original GO+ balances are retained; unprinted debit counterparts can prevent a full rollforward.
+account 5 | 2026-10 | REVIEW: difference -2585592 in 0.0001 RM units | Original GO+ balances are retained; unprinted debit counterparts can prevent a full rollforward.
+account 5 | 2026-11 | REVIEW: difference -1590328 in 0.0001 RM units | Original GO+ balances are retained; unprinted debit counterparts can prevent a full rollforward.
+
+No live database changes performed. After values require applying the prepared incremental TNG SQL.
+TNG printed balances are used for assets; missing unprinted GO+ debits are never fabricated.
+FD assets remain pending until actual linked placement transactions are available.
+Embedded reload fees remain deferred under the approved fee-structure decision; no fee amount is invented from ambiguous transfer matches.
+Refund credits are external cash receipts, not salary; card payments and reloads are excluded from external cash flow.

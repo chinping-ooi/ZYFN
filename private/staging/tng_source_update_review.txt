@@ -1,0 +1,229 @@
+TNG ORIGINAL SOURCE UPDATE / 最新原文补入核对
+Unchanged existing occurrences: 2539; direction corrections: 3; additional: 215; total: 2757
+DIRECTION CORRECTION | 2025-07-25 | account 4 | 20 | in -> out | original Payment | source record 253
+DIRECTION CORRECTION | 2025-09-21 | account 4 | 20 | in -> out | original Payment | source record 429
+DIRECTION CORRECTION | 2025-11-21 | account 5 | 11 | out -> in | original GO+ Cash In | source record 1774
+Date | Account | Direction | Amount (RM) | Printed balance | Description | Detail
+2026-09-01 | GO+ | in | 0.0006 | 7.9700 | GO+ Daily Earnings | GO+ daily interest
+2026-09-02 | eWallet | in | 50.0000 | 50.0000 | DUITNOW_RECEIVEFROM | From VEFROM OOI CHIN PING
+2026-09-02 | eWallet | out | 50.0000 | 0.0000 | GO+ Cash Out | To TNG GO+
+2026-09-02 | eWallet | in | 15.0000 | 15.0000 | TNGOW3MY1 Quick Reload Payment (via GO+ Balance) | From TNG GO+
+2026-09-02 | eWallet | out | 15.0000 | 0.0000 | Transfer to Wallet | To Fund Transfer
+2026-09-02 | eWallet | in | 7.9900 | 7.9900 | TNGOW3MY1 Quick Reload Payment (via GO+ Balance) | From TNG GO+
+2026-09-02 | eWallet | out | 7.9900 | 0.0000 | TNGOW3MY1 | Payment to QSR STORES SDN BHD
+2026-09-02 | GO+ | in | 0.0006 | 7.9700 | GO+ Daily Earnings | GO+ daily interest
+2026-09-02 | GO+ | in | 50.0000 | 57.9700 | GO+ Cash In | From TNG eWallet
+2026-09-03 | GO+ | in | 0.0029 | 34.9800 | GO+ Daily Earnings | GO+ daily interest
+2026-09-04 | GO+ | in | 0.0029 | 34.9800 | GO+ Daily Earnings | GO+ daily interest
+2026-09-05 | GO+ | in | 0.0029 | 34.9900 | GO+ Daily Earnings | GO+ daily interest
+2026-09-06 | eWallet | in | 3.0000 | 3.0000 | TNGOW3MY1 Quick Reload Payment (via GO+ Balance) | From TNG GO+
+2026-09-06 | eWallet | out | 3.0000 | 0.0000 | TNGOW3MY1 | Payment to Sunway Integrated Parking Sdn Bhd
+2026-09-06 | GO+ | in | 0.0029 | 34.9900 | GO+ Daily Earnings | GO+ daily interest
+2026-09-07 | GO+ | in | 0.0026 | 31.9900 | GO+ Daily Earnings | GO+ daily interest
+2026-09-08 | GO+ | in | 0.0026 | 31.9900 | GO+ Daily Earnings | GO+ daily interest
+2026-09-09 | GO+ | in | 0.0026 | 32.0000 | GO+ Daily Earnings | GO+ daily interest
+2026-09-10 | eWallet | in | 23.9100 | 23.9100 | Refund | Refund from PINDUODUO
+2026-09-10 | eWallet | out | 23.9100 | 0.0000 | GO+ Cash Out | To TNG GO+
+2026-09-10 | GO+ | in | 0.0026 | 32.0000 | GO+ Daily Earnings | GO+ daily interest
+2026-09-10 | GO+ | in | 23.9100 | 55.9100 | GO+ Cash In | From TNG eWallet
+2026-09-11 | eWallet | in | 9.0000 | 9.0000 | TNGOW3MY1 Quick Reload Payment (via GO+ Balance) | From TNG GO+
+2026-09-11 | eWallet | out | 9.0000 | 0.0000 | Transfer to Wallet | To TAN POH TIN
+2026-09-11 | eWallet | in | 6.5000 | 6.5000 | TNGOW3MY1 Quick Reload Payment (via GO+ Balance) | From TNG GO+
+2026-09-11 | eWallet | out | 6.5000 | 0.0000 | Transfer to Wallet | To OOI CHIEW MEI
+2026-09-11 | GO+ | in | 0.0026 | 55.9100 | GO+ Daily Earnings | GO+ daily interest
+2026-09-12 | eWallet | in | 2.3000 | 2.3000 | TNGOW3MY1 Quick Reload Payment (via GO+ Balance) | From TNG GO+
+2026-09-12 | eWallet | out | 2.3000 | 0.0000 | TNGOW3MY1 | Payment to PLUS - JAWI 12/09/2026 08:29 AM RM2.30 RM0.00
+2026-09-12 | eWallet | in | 4.8000 | 4.8000 | TNGOW3MY1 Quick Reload Payment (via GO+ Balance) | From TNG GO+
+2026-09-12 | eWallet | out | 4.8000 | 0.0000 | TNGOW3MY1 | Payment to MR DIY (KK) Sdn Bhd
+2026-09-12 | GO+ | in | 0.0039 | 40.4200 | GO+ Daily Earnings | GO+ daily interest
+2026-09-13 | eWallet | in | 2.3000 | 2.3000 | TNGOW3MY1 Quick Reload Payment (via GO+ Balance) | From TNG GO+
+2026-09-13 | eWallet | out | 2.3000 | 0.0000 | TNGOW3MY1 | Payment to PLUS - JURU 13/09/2026 02:51 PM RM2.30 RM0.00
+2026-09-13 | eWallet | in | 1.7500 | 1.7500 | TNGOW3MY1 Quick Reload Payment (via GO+ Balance) | From TNG GO+
+2026-09-13 | eWallet | out | 1.7500 | 0.0000 | TNGOW3MY1 PLUS - BANDAR CASSIA ARAH BATU KAWAN | Payment to PLUS - BANDAR CASSIA ARAH BATU KAWAN
+2026-09-13 | eWallet | in | 1.7500 | 1.7500 | TNGOW3MY1 Quick Reload Payment (via GO+ Balance) | From TNG GO+
+2026-09-13 | eWallet | out | 1.7500 | 0.0000 | TNGOW3MY1 | Payment to PLUS - JURU 13/09/2026 07:51 PM RM1.75 RM0.00
+2026-09-13 | GO+ | in | 0.0028 | 33.3200 | GO+ Daily Earnings | GO+ daily interest
+2026-09-14 | GO+ | in | 0.0026 | 27.5200 | GO+ Daily Earnings | GO+ daily interest
+2026-09-15 | GO+ | in | 0.0023 | 27.5200 | GO+ Daily Earnings | GO+ daily interest
+2026-09-16 | GO+ | in | 0.0023 | 27.5300 | GO+ Daily Earnings | GO+ daily interest
+2026-09-17 | GO+ | in | 0.0023 | 27.5300 | GO+ Daily Earnings | GO+ daily interest
+2026-09-18 | GO+ | in | 0.0023 | 27.5300 | GO+ Daily Earnings | GO+ daily interest
+2026-09-19 | eWallet | in | 2.3000 | 2.3000 | TNGOW3MY1 Quick Reload Payment (via GO+ Balance) | From TNG GO+
+2026-09-19 | eWallet | out | 2.3000 | 0.0000 | TNGOW3MY1 | Payment to PLUS - JAWI 19/09/2026 08:25 AM RM2.30 RM0.00
+2026-09-19 | eWallet | in | 6.5000 | 6.5000 | TNGOW3MY1 Quick Reload Payment (via GO+ Balance) | From TNG GO+
+2026-09-19 | eWallet | out | 6.5000 | 0.0000 | TNGOW3MY1 | Payment to MR DIY (KK) Sdn Bhd
+2026-09-19 | GO+ | in | 0.0023 | 27.5300 | GO+ Daily Earnings | GO+ daily interest
+2026-09-20 | eWallet | in | 2.3000 | 2.3000 | TNGOW3MY1 Quick Reload Payment (via GO+ Balance) | From TNG GO+
+2026-09-20 | eWallet | out | 2.3000 | 0.0000 | TNGOW3MY1 | Payment to PLUS - JURU 20/09/2026 03:05 PM RM2.30 RM0.00
+2026-09-20 | GO+ | in | 0.0015 | 18.7300 | GO+ Daily Earnings | GO+ daily interest
+2026-09-21 | eWallet | in | 10.0000 | 10.0000 | TNGOW3MY1 Quick Reload Payment (via GO+ Balance) | From TNG GO+
+2026-09-21 | eWallet | out | 10.0000 | 0.0000 | TNGOW3MY1 | Payment to HEITECH PADU BERHAD
+2026-09-21 | GO+ | in | 0.0013 | 16.4400 | GO+ Daily Earnings | GO+ daily interest
+2026-09-22 | eWallet | in | 50.0000 | 50.0000 | DUITNOW_RECEIVEFROM | From VEFROM OOI CHIN PING
+2026-09-22 | eWallet | out | 50.0000 | 0.0000 | GO+ Cash Out | To TNG GO+
+2026-09-22 | GO+ | in | 0.0005 | 6.4400 | GO+ Daily Earnings | GO+ daily interest
+2026-09-22 | GO+ | in | 50.0000 | 56.4400 | GO+ Cash In | From TNG eWallet
+2026-09-23 | GO+ | in | 0.0005 | 56.4400 | GO+ Daily Earnings | GO+ daily interest
+2026-09-24 | eWallet | in | 23.7100 | 23.7100 | TNGOW3MY1 Quick Reload Payment (via GO+ Balance) | From TNG GO+
+2026-09-24 | eWallet | out | 23.7100 | 0.0000 | TNGOW3MY1 | Payment to GWP
+2026-09-24 | GO+ | in | 0.0047 | 56.4400 | GO+ Daily Earnings | GO+ daily interest
+2026-09-25 | eWallet | in | 2.3000 | 2.3000 | TNGOW3MY1 Quick Reload Payment (via GO+ Balance) | From TNG GO+
+2026-09-25 | eWallet | out | 2.3000 | 0.0000 | TNGOW3MY1 | Payment to PLUS - JAWI 25/09/2026 07:26 PM RM2.30 RM0.00
+2026-09-25 | GO+ | in | 0.0047 | 32.7400 | GO+ Daily Earnings | GO+ daily interest
+2026-09-26 | GO+ | in | 0.0027 | 30.4400 | GO+ Daily Earnings | GO+ daily interest
+2026-09-27 | eWallet | in | 2.3000 | 2.3000 | TNGOW3MY1 Quick Reload Payment (via GO+ Balance) | From TNG GO+
+2026-09-27 | eWallet | out | 2.3000 | 0.0000 | TNGOW3MY1 | Payment to PLUS - JURU 27/09/2026 12:17 PM RM2.30 RM0.00
+2026-09-27 | GO+ | in | 0.0025 | 30.4400 | GO+ Daily Earnings | GO+ daily interest
+2026-09-28 | eWallet | in | 10.9000 | 10.9000 | TNGOW3MY1 Quick Reload Payment (via GO+ Balance) | From TNG GO+
+2026-09-28 | eWallet | out | 10.9000 | 0.0000 | Transfer to Wallet | To ALISTER TEH JIN MING
+2026-09-28 | eWallet | in | 6.9900 | 6.9900 | TNGOW3MY1 Quick Reload Payment (via GO+ Balance) | From TNG GO+
+2026-09-28 | eWallet | out | 6.9900 | 0.0000 | TNGOW3MY1 | Payment to QSR STORES SDN BHD
+2026-09-28 | GO+ | in | 0.0023 | 28.1400 | GO+ Daily Earnings | GO+ daily interest
+2026-09-29 | eWallet | in | 14.0000 | 14.0000 | Receive from Wallet | From ONG CHUN ZHAO
+2026-09-29 | eWallet | out | 14.0000 | 0.0000 | GO+ Cash Out | To TNG GO+
+2026-09-29 | GO+ | in | 0.0014 | 10.2600 | GO+ Daily Earnings | GO+ daily interest
+2026-09-29 | GO+ | in | 14.0000 | 24.2600 | GO+ Cash In | From TNG eWallet
+2026-09-30 | eWallet | in | 9.9900 | 9.9900 | TNGOW3MY1 Quick Reload Payment (via GO+ Balance) | From TNG GO+
+2026-09-30 | eWallet | out | 9.9900 | 0.0000 | TNGOW3MY1 | Payment to QSR STORES SDN BHD
+2026-09-30 | GO+ | in | 0.0020 | 24.2600 | GO+ Daily Earnings | GO+ daily interest
+2026-10-01 | GO+ | in | 0.0020 | 14.2700 | GO+ Daily Earnings | GO+ daily interest
+2026-10-02 | eWallet | in | 9.0000 | 9.0000 | TNGOW3MY1 Quick Reload Payment (via GO+ Balance) | From TNG GO+
+2026-10-02 | eWallet | out | 9.0000 | 0.0000 | Transfer to Wallet | To TAN POH TIN
+2026-10-02 | eWallet | in | 50.0000 | 50.0000 | DUITNOW_RECEIVEFROM | From VEFROM OOI CHIN PING
+2026-10-02 | eWallet | out | 50.0000 | 0.0000 | GO+ Cash Out | To TNG GO+
+2026-10-02 | eWallet | in | 6.0000 | 6.0000 | TNGOW3MY1 Quick Reload Payment (via GO+ Balance) | From TNG GO+
+2026-10-02 | eWallet | out | 6.0000 | 0.0000 | TNGOW3MY1 | Payment to D SWIM ACADEMY SDN BHD
+2026-10-02 | GO+ | in | 0.0012 | 14.2700 | GO+ Daily Earnings | GO+ daily interest
+2026-10-02 | GO+ | in | 50.0000 | 55.2700 | GO+ Cash In | From TNG eWallet
+2026-10-03 | eWallet | in | 2.3000 | 2.3000 | TNGOW3MY1 Quick Reload Payment (via GO+ Balance) | From TNG GO+
+2026-10-03 | eWallet | out | 2.3000 | 0.0000 | TNGOW3MY1 | Payment to PLUS - JAWI 03/10/2026 08:17 AM RM2.30 RM0.00
+2026-10-03 | eWallet | in | 3.7500 | 3.7500 | TNGOW3MY1 Quick Reload Payment (via GO+ Balance) | From TNG GO+
+2026-10-03 | eWallet | out | 3.7500 | 0.0000 | TNGOW3MY1 | Payment to TNGOW3MY1
+2026-10-03 | GO+ | in | 0.0004 | 49.2700 | GO+ Daily Earnings | GO+ daily interest
+2026-10-04 | eWallet | in | 2.3000 | 2.3000 | TNGOW3MY1 Quick Reload Payment (via GO+ Balance) | From TNG GO+
+2026-10-04 | eWallet | out | 2.3000 | 0.0000 | TNGOW3MY1 | Payment to PLUS - JURU 04/10/2026 11:48 AM RM2.30 RM0.00
+2026-10-04 | eWallet | in | 6.3000 | 6.3000 | TNGOW3MY1 Quick Reload Payment (via GO+ Balance) | From TNG GO+
+2026-10-04 | eWallet | out | 6.3000 | 0.0000 | TNGOW3MY1 | Payment to Leomag Waffle Sdn Bhd
+2026-10-04 | eWallet | in | 4.0000 | 4.0000 | TNGOW3MY1 Quick Reload Payment (via GO+ Balance) | From TNG GO+
+2026-10-04 | eWallet | out | 4.0000 | 0.0000 | TNGOW3MY1 ZENITH OTTO ASIA TRADING SDN. BHD. | Payment to ZENITH OTTO ASIA TRADING SDN. BHD.
+2026-10-04 | GO+ | in | 0.0039 | 43.2300 | GO+ Daily Earnings | GO+ daily interest
+2026-10-05 | eWallet | in | 10.9000 | 10.9000 | TNGOW3MY1 Quick Reload Payment (via GO+ Balance) | From TNG GO+
+2026-10-05 | eWallet | out | 10.9000 | 0.0000 | Transfer to Wallet | To ALISTER TEH JIN MING
+2026-10-05 | GO+ | in | 0.0025 | 30.6300 | GO+ Daily Earnings | GO+ daily interest
+2026-10-06 | GO+ | in | 0.0016 | 19.7300 | GO+ Daily Earnings | GO+ daily interest
+2026-10-07 | eWallet | in | 6.3000 | 6.3000 | TNGOW3MY1 Quick Reload Payment (via GO+ Balance) | From TNG GO+
+2026-10-07 | eWallet | out | 6.3000 | 0.0000 | TNGOW3MY1 | Payment to Leomag Waffle Sdn Bhd
+2026-10-07 | GO+ | in | 0.0016 | 19.7300 | GO+ Daily Earnings | GO+ daily interest
+2026-10-08 | eWallet | in | 2.0000 | 2.0000 | TNGOW3MY1 Quick Reload Payment (via GO+ Balance) | From TNG GO+
+2026-10-08 | eWallet | out | 2.0000 | 0.0000 | TNGOW3MY1 | Payment to MAK YIM YOKE
+2026-10-08 | GO+ | in | 0.0011 | 13.4300 | GO+ Daily Earnings | GO+ daily interest
+2026-10-09 | GO+ | in | 0.0009 | 11.4300 | GO+ Daily Earnings | GO+ daily interest
+2026-10-10 | eWallet | in | 2.3000 | 2.3000 | TNGOW3MY1 Quick Reload Payment (via GO+ Balance) | From TNG GO+
+2026-10-10 | eWallet | out | 2.3000 | 0.0000 | TNGOW3MY1 | Payment to PLUS - JAWI 10/10/2026 08:27 AM RM2.30 RM0.00
+2026-10-10 | GO+ | in | 0.0009 | 11.4300 | GO+ Daily Earnings | GO+ daily interest
+2026-10-11 | eWallet | in | 2.3000 | 2.3000 | TNGOW3MY1 Quick Reload Payment (via GO+ Balance) | From TNG GO+
+2026-10-11 | eWallet | out | 2.3000 | 0.0000 | TNGOW3MY1 | Payment to PLUS - JURU 11/10/2026 12:03 PM RM2.30 RM0.00
+2026-10-11 | eWallet | in | 50.0000 | 50.0000 | DUITNOW_RECEIVEFROM | From VEFROM OOI CHIN PING
+2026-10-11 | eWallet | out | 50.0000 | 0.0000 | GO+ Cash Out | To TNG GO+
+2026-10-11 | eWallet | in | 45.0000 | 45.0000 | TNGOW3MY1 Quick Reload Payment (via GO+ Balance) | From TNG GO+
+2026-10-11 | eWallet | out | 45.0000 | 0.0000 | Transfer to Wallet | To Fund Transfer
+2026-10-11 | GO+ | in | 0.0007 | 9.1300 | GO+ Daily Earnings | GO+ daily interest
+2026-10-11 | GO+ | in | 50.0000 | 56.8300 | GO+ Cash In | From TNG eWallet
+2026-10-12 | GO+ | in | 0.0005 | 11.8300 | GO+ Daily Earnings | GO+ daily interest
+2026-10-13 | eWallet | in | 14.0000 | 14.0000 | Receive from Wallet | From ONG CHUN ZHAO
+2026-10-13 | eWallet | out | 14.0000 | 0.0000 | GO+ Cash Out | To TNG GO+
+2026-10-13 | eWallet | in | 1.0000 | 1.0000 | TNGOW3MY1 Quick Reload Payment (via GO+ Balance) | From TNG GO+
+2026-10-13 | eWallet | out | 1.0000 | 0.0000 | Transfer to Wallet | To Fund Transfer
+2026-10-13 | eWallet | in | 12.9900 | 12.9900 | Receive from Wallet | From KHOR YING XIN
+2026-10-13 | eWallet | out | 12.9900 | 0.0000 | GO+ Cash Out | To TNG GO+
+2026-10-13 | GO+ | in | 0.0010 | 11.8400 | GO+ Daily Earnings | GO+ daily interest
+2026-10-13 | GO+ | in | 14.0000 | 25.8400 | GO+ Cash In | From TNG eWallet
+2026-10-13 | GO+ | in | 12.9900 | 37.8300 | GO+ Cash In | From TNG eWallet
+2026-10-14 | eWallet | in | 5.0000 | 5.0000 | TNGOW3MY1 Quick Reload Payment (via GO+ Balance) | From TNG GO+
+2026-10-14 | eWallet | out | 5.0000 | 0.0000 | TNGOW3MY1 | Payment to HEITECH PADU BERHAD
+2026-10-14 | eWallet | in | 6.0000 | 6.0000 | TNGOW3MY1 Quick Reload Payment (via GO+ Balance) | From TNG GO+
+2026-10-14 | eWallet | out | 6.0000 | 0.0000 | Transfer to Wallet | To SAE LEE NAJU
+2026-10-14 | GO+ | in | 0.0021 | 37.8300 | GO+ Daily Earnings | GO+ daily interest
+2026-10-15 | eWallet | in | 6.3000 | 6.3000 | TNGOW3MY1 Quick Reload Payment (via GO+ Balance) | From TNG GO+
+2026-10-15 | eWallet | out | 6.3000 | 0.0000 | TNGOW3MY1 | Payment to Leomag Waffle Sdn Bhd
+2026-10-15 | eWallet | in | 18.9700 | 18.9700 | TNGOW3MY1 Quick Reload Payment (via GO+ Balance) | From TNG GO+
+2026-10-15 | eWallet | out | 18.9700 | 0.0000 | TNGOW3MY1 | Payment to GWP
+2026-10-15 | GO+ | in | 0.0023 | 26.8300 | GO+ Daily Earnings | GO+ daily interest
+2026-10-16 | eWallet | in | 50.0000 | 50.0000 | DUITNOW_RECEIVEFROM | From VEFROM OOI CHIN PING
+2026-10-16 | eWallet | out | 50.0000 | 0.0000 | GO+ Cash Out | To TNG GO+
+2026-10-16 | eWallet | in | 9.0000 | 9.0000 | TNGOW3MY1 Quick Reload Payment (via GO+ Balance) | From TNG GO+
+2026-10-16 | eWallet | out | 9.0000 | 0.0000 | Transfer to Wallet | To TAN POH TIN
+2026-10-16 | eWallet | in | 7.9900 | 7.9900 | TNGOW3MY1 Quick Reload Payment (via GO+ Balance) | From TNG GO+
+2026-10-16 | eWallet | out | 7.9900 | 0.0000 | TNGOW3MY1 | Payment to QSR STORES SDN BHD
+2026-10-16 | GO+ | in | 0.0017 | 1.5600 | GO+ Daily Earnings | GO+ daily interest
+2026-10-16 | GO+ | in | 50.0000 | 51.5600 | GO+ Cash In | From TNG eWallet
+2026-10-17 | eWallet | in | 2.3000 | 2.3000 | TNGOW3MY1 Quick Reload Payment (via GO+ Balance) | From TNG GO+
+2026-10-17 | eWallet | out | 2.3000 | 0.0000 | TNGOW3MY1 | Payment to PLUS - JAWI 17/10/2026 08:52 AM RM2.30 RM0.00
+2026-10-17 | GO+ | in | 0.0036 | 34.5800 | GO+ Daily Earnings | GO+ daily interest
+2026-10-18 | eWallet | in | 2.3000 | 2.3000 | TNGOW3MY1 Quick Reload Payment (via GO+ Balance) | From TNG GO+
+2026-10-18 | eWallet | out | 2.3000 | 0.0000 | TNGOW3MY1 | Payment to PLUS - JURU 18/10/2026 10:39 AM RM2.30 RM0.00
+2026-10-18 | eWallet | in | 5.7400 | 5.7400 | TNGOW3MY1 Quick Reload Payment (via GO+ Balance) | From TNG GO+
+2026-10-18 | eWallet | out | 5.7400 | 0.0000 | TNGOW3MY1 | Payment to JPP - JAMBATAN PULAU PINANG 18/10/2026 12:20 PM RM5.74 RM0.00
+2026-10-18 | GO+ | in | 0.0027 | 32.2800 | GO+ Daily Earnings | GO+ daily interest
+2026-10-19 | GO+ | in | 0.0020 | 24.2400 | GO+ Daily Earnings | GO+ daily interest
+2026-10-20 | GO+ | in | 0.0020 | 24.2400 | GO+ Daily Earnings | GO+ daily interest
+2026-10-21 | eWallet | in | 9.0000 | 9.0000 | TNGOW3MY1 Quick Reload Payment (via GO+ Balance) | From TNG GO+
+2026-10-21 | eWallet | out | 9.0000 | 0.0000 | Transfer to Wallet | To TAN POH TIN
+2026-10-21 | GO+ | in | 0.0020 | 24.2400 | GO+ Daily Earnings | GO+ daily interest
+2026-10-22 | eWallet | in | 15.7000 | 15.7000 | Receive from Wallet | From ONG CHUN ZHAO
+2026-10-22 | eWallet | out | 15.7000 | 0.0000 | GO+ Cash Out | To TNG GO+
+2026-10-22 | GO+ | in | 0.0013 | 15.2500 | GO+ Daily Earnings | GO+ daily interest
+2026-10-22 | GO+ | in | 15.7000 | 30.9500 | GO+ Cash In | From TNG eWallet
+2026-10-23 | eWallet | in | 6.3000 | 6.3000 | TNGOW3MY1 Quick Reload Payment (via GO+ Balance) | From TNG GO+
+2026-10-23 | eWallet | out | 6.3000 | 0.0000 | Transfer to Wallet | To Fund Transfer
+2026-10-23 | eWallet | in | 9.0000 | 9.0000 | Receive from Wallet | From KHOR YING XIN
+2026-10-23 | GO+ | in | 0.0026 | 30.9500 | GO+ Daily Earnings | GO+ daily interest
+2026-10-24 | eWallet | out | 2.3000 | 6.7000 | TNGOW3MY1 | Payment to PLUS - JAWI 24/10/2026 08:30 AM RM2.30 RM6.70
+2026-10-24 | eWallet | in | 50.0000 | 56.7000 | DUITNOW_RECEIVEFROM | From VEFROM OOI CHIN PING
+2026-10-24 | eWallet | out | 56.7000 | 0.0000 | GO+ Cash Out | To TNG GO+
+2026-10-24 | eWallet | in | 40.4300 | 40.4300 | TNGOW3MY1 Quick Reload Payment (via GO+ Balance) | From TNG GO+
+2026-10-24 | eWallet | out | 40.4300 | 0.0000 | TNGOW3MY1 | Payment to GWP
+2026-10-24 | eWallet | in | 4.5000 | 4.5000 | TNGOW3MY1 Quick Reload Payment (via GO+ Balance) | From TNG GO+
+2026-10-24 | eWallet | out | 4.5000 | 0.0000 | Transfer to Wallet | To Fund Transfer
+2026-10-24 | GO+ | in | 0.0021 | 24.6500 | GO+ Daily Earnings | GO+ daily interest
+2026-10-24 | GO+ | in | 56.7000 | 81.3500 | GO+ Cash In | From TNG eWallet
+2026-10-25 | eWallet | in | 2.3000 | 2.3000 | TNGOW3MY1 Quick Reload Payment (via GO+ Balance) | From TNG GO+
+2026-10-25 | eWallet | out | 2.3000 | 0.0000 | TNGOW3MY1 | Payment to PLUS - JURU 25/10/2026 02:35 PM RM2.30 RM0.00
+2026-10-25 | GO+ | in | 0.0034 | 36.4200 | GO+ Daily Earnings | GO+ daily interest
+2026-10-26 | eWallet | in | 9.9900 | 9.9900 | TNGOW3MY1 Quick Reload Payment (via GO+ Balance) | From TNG GO+
+2026-10-26 | eWallet | out | 9.9900 | 0.0000 | TNGOW3MY1 | Payment to QSR STORES SDN BHD
+2026-10-26 | GO+ | in | 0.0029 | 34.1300 | GO+ Daily Earnings | GO+ daily interest
+2026-10-27 | GO+ | in | 0.0029 | 24.1400 | GO+ Daily Earnings | GO+ daily interest
+2026-10-28 | GO+ | in | 0.0020 | 24.1400 | GO+ Daily Earnings | GO+ daily interest
+2026-10-29 | GO+ | in | 0.0020 | 24.1400 | GO+ Daily Earnings | GO+ daily interest
+2026-10-30 | eWallet | in | 9.0000 | 9.0000 | TNGOW3MY1 Quick Reload Payment (via GO+ Balance) | From TNG GO+
+2026-10-30 | eWallet | out | 9.0000 | 0.0000 | Transfer to Wallet | To TAN POH TIN
+2026-10-30 | eWallet | in | 7.2000 | 7.2000 | Receive from Wallet | From KHOR YING XIN
+2026-10-30 | GO+ | in | 0.0020 | 24.1500 | GO+ Daily Earnings | GO+ daily interest
+2026-10-31 | GO+ | in | 0.0013 | 15.1500 | GO+ Daily Earnings | GO+ daily interest
+2026-11-16 | eWallet | in | 6.1200 | 6.1200 | TNGOW3MY1 Quick Reload Payment (via GO+ Balance) | From TNG GO+
+2026-11-16 | eWallet | out | 6.1200 | 0.0000 | TNGOW3MY1 | Payment to GWP
+2026-11-16 | GO+ | in | 0.0037 | 40.9000 | GO+ Daily Earnings | GO+ daily interest
+2026-11-17 | GO+ | in | 0.0035 | 34.7800 | GO+ Daily Earnings | GO+ daily interest
+2026-11-18 | eWallet | in | 20.0000 | 20.0000 | TNG RELOAD PIN EPS55691560 | TNG reload - source pending
+2026-11-18 | GO+ | in | 0.0029 | 34.7900 | GO+ Daily Earnings | GO+ daily interest
+2026-11-19 | GO+ | in | 0.0030 | 34.7900 | GO+ Daily Earnings | GO+ daily interest
+2026-11-20 | GO+ | in | 0.0030 | 34.7900 | GO+ Daily Earnings | GO+ daily interest
+2026-11-21 | eWallet | out | 2.3000 | 17.7000 | TNGOW3MY1 | Payment to PLUS - JAWI 21/11/2026 08:29 AM RM2.30 RM17.70
+2026-11-21 | eWallet | out | 12.0000 | 5.7000 | TNGOW3MY1 | Payment to MEE REBUS RASHID
+2026-11-21 | eWallet | in | 8.0000 | 13.7000 | TNGOW3MY1 Quick Reload Payment (via GO+ Balance) | From TNG GO+
+2026-11-21 | eWallet | out | 8.0000 | 5.7000 | Transfer to Wallet | To Fund Transfer
+2026-11-21 | GO+ | in | 0.0030 | 34.7900 | GO+ Daily Earnings | GO+ daily interest
+2026-11-22 | eWallet | out | 2.3000 | 3.4000 | TNGOW3MY1 | Payment to PLUS - JURU 22/11/2026 02:02 PM RM2.30 RM3.40
+2026-11-22 | eWallet | in | 5.7400 | 9.1400 | TNGOW3MY1 Quick Reload Payment (via GO+ Balance) | From TNG GO+
+2026-11-22 | eWallet | out | 5.7400 | 3.4000 | TNGOW3MY1 | Payment to JPP - JAMBATAN PULAU PINANG 22/11/2026 03:02 PM RM5.74 RM3.40
+2026-11-22 | GO+ | in | 0.0030 | 26.8000 | GO+ Daily Earnings | GO+ daily interest
+2026-11-23 | GO+ | in | 0.0018 | 21.0600 | GO+ Daily Earnings | GO+ daily interest
+
+MONTHLY CHECKPOINTS: calendar month-end date, original observation retained in general monthly review
+2026-09-01 | account 4 | 0.0000 | provisional | original 2026-09-30
+2026-10-01 | account 4 | 7.2000 | provisional | original 2026-10-30
+2026-11-01 | account 4 | 3.4000 | provisional | original 2026-11-22
+2026-09-01 | account 5 | 24.2600 | provisional | original 2026-09-30
+2026-10-01 | account 5 | 15.1500 | provisional | original 2026-10-31
+2026-11-01 | account 5 | 21.0600 | provisional | original 2026-11-23

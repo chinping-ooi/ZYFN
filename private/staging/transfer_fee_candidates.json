@@ -1,0 +1,119 @@
+[
+  {
+    "out_key": "d96cb82b1e78338840c0e80edf8d67ead28939bf552cd179639c710f59da3a00",
+    "in_key": "5176db35b1fb701981431d98c2d35315ccd7f61b8743d3d2cf6c557a7bbd2b21",
+    "date": "2025-11-30",
+    "gross": "202.0000",
+    "net": "200.0000",
+    "fee": "2.0000",
+    "status": "fee_confirmation_needed"
+  },
+  {
+    "out_key": "c5cebaaa642be6833d18a1216d6d85ba53999b222a13880536a0c8e9169b1043",
+    "in_key": "e8702938ae05772b602cc357b7629424eabca2283fc7430a07d6aea204be57ef",
+    "date": "2025-12-20",
+    "gross": "101.0000",
+    "net": "100.0000",
+    "fee": "1.0000",
+    "status": "fee_confirmation_needed"
+  },
+  {
+    "out_key": "c5cebaaa642be6833d18a1216d6d85ba53999b222a13880536a0c8e9169b1043",
+    "in_key": "08945176e974de052886e39d674b284f958eb3b51d300f4e999d2b2849cb71e7",
+    "date": "2025-12-20",
+    "gross": "101.0000",
+    "net": "100.0000",
+    "fee": "1.0000",
+    "status": "fee_confirmation_needed"
+  },
+  {
+    "out_key": "e92b2ddb3f1ab405236476a41358247a63128f1703bea2c506c5ead79ada87e3",
+    "in_key": "e8702938ae05772b602cc357b7629424eabca2283fc7430a07d6aea204be57ef",
+    "date": "2025-12-21",
+    "gross": "101.0000",
+    "net": "100.0000",
+    "fee": "1.0000",
+    "status": "fee_confirmation_needed"
+  },
+  {
+    "out_key": "e92b2ddb3f1ab405236476a41358247a63128f1703bea2c506c5ead79ada87e3",
+    "in_key": "08945176e974de052886e39d674b284f958eb3b51d300f4e999d2b2849cb71e7",
+    "date": "2025-12-21",
+    "gross": "101.0000",
+    "net": "100.0000",
+    "fee": "1.0000",
+    "status": "fee_confirmation_needed"
+  },
+  {
+    "out_key": "e92b2ddb3f1ab405236476a41358247a63128f1703bea2c506c5ead79ada87e3",
+    "in_key": "47a38a84d26e4c150bba26897512e9bb55f54335ce0345a168233aef68223e5a",
+    "date": "2025-12-21",
+    "gross": "101.0000",
+    "net": "100.0000",
+    "fee": "1.0000",
+    "status": "fee_confirmation_needed"
+  },
+  {
+    "out_key": "a474293050c86ea8783e142b6134298a29f13ecad52c00e24e49d0b2bba7c2fa",
+    "in_key": "08945176e974de052886e39d674b284f958eb3b51d300f4e999d2b2849cb71e7",
+    "date": "2025-12-22",
+    "gross": "101.0000",
+    "net": "100.0000",
+    "fee": "1.0000",
+    "status": "fee_confirmation_needed"
+  },
+  {
+    "out_key": "a474293050c86ea8783e142b6134298a29f13ecad52c00e24e49d0b2bba7c2fa",
+    "in_key": "47a38a84d26e4c150bba26897512e9bb55f54335ce0345a168233aef68223e5a",
+    "date": "2025-12-22",
+    "gross": "101.0000",
+    "net": "100.0000",
+    "fee": "1.0000",
+    "status": "fee_confirmation_needed"
+  },
+  {
+    "out_key": "934ad915f99fd37877ea6c78bf921d1adeee19b1a2e3135538723e73dd064c43",
+    "in_key": "41cec98387e180277364d2c69709a35a43b25d818c4cbf830dc700f12413b904",
+    "date": "2025-12-24",
+    "gross": "101.0000",
+    "net": "100.0000",
+    "fee": "1.0000",
+    "status": "fee_confirmation_needed"
+  },
+  {
+    "out_key": "faa9581ee9a1fd0b0e9b7d51881e960245074c79a155777ebb62b9ab8a01a0fc",
+    "in_key": "febc1b7c94d25f7d965b1fae1bf0ac836ee0ac888d004bbacbe0aa5fb9e31b99",
+    "date": "2025-12-31",
+    "gross": "20.2000",
+    "net": "20.0000",
+    "fee": "0.2000",
+    "status": "fee_confirmation_needed"
+  },
+  {
+    "out_key": "4c5e3ed9951277cdc99c1a01fe4d513d98493477d767d5754362f010ca0d46a3",
+    "in_key": "929e44d17bfd5d6c6e4fe3f2558a9c07f023ee60c885d8576d8a25e69441675b",
+    "date": "2026-01-17",
+    "gross": "9.0900",
+    "net": "9.0000",
+    "fee": "0.0900",
+    "status": "fee_confirmation_needed"
+  },
+  {
+    "out_key": "54bec2f5b192f24930b50cc4dc79c74288f8a19ebece9657ac6259b74721b1ee",
+    "in_key": "1371461d4e50493979c64cb39eb38a58dc18ba8dbe781b3f6336c4780a7ee0c8",
+    "date": "2026-02-10",
+    "gross": "6.0600",
+    "net": "6.0000",
+    "fee": "0.0600",
+    "status": "fee_confirmation_needed"
+  },
+  {
+    "out_key": "bbb7a167b4cb9f10bc15a794435764cbc02d10273e2e9465d4c1788268f68a33",
+    "in_key": "de0fb47017bd9156cc8c780bab25897a9ce35165decfdb3d5b0992aeb9ad574a",
+    "date": "2026-03-25",
+    "gross": "9.0900",
+    "net": "9.0000",
+    "fee": "0.0900",
+    "status": "fee_confirmation_needed"
+  }
+]

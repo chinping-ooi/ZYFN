@@ -1,0 +1,1660 @@
+{
+  "unresolved": [
+    {
+      "sub_account_id": 1,
+      "date": "2026-07-20",
+      "posted_date": null,
+      "time": null,
+      "direction": "out",
+      "amount": "20.0000",
+      "balance": "672.3200",
+      "description": "OOI CHIN PING            RM20",
+      "detail": "To OOI CHIN PING - account pending",
+      "type": null,
+      "bank_ref": null,
+      "fd_id": null,
+      "evidence": {
+        "file": "Transaction.xlsx",
+        "sheet": "PBE",
+        "row": 209
+      },
+      "flags": [
+        "balance_is_source_formula",
+        "type_from_old_csv_needs_review"
+      ],
+      "other_evidence": [
+        {
+          "file": "Transaction.xlsx",
+          "sheet": "PBE 6-11",
+          "row": 104
+        }
+      ],
+      "raw_detail": "OOI CHIN PING            RM20",
+      "key": "27746c031f062ed52295f6760f13834a768a8c84bf65b43cdda6c77342625c9e",
+      "old_candidates": [
+        4100
+      ],
+      "type_basis": "old CSV suggestion, not verified",
+      "sort_no": 2,
+      "import_key": "history:1:2026-07-20:2",
+      "suggested_type": "transfer"
+    },
+    {
+      "sub_account_id": 1,
+      "date": "2026-08-26",
+      "posted_date": null,
+      "time": null,
+      "direction": "in",
+      "amount": "20.0000",
+      "balance": "44.9900",
+      "description": "OOI CHIN PING            Test",
+      "detail": "From OOI CHIN PING - account pending",
+      "type": null,
+      "bank_ref": null,
+      "fd_id": null,
+      "evidence": {
+        "file": "Transaction.xlsx",
+        "sheet": "PBE",
+        "row": 283
+      },
+      "flags": [
+        "balance_is_source_formula",
+        "type_from_old_csv_needs_review"
+      ],
+      "other_evidence": [
+        {
+          "file": "Transaction.xlsx",
+          "sheet": "PBE 6-11",
+          "row": 178
+        }
+      ],
+      "raw_detail": "OOI CHIN PING            Test",
+      "key": "5c170b7870f4f3e854171bc8261f56c7fbf9b74c57b03c8eb106c1de2dc75212",
+      "old_candidates": [
+        4174
+      ],
+      "type_basis": "old CSV suggestion, not verified",
+      "sort_no": 1,
+      "import_key": "history:1:2026-08-26:1",
+      "suggested_type": "transfer"
+    }
+  ],
+  "source_vs_old_csv": [
+    {
+      "key": "09c4d9bade2e5edf04d89e1eb01b8f46341a475b50e2cb2f2620d37745601d66",
+      "account": "HLB",
+      "date": "2026-09-18",
+      "amount": "1.0000",
+      "source_type": "ptptn",
+      "old_type": "purchase"
+    },
+    {
+      "key": "bb4211037dbb53c801a71411437a67110309b140122a8fa96c6e7e4b3e25baea",
+      "account": "HLB",
+      "date": "2026-09-22",
+      "amount": "121.7000",
+      "source_type": "ptptn",
+      "old_type": "transfer"
+    },
+    {
+      "key": "7fd4a59a58f17dc43f320b84f5be0351baa2889e08f72fd5857b87dd7839a76f",
+      "account": "HLB",
+      "date": "2026-09-22",
+      "amount": "1.0000",
+      "source_type": "ptptn",
+      "old_type": "purchase"
+    },
+    {
+      "key": "270140ce0477a48c69607431f931ca4a3ff9a5dd1c97bc387298e15f13a0b51e",
+      "account": "HLB",
+      "date": "2026-10-04",
+      "amount": "2000.0000",
+      "source_type": "transfer",
+      "old_type": "fd_placement"
+    },
+    {
+      "key": "9a8e59049f0147248d996310640c66dd2b5abd7f77e340fe223d79336ed59007",
+      "account": "HLB",
+      "date": "2026-11-03",
+      "amount": "2000.0000",
+      "source_type": "transfer",
+      "old_type": "fd_placement"
+    },
+    {
+      "key": "0a3f4aef965791f0d52778acc78fb4afbfbcdd8e9da46d927f28e0427ae4975d",
+      "account": "PBE",
+      "date": "2025-12-23",
+      "amount": "98.6600",
+      "source_type": "refund",
+      "old_type": "transfer"
+    },
+    {
+      "key": "70c40723689d116c27964ad3924eba9e7916279c9420ae53144e236288058b6d",
+      "account": "PBE",
+      "date": "2025-12-27",
+      "amount": "200.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "8f6eab62b5d428b9ebd149c426bce15c38b8fbbdc8498f7b5678e757e6902630",
+      "account": "PBE",
+      "date": "2026-01-01",
+      "amount": "11.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "c3ba099d9c241d0bc6000ad3950d9dbe172c8bb24933dcab3f45b7628fa804ed",
+      "account": "PBE",
+      "date": "2026-01-23",
+      "amount": "11.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "f3d85b64a397760d7130d5ff943fdec93891419cc86d86cfe87149841562e191",
+      "account": "PBE",
+      "date": "2026-01-30",
+      "amount": "7.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "b73194ea38f8198b86ea6ed361e19efbb62f798ec0675bda9786e5db18339660",
+      "account": "PBE",
+      "date": "2026-02-01",
+      "amount": "30.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "44c341806f53baefd056fb6d33f33fa36aaf5279ddb987fcd5ff2bac4adf1d8c",
+      "account": "PBE",
+      "date": "2026-02-03",
+      "amount": "4.9200",
+      "source_type": "interest",
+      "old_type": "transfer"
+    },
+    {
+      "key": "08e2759bcde728736e89f9cbb42b608d50fc2d6ae61ae537e7138ceab9db8a80",
+      "account": "PBE",
+      "date": "2026-02-06",
+      "amount": "7.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "cdc5380ad123ba111651dbbfc807d07989a61b10bd068b799e676d6350ba3092",
+      "account": "PBE",
+      "date": "2026-06-16",
+      "amount": "40.0000",
+      "source_type": "telco",
+      "old_type": "purchase"
+    },
+    {
+      "key": "c5ea4b423e539fec2b6a0fb13f2046c43649981d8d666045861523bce664ca5d",
+      "account": "PBE",
+      "date": "2026-07-17",
+      "amount": "40.0000",
+      "source_type": "telco",
+      "old_type": "purchase"
+    },
+    {
+      "key": "d4cba314bd009d5004752cab248286c136639ce003ea8d0d368ffa19053fe040",
+      "account": "PBE",
+      "date": "2026-07-24",
+      "amount": "10.0000",
+      "source_type": "telco",
+      "old_type": "purchase"
+    },
+    {
+      "key": "715c391f92f4a61b64224388a44f5f9180c467188a24f1d43bcb7e055ce8719a",
+      "account": "PBE",
+      "date": "2026-08-02",
+      "amount": "30.0000",
+      "source_type": "telco",
+      "old_type": "purchase"
+    },
+    {
+      "key": "8405df5bf828b9134d5f232ffe6a50c3d06a2272d5089afc4eaf001075df4d37",
+      "account": "PBE",
+      "date": "2026-09-21",
+      "amount": "121.7000",
+      "source_type": "ptptn",
+      "old_type": "transfer"
+    },
+    {
+      "key": "67e5e2e507a7f059c40a9464774cfba8e364e12ef4ded863f52e025fb5e86bb8",
+      "account": "PBE",
+      "date": "2026-11-01",
+      "amount": "91.9000",
+      "source_type": "transfer",
+      "old_type": "cc_payment"
+    },
+    {
+      "key": "8dee5aab6585a28d688dddc39b1d88fd24da60eadb7c9d13161214ec3fdaca0e",
+      "account": "MBB",
+      "date": "2025-12-22",
+      "amount": "101.0000",
+      "source_type": "purchase",
+      "old_type": "transfer"
+    },
+    {
+      "key": "b8ff819979b8b43440034bb2a3856fbb5ae5fde2671d152acb6e3d80ec3a5d7c",
+      "account": "MBB",
+      "date": "2026-09-28",
+      "amount": "2500.0000",
+      "source_type": "transfer",
+      "old_type": "fd_withdrawal"
+    },
+    {
+      "key": "fc06b897bbbb6209d06413b0d748260202161655ea9e12c4391dfa3f5142b0a9",
+      "account": "MBB",
+      "date": "2026-10-18",
+      "amount": "450.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "7a0ded66926db7677021cc0dad360833311c132287a86f37282e2d451ccd17b6",
+      "account": "MBB",
+      "date": "2026-10-19",
+      "amount": "2000.0000",
+      "source_type": "transfer",
+      "old_type": "fd_withdrawal"
+    },
+    {
+      "key": "d2a1ebb724b1715dd95dab3c77ad5305288e92edd8fd8764442b6a7110679846",
+      "account": "MBB",
+      "date": "2026-10-19",
+      "amount": "2000.0000",
+      "source_type": "transfer",
+      "old_type": "travel"
+    },
+    {
+      "key": "a091788c3947a4acc0c60d4dcd615f6e27bf2e383a96efe752850efb1fa1a272",
+      "account": "MBB Visa",
+      "date": "2026-03-01",
+      "amount": "25.0000",
+      "source_type": "purchase",
+      "old_type": "interest"
+    },
+    {
+      "key": "c4cad388e4fcac45c2078cd25271cf96c8053af63220dde0d29227fdb5214402",
+      "account": "MBB Amex",
+      "date": "2026-03-01",
+      "amount": "25.0000",
+      "source_type": "purchase",
+      "old_type": "interest"
+    },
+    {
+      "key": "43e6819b9b6feec20c0e866a43d77b8b39775eb1fc40622159c2af2707344269",
+      "account": "MBB Amex",
+      "date": "2026-03-13",
+      "amount": "15.0100",
+      "source_type": "purchase",
+      "old_type": "transport"
+    },
+    {
+      "key": "7bf6a7b41d1796c1c081be0ab741992b603c1cc9b53cbf6dfb6bba4f3f955815",
+      "account": "MBB Amex",
+      "date": "2026-03-15",
+      "amount": "40.0000",
+      "source_type": "purchase",
+      "old_type": "transport"
+    },
+    {
+      "key": "e295f41978c798f8df23671897c30e5491f1dd569d9d735cdf2ef9da977e784f",
+      "account": "MBB Amex",
+      "date": "2026-03-23",
+      "amount": "40.0000",
+      "source_type": "purchase",
+      "old_type": "transport"
+    },
+    {
+      "key": "47221362e3ed2a6c743712bc7ec7a01ae5aacb6c056cc903816f4d4955b2e2b0",
+      "account": "MBB Amex",
+      "date": "2026-03-29",
+      "amount": "40.0000",
+      "source_type": "purchase",
+      "old_type": "transport"
+    },
+    {
+      "key": "108514f5c33d9acbff2f76c969d2e60f04b27d00ba1e206ade889b736023f402",
+      "account": "MBB Amex",
+      "date": "2026-04-08",
+      "amount": "40.0000",
+      "source_type": "purchase",
+      "old_type": "transport"
+    },
+    {
+      "key": "3ac97d2a8ea8cf423c3a041c1115b817a32f61a1ba60a5c69569d8d85c49e1f2",
+      "account": "MBB Amex",
+      "date": "2026-04-12",
+      "amount": "30.0000",
+      "source_type": "purchase",
+      "old_type": "transport"
+    },
+    {
+      "key": "70f5860d4bc68d3c5f69ba39dbf211208034c09910d26598fb3dcab96470f96a",
+      "account": "MBB Amex",
+      "date": "2026-04-19",
+      "amount": "30.0000",
+      "source_type": "purchase",
+      "old_type": "transport"
+    },
+    {
+      "key": "418c4c2a139dbe8288693df939f7356ee6de6b06794953a4382bf3c566534165",
+      "account": "MBB Amex",
+      "date": "2026-04-26",
+      "amount": "40.0000",
+      "source_type": "purchase",
+      "old_type": "transport"
+    },
+    {
+      "key": "da12eb5d382ec2ea20b85ef4621a1a90dd9d33235ae2246260ec84fd0a0d0f8f",
+      "account": "MBB Amex",
+      "date": "2026-05-03",
+      "amount": "40.0000",
+      "source_type": "purchase",
+      "old_type": "transport"
+    },
+    {
+      "key": "ca2f387caa2fabdb0cdc94bc620ef410d6a1918d7a647c55c567e740dc367fcd",
+      "account": "MBB Amex",
+      "date": "2026-05-08",
+      "amount": "40.0000",
+      "source_type": "purchase",
+      "old_type": "transport"
+    },
+    {
+      "key": "9d9bd3a6fab6ed5a6df50edfefaa7eb34c0739b323b1d46a9efe2ac4707509f2",
+      "account": "MBB Amex",
+      "date": "2026-05-13",
+      "amount": "40.0000",
+      "source_type": "purchase",
+      "old_type": "transport"
+    },
+    {
+      "key": "28ec911f2f2afc7b4ef2db1509641187ffa5433f22a18419a137e83f380960c8",
+      "account": "MBB Amex",
+      "date": "2026-07-02",
+      "amount": "40.0000",
+      "source_type": "purchase",
+      "old_type": "transport"
+    },
+    {
+      "key": "299a8ab0e3838beb000ba4f2886ed16c3fca75f42b3b51ddeccfd8d3eb4ffcc1",
+      "account": "MBB Amex",
+      "date": "2026-07-12",
+      "amount": "40.0000",
+      "source_type": "purchase",
+      "old_type": "transport"
+    },
+    {
+      "key": "d6255b66e32888805f1876ac5ebaec27f477b88c2c71307e51b66a831d2eb6ef",
+      "account": "MBB Amex",
+      "date": "2026-07-19",
+      "amount": "40.0000",
+      "source_type": "purchase",
+      "old_type": "transport"
+    },
+    {
+      "key": "0d8f513585cbf2e6b17a5fa0f934891a965f59a2eda8ce3395a725189aa0b0f7",
+      "account": "MBB Amex",
+      "date": "2026-08-05",
+      "amount": "40.0000",
+      "source_type": "purchase",
+      "old_type": "transport"
+    },
+    {
+      "key": "5b9ed9c0756af3ce20634e4f41336e0cf8e07cbef4b8848ed8898173f342c9a5",
+      "account": "MBB Amex",
+      "date": "2026-08-16",
+      "amount": "40.0000",
+      "source_type": "purchase",
+      "old_type": "transport"
+    },
+    {
+      "key": "1df37a3c22b0e41601139e5bc1148c8aeb62e54021dcf3c2bf89ee6784f313a9",
+      "account": "MBB Amex",
+      "date": "2026-08-23",
+      "amount": "40.0000",
+      "source_type": "purchase",
+      "old_type": "transport"
+    },
+    {
+      "key": "d4d0d88cdaafecbd0f7477fe47364232f909a48d8f6a6f54ac9881e5ff7deb07",
+      "account": "MBB Amex",
+      "date": "2026-08-30",
+      "amount": "40.0000",
+      "source_type": "purchase",
+      "old_type": "transport"
+    },
+    {
+      "key": "7723f759372b06f58bb864313323e103f0f08803364f219095138f2fe4060664",
+      "account": "MBB Amex",
+      "date": "2026-09-12",
+      "amount": "40.0000",
+      "source_type": "purchase",
+      "old_type": "transport"
+    },
+    {
+      "key": "76a6c931b91f8cf2392aa2bd50e2e401d07ca9bf5f0e390a5cc631942ce5c10f",
+      "account": "MBB Amex",
+      "date": "2026-09-27",
+      "amount": "40.0000",
+      "source_type": "purchase",
+      "old_type": "transport"
+    },
+    {
+      "key": "c3361b8c5ee4486e1c9419f651f8def3fa90750a383967bea5e422f1000b2ace",
+      "account": "MBB Amex",
+      "date": "2026-10-04",
+      "amount": "40.0000",
+      "source_type": "purchase",
+      "old_type": "transport"
+    },
+    {
+      "key": "99f82425fff5ac581bcc31920b002c7dbb100be82f283a481ff3304be54a636d",
+      "account": "MBB Amex",
+      "date": "2026-10-18",
+      "amount": "40.0000",
+      "source_type": "purchase",
+      "old_type": "transport"
+    },
+    {
+      "key": "36596732f18e9f77a269b80f3c0a70d5a2ef2cc6e1b749905b65af5262d8a002",
+      "account": "MBB Amex",
+      "date": "2026-11-01",
+      "amount": "40.0000",
+      "source_type": "purchase",
+      "old_type": "transport"
+    },
+    {
+      "key": "7c78053d2aea7d1588b408f72fdc0d2266b3293b2e067bac30eb67c2281a4aed",
+      "account": "PBE Visa",
+      "date": "2026-02-16",
+      "amount": "150.0000",
+      "source_type": "purchase",
+      "old_type": "interest"
+    },
+    {
+      "key": "48f5c394e6679b3d01c45405150dc6e0d59d71529e036624f6fd5db7014b36c4",
+      "account": "PBE Visa",
+      "date": "2026-03-02",
+      "amount": "20.0000",
+      "source_type": "purchase",
+      "old_type": "transport"
+    },
+    {
+      "key": "5a9b71940e1873af67a9f41a9dd9d1bbc178d2ae4c5fd5ebed6efbd6d66cface",
+      "account": "PBE Visa",
+      "date": "2026-03-07",
+      "amount": "25.0000",
+      "source_type": "purchase",
+      "old_type": "interest"
+    },
+    {
+      "key": "279b09f3e2df11ab0632561b1a444653d8151e4129c41aae1f17d9c0bd7cca2a",
+      "account": "PBE Mastercard",
+      "date": "2026-10-14",
+      "amount": "25.0000",
+      "source_type": "purchase",
+      "old_type": "interest"
+    },
+    {
+      "key": "5d432383f25cc456829ac0472d03048bd19a6914d098682db16f88408cb39be8",
+      "account": "TNG eWallet",
+      "date": "2025-11-05",
+      "amount": "8.7000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "811406c5e8f05e2d192b0610e5acf9ca1697eb1c44e588ea8aece0efc1e8590e",
+      "account": "TNG eWallet",
+      "date": "2025-11-05",
+      "amount": "124.0100",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "3bb30439101b7c6d17bbc4be7aa4b78f783d1c1eafb796b515bde1fbfe957de4",
+      "account": "TNG eWallet",
+      "date": "2025-11-06",
+      "amount": "6.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "be886f69030fc25b99900ed56c0ad4883877a85a82d9b7feefce743fa9ffa263",
+      "account": "TNG eWallet",
+      "date": "2025-11-11",
+      "amount": "3.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "5d5aba9a4810c9196394592f9bdf0323479af71a21ffeb83358ea116be1e1789",
+      "account": "TNG eWallet",
+      "date": "2025-11-14",
+      "amount": "6.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "7cf0eedd45da1a2dd92a561c248ca643f11c346065ef92a40dc6db69de70ba50",
+      "account": "TNG eWallet",
+      "date": "2025-11-14",
+      "amount": "8.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "dbc6533d74fefd70f383ae9398f2b049b0e3b48ccdf3cae80c8856c372321a00",
+      "account": "TNG eWallet",
+      "date": "2025-11-17",
+      "amount": "11.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "43a85de611a3b22f064186fc149e29dc21b49bc142b3d1b682bcf0cd857864a6",
+      "account": "TNG eWallet",
+      "date": "2025-11-17",
+      "amount": "20.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "4ca3aed36c67d7b6c49a980a74a382785efa7c19e159340a677817e14c8051a2",
+      "account": "TNG eWallet",
+      "date": "2025-11-19",
+      "amount": "6.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "74f473283914adc6a8f0adaaa45aa495164adbc5fc3cf88fccb49504c3e1a065",
+      "account": "TNG eWallet",
+      "date": "2025-11-19",
+      "amount": "2.2000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "9e462137b39ebaa968858bad3fad8c6a99311319d640c5a8b20ce1ab16362089",
+      "account": "TNG eWallet",
+      "date": "2025-11-24",
+      "amount": "3.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "7a8a0342b1ccd42014d6795ef89bfdff3e7ff845b6ae07dcd078b8f216acfac5",
+      "account": "TNG eWallet",
+      "date": "2025-11-29",
+      "amount": "4.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "9d0116ea3dbf9f4287bcda4edd0141e47c71339c116e0781fdabe7d4be00d811",
+      "account": "TNG eWallet",
+      "date": "2025-12-02",
+      "amount": "6.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "56518b1a93de2ba2565e14c117afd70351145657a2604fd394523d00438476fe",
+      "account": "TNG eWallet",
+      "date": "2025-12-04",
+      "amount": "4.8000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "95f92361b768dacb109db5499c1b2972ed49974f232b4b0b3ed5dfce067bbc72",
+      "account": "TNG eWallet",
+      "date": "2025-12-10",
+      "amount": "5.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "c11986fd55ff769f76d089d50b5bf6d55555e10ccd4bfbed31110d1a6af42335",
+      "account": "TNG eWallet",
+      "date": "2025-12-10",
+      "amount": "2.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "f35517a3674e09d549380abd7023fa9943f2015b3eb33d52996e128dc8489204",
+      "account": "TNG eWallet",
+      "date": "2025-12-10",
+      "amount": "18.9000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "df8b4c32ba384808a6d73321ff6de8cc94d2a7cc3d9af5c25270b7cd0d3b4cee",
+      "account": "TNG eWallet",
+      "date": "2025-12-11",
+      "amount": "6.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "9825de1a463f8092af2acb085b125c4adecadb1103c0af4a0807181da337fa92",
+      "account": "TNG eWallet",
+      "date": "2025-12-11",
+      "amount": "12.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "eed79caaf59ffc099cf598baf0aedf11612798e4ce3ee226b7a804e5b9d78a1f",
+      "account": "TNG eWallet",
+      "date": "2025-12-16",
+      "amount": "3.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "0d27c285ee53ae6d3002077ca88c5bfdce6e8b25788f1cae5cfadbd03a635476",
+      "account": "TNG eWallet",
+      "date": "2025-12-17",
+      "amount": "9.9000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "51956a9435b89a5aa5d117b3fd0d55d8576a89d27c77a9197ecdb3f43b9279fc",
+      "account": "TNG eWallet",
+      "date": "2025-12-21",
+      "amount": "10.5000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "ee3e1e590282cda62cff67a770e67dfb1abbdf720ee2060080f5946aad85ebb7",
+      "account": "TNG eWallet",
+      "date": "2025-12-22",
+      "amount": "13.4000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "214c73fc158cfafeddcac5263748c68d01674c631fff888ecb1a82c9f9f104ed",
+      "account": "TNG eWallet",
+      "date": "2025-12-23",
+      "amount": "15.9000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "ca28edd33f712ea5d40422c3f3aba74643220ddd5c356ab11baa033fd2cbbea8",
+      "account": "TNG eWallet",
+      "date": "2025-12-24",
+      "amount": "8.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "d1e52436e19bd6681ccd7cf1f9aeae0711e931c718d6b1b5634e328d2bde2a41",
+      "account": "TNG eWallet",
+      "date": "2025-12-29",
+      "amount": "5.5000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "eb51ee00e4d0625bf927f685af9be0e240bb64097297c27bb3e176f020619eba",
+      "account": "TNG eWallet",
+      "date": "2025-12-30",
+      "amount": "14.4000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "bce48676c223718f824e7dfe761556063429972514c0ad7b38dfab934fb7a346",
+      "account": "TNG eWallet",
+      "date": "2025-12-31",
+      "amount": "13.4000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "2d14f0fc6697daf6a5a5f8ebce241bbdd58ced3decc2cfe0f4d95fcdd5d6f06f",
+      "account": "TNG eWallet",
+      "date": "2026-01-05",
+      "amount": "4.5000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "62d559563eb8779ddd86d11ebd701253aac44a6aba8bc714bcf0fa92eaf82bc8",
+      "account": "TNG eWallet",
+      "date": "2026-01-05",
+      "amount": "4.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "7b0506322edf9558888ab1a016f51041eefe321f153fb1b84769efc9cb6e1211",
+      "account": "TNG eWallet",
+      "date": "2026-01-06",
+      "amount": "6.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "dbb82d987e4714eec0d7dcf2b14a0b99c5b9f2c49113220f2280fa9f15bf93ae",
+      "account": "TNG eWallet",
+      "date": "2026-01-07",
+      "amount": "13.4000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "f68193c151d792e3a817ae4864811062ce898b2ccb780de06ca534416c5880f7",
+      "account": "TNG eWallet",
+      "date": "2026-01-08",
+      "amount": "3.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "8c89f6e034be68e9f1f7370b57882b6f378cf499c8e31c157938d5e44c5215df",
+      "account": "TNG eWallet",
+      "date": "2026-01-08",
+      "amount": "2.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "a93d4cf8be209b681d69ac178a76c5b65514e1bf0957c2000db1b39f0eec7985",
+      "account": "TNG eWallet",
+      "date": "2026-01-08",
+      "amount": "3.2000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "fb2c1a80cada2f6497571a803c607e90422a4f5bdb1783d404dc692a481e4110",
+      "account": "TNG eWallet",
+      "date": "2026-01-13",
+      "amount": "14.4000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "cc4c86a166a2c31e29b67e37b2dfbdd5ceb2d5fe8007c2813bb6bf3791fe6e73",
+      "account": "TNG eWallet",
+      "date": "2026-01-13",
+      "amount": "9.8500",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "94e255d418e9ec19fa1dcca8e112d6aeff6d2940337fda3ef12d8844aee9c18f",
+      "account": "TNG eWallet",
+      "date": "2026-01-13",
+      "amount": "12.9000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "790a229a7ae7d113e69f1574202596e89c06254d0ce4047882806ebaacb68cd5",
+      "account": "TNG eWallet",
+      "date": "2026-01-14",
+      "amount": "3.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "b8abb7c51783f28ad284b1acc80868201a135f5171b4e55689dc7ea6c3a31638",
+      "account": "TNG eWallet",
+      "date": "2026-01-15",
+      "amount": "7.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "e25ad9beda9b8c20fe552685c0c210ac0fc056a9ac280c03146b06139d70189e",
+      "account": "TNG eWallet",
+      "date": "2026-01-19",
+      "amount": "7.2000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "d4e4ca6d800f8e64e3976a75fae657de1657382f92eab0776ac6eb9f148021ad",
+      "account": "TNG eWallet",
+      "date": "2026-01-19",
+      "amount": "14.4000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "8de39ff265ea60780151d9de4de39414e8860fe32a18b8a67cc384745882a470",
+      "account": "TNG eWallet",
+      "date": "2026-01-20",
+      "amount": "3.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "2eb86c97397b8153f06e8cd8ec279195c26b87bb5407c93e7a546f3b7ff8e73d",
+      "account": "TNG eWallet",
+      "date": "2026-01-21",
+      "amount": "15.4000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "fcbb75010479af29051d9d1698b79e5344f56b86fe6bed59da3df4fa900299c9",
+      "account": "TNG eWallet",
+      "date": "2026-01-23",
+      "amount": "17.4000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "3b8354002c22be4bf7cd46ced8882407e4e74ebe50e7062dce0315b594afced4",
+      "account": "TNG eWallet",
+      "date": "2026-01-25",
+      "amount": "7.4000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "e95ffbb0da5d899eb53497ab962bcc3c710b5af0a3bc5641f06277c10d5d7627",
+      "account": "TNG eWallet",
+      "date": "2026-01-25",
+      "amount": "2.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "90616bf6ae3b71da4773b605d4b69957eeda62a29d46f67b68ea3aa673a2dd3b",
+      "account": "TNG eWallet",
+      "date": "2026-01-26",
+      "amount": "14.4000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "5758393e7f217b74128fd77bffe4804b9fdc5e41f3f330f889e5279a2891c5dd",
+      "account": "TNG eWallet",
+      "date": "2026-01-27",
+      "amount": "3.7000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "aa668c5116b30aaabe5f3e8200042cdc1ca4ebbdc88a6bd45e58dd77f02f25a3",
+      "account": "TNG eWallet",
+      "date": "2026-01-27",
+      "amount": "3.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "98290d935f78aa4a6d77b727ef752aa558ee9528d1dff2b4479b20e4c2a64d79",
+      "account": "TNG eWallet",
+      "date": "2026-01-29",
+      "amount": "1.5000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "1f3d8bb4e7a2f0e220c8e3002a0ffa499f9a6cb8df41cfda68d9fcbe5e8d90c0",
+      "account": "TNG eWallet",
+      "date": "2026-01-29",
+      "amount": "5.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "ed6df9ee112b1c05107542cd1ccdb11c2f9ed2d6b0266261d2f4021b6ef94450",
+      "account": "TNG eWallet",
+      "date": "2026-02-02",
+      "amount": "3.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "03cac418bf9366198ad332b333f37df5c10956278f794f6c0d5ed59427ce5cbb",
+      "account": "TNG eWallet",
+      "date": "2026-02-02",
+      "amount": "7.9000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "1598cb0575cc930f7b262ff824b0263f5ffdaa1b3dd58691aa60a01403a55902",
+      "account": "TNG eWallet",
+      "date": "2026-02-02",
+      "amount": "45.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "67e6c9f8adf0be7d60673cd5df677285ab46ad8fd35f5df34e68a2ac210437a8",
+      "account": "TNG eWallet",
+      "date": "2026-02-03",
+      "amount": "3.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "2f4980750e6467b4ab593bf5dab4d8980d2c8ba664cd5db9c341d30d441e45c1",
+      "account": "TNG eWallet",
+      "date": "2026-02-04",
+      "amount": "8.4000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "cf51c537d77bb4f75eac9dadc61a965267c7c27688cd861aea7a1894f3fe988b",
+      "account": "TNG eWallet",
+      "date": "2026-02-06",
+      "amount": "10.1000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "553a5d1abca06c90681cbcad9a1ee865454b88dd9e81db7f21f5e50eb0834a96",
+      "account": "TNG eWallet",
+      "date": "2026-02-09",
+      "amount": "9.9000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "5c7e11afb02c227aa6bdaac3268f7762551235ad5a7988cace6ce84c4cacd39e",
+      "account": "TNG eWallet",
+      "date": "2026-02-10",
+      "amount": "10.9000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "d656b8d553493921c62e9af9cc4a817b13c400ddd819a18159e37227dab54db4",
+      "account": "TNG eWallet",
+      "date": "2026-02-11",
+      "amount": "2.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "051e7eb123cdbce73910bc0e2e3d7693935d99edc0477265d2c1121ef0344271",
+      "account": "TNG eWallet",
+      "date": "2026-02-12",
+      "amount": "3.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "94a94d191499333d53ca39324229d6028e3eff8874577c15db430826911255fb",
+      "account": "TNG eWallet",
+      "date": "2026-02-12",
+      "amount": "14.4000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "f4cf3edd4ed12a03c05a3426452517fc28d8b293e38287cf5ebb1d55c4dcaf81",
+      "account": "TNG eWallet",
+      "date": "2026-02-15",
+      "amount": "40.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "afcd720053d13355a8927d3312adbe3973ae449175217d32722f7e07656f2e1a",
+      "account": "TNG eWallet",
+      "date": "2026-02-23",
+      "amount": "2.7000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "db35862c4791eda077136148fa2799b1d180ae5b104c91aea8c1b306779e3039",
+      "account": "TNG eWallet",
+      "date": "2026-02-23",
+      "amount": "9.9000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "9455a02a229dfac9e943e16abbc2b99d38b7c4a5cb86f6cdff116e67002050db",
+      "account": "TNG eWallet",
+      "date": "2026-02-23",
+      "amount": "10.5000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "37bd042479921a28b2b7ee3f8e4444adf33149a8ed869d0d74a884ae495907ba",
+      "account": "TNG eWallet",
+      "date": "2026-02-24",
+      "amount": "14.4000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "84bf21296fc2f4c83f12892409b2a9ab207d011ce2e34b1c39b64d1d69b64f90",
+      "account": "TNG eWallet",
+      "date": "2026-02-26",
+      "amount": "10.9000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "7f93c765099acbda091e4d28cee536812e8727eeb9c46f0b1cdff466cc64dbd7",
+      "account": "TNG eWallet",
+      "date": "2026-02-26",
+      "amount": "1.5000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "f56c8130095040dac72cf51a3ef0b55dcc25f73f4afa994570bc29d12c2ff43a",
+      "account": "TNG eWallet",
+      "date": "2026-02-28",
+      "amount": "7.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "fd58f5909975c002b34cfb336846d797f3284fcb61d5e26c8c552e0e213e4597",
+      "account": "TNG eWallet",
+      "date": "2026-03-01",
+      "amount": "6.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "d960a5acad2701a0924681b701e8d0464ce223155ec53128b8fb23927407b9a5",
+      "account": "TNG eWallet",
+      "date": "2026-03-02",
+      "amount": "9.9000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "3a199eed265ba51ba5fe0d0023200b626c816d5673e81ba8156bfc739d12c023",
+      "account": "TNG eWallet",
+      "date": "2026-03-03",
+      "amount": "10.9000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "0ed5247bbbbbe0b13f137dd4db77191bc078806b440fd18a0c955af3ca684596",
+      "account": "TNG eWallet",
+      "date": "2026-03-05",
+      "amount": "10.9000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "1957a9f2d2ede56c173a621405ec35c4453acf4df456737b834950562b0e53a3",
+      "account": "TNG eWallet",
+      "date": "2026-03-06",
+      "amount": "14.4000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "70ba0e10fb32db37298cd9366a94a2595be8d810f00028cc0fa5abe6293e1425",
+      "account": "TNG eWallet",
+      "date": "2026-03-06",
+      "amount": "2.7000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "d4ab3e72e4610a2560cb42b99951c081b748ff9479fd17607c3e54ab88d758be",
+      "account": "TNG eWallet",
+      "date": "2026-03-10",
+      "amount": "3.7000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "5d6ae9242819d7e1679254bdb77351413ead1a383cf0eca77b84730750bf5bbe",
+      "account": "TNG eWallet",
+      "date": "2026-03-11",
+      "amount": "10.9000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "fc991aab18ec985830dbeedc0774819504603906bd1043a864d2636cd0ab532f",
+      "account": "TNG eWallet",
+      "date": "2026-03-12",
+      "amount": "4.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "de70a6c74c72d5c1dd78e7b59212493f343af6ee7d8de915ba57257d1c735716",
+      "account": "TNG eWallet",
+      "date": "2026-03-13",
+      "amount": "4.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "fdc40e5a82b3ec47b80b3184cdf109891faf1739f5e75d31596cf445580b3d19",
+      "account": "TNG eWallet",
+      "date": "2026-03-17",
+      "amount": "9.9000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "b5d6e514c6adeddc1bff66ca5c055f7350d63d8cec1abeb3f8eb6831d458f5d0",
+      "account": "TNG eWallet",
+      "date": "2026-03-23",
+      "amount": "40.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "57e605316e6cc65e54dd3a8e14972b87037d713fb5c6d68f91aecafcffaa31af",
+      "account": "TNG eWallet",
+      "date": "2026-03-27",
+      "amount": "10.9000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "65d4eb48bbf3259be5b6c6e04eb9e786d86d461679eb9b308b771e1ad5da1a79",
+      "account": "TNG eWallet",
+      "date": "2026-03-30",
+      "amount": "12.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "36dc48870970436a6742f49a57be43a4a9c593119fc3da277480aeb9a8691035",
+      "account": "TNG eWallet",
+      "date": "2026-03-31",
+      "amount": "40.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "e1cbc8cdfa08b8dfcdae25fa7e1e447d24d43e8d9a2652e0739d05f6cc05600b",
+      "account": "TNG eWallet",
+      "date": "2026-04-01",
+      "amount": "4.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "255a00e77003eefb3497482ddce8039fe14396fcf9c45264dea18b0c8910e4e6",
+      "account": "TNG eWallet",
+      "date": "2026-04-02",
+      "amount": "3.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "a80a2b1fc3962e8908d3f123894f762667c41c8d10a6437b26910534753bd3c9",
+      "account": "TNG eWallet",
+      "date": "2026-04-03",
+      "amount": "3.5000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "479b109bdf79e004a418d913c20f0ea1bc63ffe22a474c2c470de3a1f8649907",
+      "account": "TNG eWallet",
+      "date": "2026-04-06",
+      "amount": "5.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "7ad8c9e73c9d98dcdd0014058196d8d0b91d0edb5140458b99e5eaaa60e82f32",
+      "account": "TNG eWallet",
+      "date": "2026-04-07",
+      "amount": "9.9000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "0aa5445fd7eda9e771344d001a45851a8a962b91b58147ef28bac76237f91fdf",
+      "account": "TNG eWallet",
+      "date": "2026-04-08",
+      "amount": "10.9000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "249d662b5796dfdaa2af13f2aada881067f23160fce228761913ff67c765937f",
+      "account": "TNG eWallet",
+      "date": "2026-04-13",
+      "amount": "9.9000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "d6ce90d66725555c105a6b1db1f5652fe00b7dd802b6418736b5037c2b4f60ed",
+      "account": "TNG eWallet",
+      "date": "2026-04-15",
+      "amount": "5.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "610e372ec292387a35e07169a5919379397fc9ae8acff4d3934195dd6cc14e86",
+      "account": "TNG eWallet",
+      "date": "2026-04-16",
+      "amount": "4.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "1e19296448d1057d5f0d9ed205751b506eea7ac7de82863cb581808f5e93ae3b",
+      "account": "TNG eWallet",
+      "date": "2026-04-17",
+      "amount": "4.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "74d44bead85ad262ce139bb8fc214cc8e701912563f0dd69e9fb91de6aefec89",
+      "account": "TNG eWallet",
+      "date": "2026-04-17",
+      "amount": "14.4000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "5f2d8d5209d53753ee63ee4621cfd413a1a0f8a2ae0e8a279388ec074604046e",
+      "account": "TNG eWallet",
+      "date": "2026-04-19",
+      "amount": "2.5000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "28b9c2ee1a5162d67d241b44544ebe76787dcec751107672644a27a83e835bbb",
+      "account": "TNG eWallet",
+      "date": "2026-04-20",
+      "amount": "10.9000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "7bf39b809073caeb556bcf0e78e1abd1155402b6c5811a301cd2276b49a5bf57",
+      "account": "TNG eWallet",
+      "date": "2026-04-20",
+      "amount": "70.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "0ef960bc245463914b58ec0d38ffb7263622926e455c67cdbc6c72b342b3cd81",
+      "account": "TNG eWallet",
+      "date": "2026-04-23",
+      "amount": "10.9000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "d1cb712033addc0bad4f96a2b9f1902b72dea2149798b8b7b853e38aacb571f4",
+      "account": "TNG eWallet",
+      "date": "2026-04-24",
+      "amount": "7.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "20e36f4e513077cf6ebd006f6990ccc8d764a79f83dab88c007374cfba835708",
+      "account": "TNG eWallet",
+      "date": "2026-04-24",
+      "amount": "3.5000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "c4ee79c43e0949abfa887c955d6482b11d3399149ab7ea75f8de2cb3d9f04790",
+      "account": "TNG eWallet",
+      "date": "2026-04-28",
+      "amount": "4.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "9db72868e986580a16e6d405482d1f69b4d7c3d8c3664c7ab253c014ec815e89",
+      "account": "TNG eWallet",
+      "date": "2026-04-28",
+      "amount": "14.4000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "735face11fa0c9f43f6794e100dd770db4cd184ced449de8baa67df068d8487b",
+      "account": "TNG eWallet",
+      "date": "2026-04-29",
+      "amount": "8.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "ae6141814ca9bf5b4288c879e0e05a8ab0e16d24f49344a45fc260db25c94048",
+      "account": "TNG eWallet",
+      "date": "2026-04-30",
+      "amount": "4.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "d4ad432dfbbcd6433468bf03787e291030b41f6315c4cb7af6aa8e3c860ae869",
+      "account": "TNG eWallet",
+      "date": "2026-04-30",
+      "amount": "9.9000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "c9b31ee4e94e2e701c0b11c984e48b7fbcbdda04bfc338ffaf2eb21014894ef3",
+      "account": "TNG eWallet",
+      "date": "2026-05-04",
+      "amount": "3.5000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "4176f82eb33cca4cd5b282f50ffe279b98457ea01faf7e5af31a2756d83d41f7",
+      "account": "TNG eWallet",
+      "date": "2026-05-06",
+      "amount": "6.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "675deb146c8ef4da3ef0af14d555437e0e3338a5ea9efbb6168eff512076360b",
+      "account": "TNG eWallet",
+      "date": "2026-05-08",
+      "amount": "280.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "26897651725b2a7c1b6baa890e3959829a7fb370292a7d39c928c78c8e546e6f",
+      "account": "TNG eWallet",
+      "date": "2026-05-13",
+      "amount": "9.9000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "ec8cc27d32723e8a3b80de41df161036ae9fd34ccc78c5458ac74f943cceb712",
+      "account": "TNG eWallet",
+      "date": "2026-05-15",
+      "amount": "4.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "1f7cbea259bb649619c97bd858fe1083aa786924ca423e29a798ad20b72a32b1",
+      "account": "TNG eWallet",
+      "date": "2026-05-16",
+      "amount": "60.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "bd7ead8ed41e7f641d71988ac1d2b050e00821516a6a69d279ae0e129f110243",
+      "account": "TNG eWallet",
+      "date": "2026-05-17",
+      "amount": "30.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "ef30005e62994211c6ad9c77d8918e9d0cf738e337ad93828bfb94724df9e6e7",
+      "account": "TNG eWallet",
+      "date": "2026-05-29",
+      "amount": "6.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "50d009fcffa0ac0cd975f90580b7c77ac85fdfca336136a780a570fcdb7633a9",
+      "account": "TNG eWallet",
+      "date": "2026-05-29",
+      "amount": "5.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "72c2ebbf944ab59e88f6a5ce378d684b22eb185767ac36d3505bba339aa7ed09",
+      "account": "TNG eWallet",
+      "date": "2026-06-14",
+      "amount": "60.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "d0e622729aad9b831c892d6db0d481ed37758ed4aacb5ba6388e4bda9e80da6e",
+      "account": "TNG eWallet",
+      "date": "2026-07-06",
+      "amount": "6.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "8955f618b896b142717c8139df663c2e70d9066935dce43eae3b5bf17fda0b03",
+      "account": "TNG eWallet",
+      "date": "2026-07-19",
+      "amount": "30.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "e793aa3877fbace5faba5a6f5311fb8c7f11cbd53d67d0cb24c7f5429e038f4a",
+      "account": "TNG eWallet",
+      "date": "2026-08-01",
+      "amount": "6.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "962694d6da4577c2a710052ccda6b64981650035ebf69408c437084182d83e0c",
+      "account": "TNG eWallet",
+      "date": "2026-08-03",
+      "amount": "19.1600",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "f1f9a1e66cfef4eade559437fc0122ebc3d7dc9a0f5cef2c2d8aaa8a6875a4be",
+      "account": "TNG eWallet",
+      "date": "2026-08-13",
+      "amount": "12.6000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "8c89acc971272603fd3af082d2062a62c5a33b0d180db4e1beb3fcdeeb6469ec",
+      "account": "TNG eWallet",
+      "date": "2026-08-22",
+      "amount": "40.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "df45c614721c8be204a7bec36746bb611d3b16380111291d28bb64277eac91a5",
+      "account": "TNG eWallet",
+      "date": "2026-08-24",
+      "amount": "6.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "ea6c61a09d30a733e592881cc6a407465a35664a78b7975c074242fa6b62d1d0",
+      "account": "TNG eWallet",
+      "date": "2026-08-29",
+      "amount": "40.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "959db6e225ec1dcdebdf465ea56792b20c5fb4435846f416f4d4045719d4c864",
+      "account": "TNG eWallet",
+      "date": "2026-08-30",
+      "amount": "6.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "400a8327d299d4db5976965c9675659aa51cfbb6f5fe311ec50a3d24d81cba99",
+      "account": "TNG eWallet",
+      "date": "2026-09-02",
+      "amount": "15.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "e7b3bfcb52676d068b92c9539adf3d3aeac9f5161d5e919fcf180754e16cc5c9",
+      "account": "TNG eWallet",
+      "date": "2026-09-11",
+      "amount": "9.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "82c7cbb9a661253a0a58ef9716bdfe6b8cbf944670ea283c7627bfb9b4edb9b7",
+      "account": "TNG eWallet",
+      "date": "2026-09-11",
+      "amount": "6.5000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "acec266bf155b64187c047cdd694b2b0b6aa737d6ef945eb6fb206be276709ef",
+      "account": "TNG eWallet",
+      "date": "2026-09-28",
+      "amount": "10.9000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "62d783d91c885b71a5e3db8ae2dd0436416c6dc6d3e8324ac08c2a6078400924",
+      "account": "TNG eWallet",
+      "date": "2026-10-02",
+      "amount": "9.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "c4b6bfc285a54bc0e84d4124651e947b3f760dde5176eb806013c6f5c2dae6f4",
+      "account": "TNG eWallet",
+      "date": "2026-10-05",
+      "amount": "10.9000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "22f6590a2e786fbbb168777ccc1b4ff1a32fd2b3b26789d7bb222b3c71be919b",
+      "account": "TNG eWallet",
+      "date": "2026-10-11",
+      "amount": "45.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "1c114da2b4d98722483fca323db08155aa4d0a34158cf17b909838337da15cbe",
+      "account": "TNG eWallet",
+      "date": "2026-10-13",
+      "amount": "1.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "071f05af42fb13eec2226825ab4093f75d7aa2ab8f752c2effb3f9cf63c2dd21",
+      "account": "TNG eWallet",
+      "date": "2026-10-14",
+      "amount": "6.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "16b3087037887e809d914589f48da8bdf3afb9bdeacf6633a024301cf2d5dcd9",
+      "account": "TNG eWallet",
+      "date": "2026-10-16",
+      "amount": "9.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "9dbac50a5afb3d4c81c5e929182a7f7c810bb18b267a397861a3002cb2b5a4f1",
+      "account": "TNG eWallet",
+      "date": "2026-10-21",
+      "amount": "9.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "0821ea3c03375f46f0ae06b74020151486869cee36a2f36baf11a3a5e06f2118",
+      "account": "TNG eWallet",
+      "date": "2026-10-23",
+      "amount": "6.3000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "0dad329bd35ce1c3085a2b27133c5961362dbbe3b6eb2af1670bc9a52ff20e7c",
+      "account": "TNG eWallet",
+      "date": "2026-10-24",
+      "amount": "4.5000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "7fe5a7fc2de831f43a12118035bcd49c59924a968e151be6036bd8be77a27acf",
+      "account": "TNG eWallet",
+      "date": "2026-10-30",
+      "amount": "9.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "7b6f16e84b7011d6b99bd3c8791a57e80ce5b7e38378dfb0db071d1369608a84",
+      "account": "TNG eWallet",
+      "date": "2026-11-07",
+      "amount": "50.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "68365f0d20effb262aa161fbb76cb21050b905c0f3e856cede0e7f067831487d",
+      "account": "TNG eWallet",
+      "date": "2026-11-12",
+      "amount": "10.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    },
+    {
+      "key": "a0328e209c1b984ea4d36419ad9ddbe930fe0a2e6674ba296297d737da667dfd",
+      "account": "TNG eWallet",
+      "date": "2026-11-21",
+      "amount": "8.0000",
+      "source_type": "transfer",
+      "old_type": "purchase"
+    }
+  ]
+}

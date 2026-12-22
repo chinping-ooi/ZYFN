@@ -1,0 +1,24 @@
+{
+  "rows": 2581,
+  "old_reference_rows": 3529,
+  "source_balance_gaps": 0,
+  "unresolved_types": 2,
+  "source_vs_old_classification": 197,
+  "transfers": {
+    "suggested": 227,
+    "high": 150,
+    "ambiguous": 45,
+    "unmatched": 804,
+    "fee_candidates": 13
+  },
+  "fd": {
+    "matched": 14,
+    "unresolved": 7
+  },
+  "monthly": {
+    "final": 12,
+    "provisional": 42
+  },
+  "extraction_issues": 1,
+  "source_date_order_issues": 2
+}

@@ -1,0 +1,10 @@
+Dashboard TNG / missing zero display: modified files
+AGENTS.md
+components/dashboard_account_balances_card.tsx
+lib/dashboard/dashboard_balances.ts
+lib/dashboard/__tests__/selected_month_balances.test.ts
+lib/dashboard/__tests__/balance_missing_display.test.ts (new)
+private/staging/dashboard_zero_changed_files.txt (new)
+
+Read-only live check: 2542 TNG transactions, 36 monthly balance rows. Sep/Oct 2026 have no monthly rows.
+No database or financial source records were changed.

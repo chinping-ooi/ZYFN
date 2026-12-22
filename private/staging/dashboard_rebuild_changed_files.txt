@@ -1,0 +1,79 @@
+Dashboard recalculation and latest TNG source / 本轮修改清单
+
+CODE / SCRIPTS
+AGENTS.md
+components/dashboard_view.tsx
+components/dashboard_account_balances_card.tsx
+lib/dashboard/calculate_month.ts
+lib/dashboard/cash_flow_amounts.ts
+lib/dashboard/cash_flow_exclusion.ts
+lib/dashboard/cash_flow_exclusion_reason.ts
+lib/dashboard/metrics.ts
+lib/dashboard/daily_spending.ts
+lib/dashboard/spending_breakdown.ts
+lib/dashboard/overview_flow.ts
+lib/dashboard/dashboard_balances.ts
+lib/dashboard/__tests__/calculation_consistency.test.ts
+lib/dashboard/__tests__/balance_missing_display.test.ts
+lib/dashboard/__tests__/daily_spending.test.ts
+lib/dashboard/__tests__/spending_breakdown.test.ts
+lib/datetime/kl_month_key.ts
+lib/import/parsers/tng_wallet.ts
+lib/import/__tests__/tng_wallet.test.ts
+scripts/audit_dashboard_data.mjs
+scripts/report_dashboard_calculation.mjs
+scripts/build_tng_source_update.mjs
+scripts/tng_source_update.test.mjs
+scripts/stage_history.mjs
+scripts/account_history_seeds.test.mjs
+scripts/history_staging.test.mjs
+scripts/monthly_balance_seed.test.mjs
+scripts/build_account_history_seeds.mjs
+scripts/build_monthly_balance_seed.mjs
+
+PRIVATE REPORTS / REGENERATED FINANCIAL ARTIFACTS
+private/sql/zyfn_insert_hlb_history.sql
+private/sql/zyfn_insert_mbb_history.sql
+private/sql/zyfn_insert_monthly_balances.sql
+private/sql/zyfn_insert_pbe_history.sql
+private/sql/zyfn_insert_tng_history.sql
+private/sql/zyfn_update_tng_from_latest_source.sql
+private/staging/anchors.json
+private/staging/balance_review.json
+private/staging/classification_review.json
+private/staging/coverage.json
+private/staging/dashboard_calculation_audit.json
+private/staging/dashboard_calculation_audit.txt
+private/staging/dashboard_database_audit.json
+private/staging/excluded_rows.json
+private/staging/extraction_review.json
+private/staging/fd_links.json
+private/staging/held_rows.json
+private/staging/hlb-saving.pdf.parse.json
+private/staging/mbb-cc.pdf.parse.json
+private/staging/mbb-saving.pdf.parse.json
+private/staging/monthly_balance_candidates.json
+private/staging/monthly_balance_review.txt
+private/staging/pbe-cc.pdf.parse.json
+private/staging/pbe-saving.pdf.parse.json
+private/staging/pbe_supplement_review.txt
+private/staging/summary.json
+private/staging/tng-decrypt.pdf.parse.json
+private/staging/tng_pdf_overlap.json
+private/staging/tng_source_info.json
+private/staging/tng_source_update.json
+private/staging/tng_source_update_review.txt
+private/staging/tng_text_inspection.json
+private/staging/tng_text_source_parse.json
+private/staging/transactions.json
+private/staging/transactions_reviewed.json
+private/staging/transfer_candidates.json
+private/staging/transfer_fee_candidates.json
+private/staging/unmatched_transfers.json
+private/staging/workbook_rows.json
+private/staging/dashboard_rebuild_changed_files.txt
+
+Authoritative original: C:/Users/TMS-ChinOoiX5/Downloads/data.txt (unchanged).
+Public older source and screenshots preserved. No live financial DB writes.
+Use incremental SQL for the existing DB; do not rerun fresh full TNG import.
+Source update: 215 added, 3 guarded direction corrections, 4 new monthly rows, 2 refreshed monthly balances.

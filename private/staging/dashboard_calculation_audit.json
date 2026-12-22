@@ -1,0 +1,1056 @@
+{
+  "source": {
+    "path": "C:\\Users\\TMS-ChinOoiX5\\Downloads\\data.txt",
+    "bytes": 497688
+  },
+  "printed_records_by_month": {
+    "2025-04": 36,
+    "2025-05": 115,
+    "2025-06": 112,
+    "2025-07": 124,
+    "2025-08": 121,
+    "2025-09": 160,
+    "2025-10": 267,
+    "2025-11": 200,
+    "2025-12": 172,
+    "2026-01": 210,
+    "2026-02": 153,
+    "2026-03": 184,
+    "2026-04": 168,
+    "2026-05": 153,
+    "2026-06": 107,
+    "2026-07": 107,
+    "2026-08": 104,
+    "2026-09": 82,
+    "2026-10": 115,
+    "2026-11": 67
+  },
+  "existing_transactions": 3301,
+  "supplemental_transactions": 215,
+  "resulting_transactions": 3516,
+  "monthly_balances": 68,
+  "results": [
+    {
+      "month": "2025-04",
+      "before": {
+        "income_sen": 6,
+        "spending_sen": 6255,
+        "net_sen": -6249
+      },
+      "after": {
+        "income_sen": 6,
+        "spending_sen": 6255,
+        "net_sen": -6249
+      },
+      "daily_sum_sen": 6255,
+      "category_sum_sen": 6255,
+      "verified_against_independent_micro_sum": true
+    },
+    {
+      "month": "2025-05",
+      "before": {
+        "income_sen": 20,
+        "spending_sen": 28925,
+        "net_sen": -28905
+      },
+      "after": {
+        "income_sen": 20,
+        "spending_sen": 28925,
+        "net_sen": -28905
+      },
+      "daily_sum_sen": 28925,
+      "category_sum_sen": 28925,
+      "verified_against_independent_micro_sum": true
+    },
+    {
+      "month": "2025-06",
+      "before": {
+        "income_sen": 20,
+        "spending_sen": 17775,
+        "net_sen": -17755
+      },
+      "after": {
+        "income_sen": 20,
+        "spending_sen": 17775,
+        "net_sen": -17755
+      },
+      "daily_sum_sen": 17775,
+      "category_sum_sen": 17775,
+      "verified_against_independent_micro_sum": true
+    },
+    {
+      "month": "2025-07",
+      "before": {
+        "income_sen": 2019,
+        "spending_sen": 28200,
+        "net_sen": -26181
+      },
+      "after": {
+        "income_sen": 2019,
+        "spending_sen": 28200,
+        "net_sen": -26181
+      },
+      "daily_sum_sen": 28200,
+      "category_sum_sen": 28200,
+      "verified_against_independent_micro_sum": true
+    },
+    {
+      "month": "2025-08",
+      "before": {
+        "income_sen": 21,
+        "spending_sen": 26235,
+        "net_sen": -26214
+      },
+      "after": {
+        "income_sen": 21,
+        "spending_sen": 26235,
+        "net_sen": -26214
+      },
+      "daily_sum_sen": 26235,
+      "category_sum_sen": 26235,
+      "verified_against_independent_micro_sum": true
+    },
+    {
+      "month": "2025-09",
+      "before": {
+        "income_sen": 2018,
+        "spending_sen": 39714,
+        "net_sen": -37696
+      },
+      "after": {
+        "income_sen": 2018,
+        "spending_sen": 39714,
+        "net_sen": -37696
+      },
+      "daily_sum_sen": 39714,
+      "category_sum_sen": 39714,
+      "verified_against_independent_micro_sum": true
+    },
+    {
+      "month": "2025-10",
+      "before": {
+        "income_sen": 20,
+        "spending_sen": 73436,
+        "net_sen": -73416
+      },
+      "after": {
+        "income_sen": 20,
+        "spending_sen": 73436,
+        "net_sen": -73416
+      },
+      "daily_sum_sen": 73436,
+      "category_sum_sen": 73436,
+      "verified_against_independent_micro_sum": true
+    },
+    {
+      "month": "2025-11",
+      "before": {
+        "income_sen": 232372,
+        "spending_sen": 223721,
+        "net_sen": 8651
+      },
+      "after": {
+        "income_sen": 232372,
+        "spending_sen": 223721,
+        "net_sen": 8651
+      },
+      "daily_sum_sen": 223721,
+      "category_sum_sen": 223721,
+      "verified_against_independent_micro_sum": true
+    },
+    {
+      "month": "2025-12",
+      "before": {
+        "income_sen": 239626,
+        "spending_sen": 99674,
+        "net_sen": 139952
+      },
+      "after": {
+        "income_sen": 239626,
+        "spending_sen": 99674,
+        "net_sen": 139952
+      },
+      "daily_sum_sen": 99674,
+      "category_sum_sen": 99674,
+      "verified_against_independent_micro_sum": true
+    },
+    {
+      "month": "2026-01",
+      "before": {
+        "income_sen": 234635,
+        "spending_sen": 215351,
+        "net_sen": 19284
+      },
+      "after": {
+        "income_sen": 234635,
+        "spending_sen": 215351,
+        "net_sen": 19284
+      },
+      "daily_sum_sen": 215351,
+      "category_sum_sen": 215351,
+      "verified_against_independent_micro_sum": true
+    },
+    {
+      "month": "2026-02",
+      "before": {
+        "income_sen": 247737,
+        "spending_sen": 359364,
+        "net_sen": -111627
+      },
+      "after": {
+        "income_sen": 247737,
+        "spending_sen": 359364,
+        "net_sen": -111627
+      },
+      "daily_sum_sen": 359364,
+      "category_sum_sen": 359364,
+      "verified_against_independent_micro_sum": true
+    },
+    {
+      "month": "2026-03",
+      "before": {
+        "income_sen": 269579,
+        "spending_sen": 160463,
+        "net_sen": 109116
+      },
+      "after": {
+        "income_sen": 269579,
+        "spending_sen": 160463,
+        "net_sen": 109116
+      },
+      "daily_sum_sen": 160463,
+      "category_sum_sen": 160463,
+      "verified_against_independent_micro_sum": true
+    },
+    {
+      "month": "2026-04",
+      "before": {
+        "income_sen": 270529,
+        "spending_sen": 115460,
+        "net_sen": 155069
+      },
+      "after": {
+        "income_sen": 270529,
+        "spending_sen": 115460,
+        "net_sen": 155069
+      },
+      "daily_sum_sen": 115460,
+      "category_sum_sen": 115460,
+      "verified_against_independent_micro_sum": true
+    },
+    {
+      "month": "2026-05",
+      "before": {
+        "income_sen": 301120,
+        "spending_sen": 218511,
+        "net_sen": 82609
+      },
+      "after": {
+        "income_sen": 301120,
+        "spending_sen": 218511,
+        "net_sen": 82609
+      },
+      "daily_sum_sen": 218511,
+      "category_sum_sen": 218511,
+      "verified_against_independent_micro_sum": true
+    },
+    {
+      "month": "2026-06",
+      "before": {
+        "income_sen": 270088,
+        "spending_sen": 188100,
+        "net_sen": 81988
+      },
+      "after": {
+        "income_sen": 270088,
+        "spending_sen": 188100,
+        "net_sen": 81988
+      },
+      "daily_sum_sen": 188100,
+      "category_sum_sen": 188100,
+      "verified_against_independent_micro_sum": true
+    },
+    {
+      "month": "2026-07",
+      "before": {
+        "income_sen": 304210,
+        "spending_sen": 247484,
+        "net_sen": 56726
+      },
+      "after": {
+        "income_sen": 304210,
+        "spending_sen": 247484,
+        "net_sen": 56726
+      },
+      "daily_sum_sen": 247484,
+      "category_sum_sen": 247484,
+      "verified_against_independent_micro_sum": true
+    },
+    {
+      "month": "2026-08",
+      "before": {
+        "income_sen": 691,
+        "spending_sen": 167059,
+        "net_sen": -166368
+      },
+      "after": {
+        "income_sen": 691,
+        "spending_sen": 167059,
+        "net_sen": -166368
+      },
+      "daily_sum_sen": 167059,
+      "category_sum_sen": 167059,
+      "verified_against_independent_micro_sum": true
+    },
+    {
+      "month": "2026-09",
+      "before": {
+        "income_sen": 401291,
+        "spending_sen": 224377,
+        "net_sen": 176914
+      },
+      "after": {
+        "income_sen": 403689,
+        "spending_sen": 233405,
+        "net_sen": 170284
+      },
+      "daily_sum_sen": 233405,
+      "category_sum_sen": 233405,
+      "verified_against_independent_micro_sum": true
+    },
+    {
+      "month": "2026-10",
+      "before": {
+        "income_sen": 364067,
+        "spending_sen": 187301,
+        "net_sen": 176766
+      },
+      "after": {
+        "income_sen": 364073,
+        "spending_sen": 201418,
+        "net_sen": 162655
+      },
+      "daily_sum_sen": 201418,
+      "category_sum_sen": 201418,
+      "verified_against_independent_micro_sum": true
+    },
+    {
+      "month": "2026-11",
+      "before": {
+        "income_sen": 102,
+        "spending_sen": 105535,
+        "net_sen": -105433
+      },
+      "after": {
+        "income_sen": 104,
+        "spending_sen": 108381,
+        "net_sen": -108277
+      },
+      "daily_sum_sen": 108381,
+      "category_sum_sen": 108381,
+      "verified_against_independent_micro_sum": true
+    }
+  ],
+  "notes": [
+    "No live database changes performed. After values require applying the prepared incremental TNG SQL.",
+    "TNG printed balances are used for assets; missing unprinted GO+ debits are never fabricated.",
+    "FD assets remain pending until actual linked placement transactions are available.",
+    "Embedded reload fees remain deferred under the approved fee-structure decision; no fee amount is invented from ambiguous transfer matches.",
+    "Refund credits are external cash receipts, not salary; card payments and reloads are excluded from external cash flow."
+  ],
+  "balance_rollforward": [
+    {
+      "sub_account_id": 1,
+      "month": "2025-12",
+      "opening_micro": "30762100",
+      "movement_micro": "-21821000",
+      "expected_micro": "8941100",
+      "supplied_micro": "8941100",
+      "difference_micro": "0",
+      "matches": true,
+      "note": "Original source balance retained; discrepancies require source review."
+    },
+    {
+      "sub_account_id": 1,
+      "month": "2026-01",
+      "opening_micro": "8941100",
+      "movement_micro": "-266900",
+      "expected_micro": "8674200",
+      "supplied_micro": "8674200",
+      "difference_micro": "0",
+      "matches": true,
+      "note": "Original source balance retained; discrepancies require source review."
+    },
+    {
+      "sub_account_id": 1,
+      "month": "2026-02",
+      "opening_micro": "8674200",
+      "movement_micro": "25456200",
+      "expected_micro": "34130400",
+      "supplied_micro": "34130400",
+      "difference_micro": "0",
+      "matches": true,
+      "note": "Original source balance retained; discrepancies require source review."
+    },
+    {
+      "sub_account_id": 1,
+      "month": "2026-03",
+      "opening_micro": "34130400",
+      "movement_micro": "-29181200",
+      "expected_micro": "4949200",
+      "supplied_micro": "4949200",
+      "difference_micro": "0",
+      "matches": true,
+      "note": "Original source balance retained; discrepancies require source review."
+    },
+    {
+      "sub_account_id": 1,
+      "month": "2026-04",
+      "opening_micro": "4949200",
+      "movement_micro": "18438500",
+      "expected_micro": "23387700",
+      "supplied_micro": "23387700",
+      "difference_micro": "0",
+      "matches": true,
+      "note": "Original source balance retained; discrepancies require source review."
+    },
+    {
+      "sub_account_id": 1,
+      "month": "2026-05",
+      "opening_micro": "23387700",
+      "movement_micro": "-14042400",
+      "expected_micro": "9345300",
+      "supplied_micro": "9345300",
+      "difference_micro": "0",
+      "matches": true,
+      "note": "Original source balance retained; discrepancies require source review."
+    },
+    {
+      "sub_account_id": 1,
+      "month": "2026-06",
+      "opening_micro": "9345300",
+      "movement_micro": "-3530500",
+      "expected_micro": "5814800",
+      "supplied_micro": "5814800",
+      "difference_micro": "0",
+      "matches": true,
+      "note": "Original source balance retained; discrepancies require source review."
+    },
+    {
+      "sub_account_id": 1,
+      "month": "2026-07",
+      "opening_micro": "5814800",
+      "movement_micro": "-2939500",
+      "expected_micro": "2875300",
+      "supplied_micro": "2875300",
+      "difference_micro": "0",
+      "matches": true,
+      "note": "Original source balance retained; discrepancies require source review."
+    },
+    {
+      "sub_account_id": 1,
+      "month": "2026-08",
+      "opening_micro": "2875300",
+      "movement_micro": "-2425400",
+      "expected_micro": "449900",
+      "supplied_micro": "449900",
+      "difference_micro": "0",
+      "matches": true,
+      "note": "Original source balance retained; discrepancies require source review."
+    },
+    {
+      "sub_account_id": 1,
+      "month": "2026-09",
+      "opening_micro": "449900",
+      "movement_micro": "-80000",
+      "expected_micro": "369900",
+      "supplied_micro": "369900",
+      "difference_micro": "0",
+      "matches": true,
+      "note": "Original source balance retained; discrepancies require source review."
+    },
+    {
+      "sub_account_id": 1,
+      "month": "2026-10",
+      "opening_micro": "369900",
+      "movement_micro": "-140000",
+      "expected_micro": "229900",
+      "supplied_micro": "229900",
+      "difference_micro": "0",
+      "matches": true,
+      "note": "Original source balance retained; discrepancies require source review."
+    },
+    {
+      "sub_account_id": 1,
+      "month": "2026-11",
+      "opening_micro": "229900",
+      "movement_micro": "-109900",
+      "expected_micro": "120000",
+      "supplied_micro": "120000",
+      "difference_micro": "0",
+      "matches": true,
+      "note": "Original source balance retained; discrepancies require source review."
+    },
+    {
+      "sub_account_id": 2,
+      "month": "2026-10",
+      "opening_micro": "36707000",
+      "movement_micro": "269700",
+      "expected_micro": "36976700",
+      "supplied_micro": "36976700",
+      "difference_micro": "0",
+      "matches": true,
+      "note": "Original source balance retained; discrepancies require source review."
+    },
+    {
+      "sub_account_id": 2,
+      "month": "2026-11",
+      "opening_micro": "36976700",
+      "movement_micro": "-31513300",
+      "expected_micro": "5463400",
+      "supplied_micro": "5463400",
+      "difference_micro": "0",
+      "matches": true,
+      "note": "Original source balance retained; discrepancies require source review."
+    },
+    {
+      "sub_account_id": 3,
+      "month": "2025-12",
+      "opening_micro": "22980800",
+      "movement_micro": "-22489000",
+      "expected_micro": "491800",
+      "supplied_micro": "491800",
+      "difference_micro": "0",
+      "matches": true,
+      "note": "Original source balance retained; discrepancies require source review."
+    },
+    {
+      "sub_account_id": 3,
+      "month": "2026-01",
+      "opening_micro": "491800",
+      "movement_micro": "-455800",
+      "expected_micro": "36000",
+      "supplied_micro": "36000",
+      "difference_micro": "0",
+      "matches": true,
+      "note": "Original source balance retained; discrepancies require source review."
+    },
+    {
+      "sub_account_id": 3,
+      "month": "2026-02",
+      "opening_micro": "36000",
+      "movement_micro": "9420900",
+      "expected_micro": "9456900",
+      "supplied_micro": "9456900",
+      "difference_micro": "0",
+      "matches": true,
+      "note": "Original source balance retained; discrepancies require source review."
+    },
+    {
+      "sub_account_id": 3,
+      "month": "2026-03",
+      "opening_micro": "9456900",
+      "movement_micro": "-5101000",
+      "expected_micro": "4355900",
+      "supplied_micro": "4355900",
+      "difference_micro": "0",
+      "matches": true,
+      "note": "Original source balance retained; discrepancies require source review."
+    },
+    {
+      "sub_account_id": 3,
+      "month": "2026-04",
+      "opening_micro": "4355900",
+      "movement_micro": "-1999900",
+      "expected_micro": "2356000",
+      "supplied_micro": "2356000",
+      "difference_micro": "0",
+      "matches": true,
+      "note": "Original source balance retained; discrepancies require source review."
+    },
+    {
+      "sub_account_id": 3,
+      "month": "2026-05",
+      "opening_micro": "2356000",
+      "movement_micro": "-1927900",
+      "expected_micro": "428100",
+      "supplied_micro": "428100",
+      "difference_micro": "0",
+      "matches": true,
+      "note": "Original source balance retained; discrepancies require source review."
+    },
+    {
+      "sub_account_id": 3,
+      "month": "2026-06",
+      "opening_micro": "428100",
+      "movement_micro": "40651200",
+      "expected_micro": "41079300",
+      "supplied_micro": "41079300",
+      "difference_micro": "0",
+      "matches": true,
+      "note": "Original source balance retained; discrepancies require source review."
+    },
+    {
+      "sub_account_id": 3,
+      "month": "2026-07",
+      "opening_micro": "41079300",
+      "movement_micro": "-35029100",
+      "expected_micro": "6050200",
+      "supplied_micro": "6050200",
+      "difference_micro": "0",
+      "matches": true,
+      "note": "Original source balance retained; discrepancies require source review."
+    },
+    {
+      "sub_account_id": 3,
+      "month": "2026-08",
+      "opening_micro": "6050200",
+      "movement_micro": "-5794200",
+      "expected_micro": "256000",
+      "supplied_micro": "256000",
+      "difference_micro": "0",
+      "matches": true,
+      "note": "Original source balance retained; discrepancies require source review."
+    },
+    {
+      "sub_account_id": 3,
+      "month": "2026-09",
+      "opening_micro": "256000",
+      "movement_micro": "29046200",
+      "expected_micro": "29302200",
+      "supplied_micro": "29302200",
+      "difference_micro": "0",
+      "matches": true,
+      "note": "Original source balance retained; discrepancies require source review."
+    },
+    {
+      "sub_account_id": 3,
+      "month": "2026-10",
+      "opening_micro": "29302200",
+      "movement_micro": "-28813400",
+      "expected_micro": "488800",
+      "supplied_micro": "488800",
+      "difference_micro": "0",
+      "matches": true,
+      "note": "Original source balance retained; discrepancies require source review."
+    },
+    {
+      "sub_account_id": 4,
+      "month": "2025-05",
+      "opening_micro": "0",
+      "movement_micro": "0",
+      "expected_micro": "0",
+      "supplied_micro": "0",
+      "difference_micro": "0",
+      "matches": true,
+      "note": "Original source balance retained; discrepancies require source review."
+    },
+    {
+      "sub_account_id": 4,
+      "month": "2025-06",
+      "opening_micro": "0",
+      "movement_micro": "0",
+      "expected_micro": "0",
+      "supplied_micro": "0",
+      "difference_micro": "0",
+      "matches": true,
+      "note": "Original source balance retained; discrepancies require source review."
+    },
+    {
+      "sub_account_id": 4,
+      "month": "2025-07",
+      "opening_micro": "0",
+      "movement_micro": "-200000",
+      "expected_micro": "-200000",
+      "supplied_micro": "0",
+      "difference_micro": "200000",
+      "matches": false,
+      "note": "Original source balance retained; discrepancies require source review."
+    },
+    {
+      "sub_account_id": 4,
+      "month": "2025-08",
+      "opening_micro": "0",
+      "movement_micro": "0",
+      "expected_micro": "0",
+      "supplied_micro": "0",
+      "difference_micro": "0",
+      "matches": true,
+      "note": "Original source balance retained; discrepancies require source review."
+    },
+    {
+      "sub_account_id": 4,
+      "month": "2025-09",
+      "opening_micro": "0",
+      "movement_micro": "-200000",
+      "expected_micro": "-200000",
+      "supplied_micro": "0",
+      "difference_micro": "200000",
+      "matches": false,
+      "note": "Original source balance retained; discrepancies require source review."
+    },
+    {
+      "sub_account_id": 4,
+      "month": "2025-10",
+      "opening_micro": "0",
+      "movement_micro": "0",
+      "expected_micro": "0",
+      "supplied_micro": "0",
+      "difference_micro": "0",
+      "matches": true,
+      "note": "Original source balance retained; discrepancies require source review."
+    },
+    {
+      "sub_account_id": 4,
+      "month": "2025-11",
+      "opening_micro": "0",
+      "movement_micro": "0",
+      "expected_micro": "0",
+      "supplied_micro": "0",
+      "difference_micro": "0",
+      "matches": true,
+      "note": "Original source balance retained; discrepancies require source review."
+    },
+    {
+      "sub_account_id": 4,
+      "month": "2025-12",
+      "opening_micro": "0",
+      "movement_micro": "0",
+      "expected_micro": "0",
+      "supplied_micro": "0",
+      "difference_micro": "0",
+      "matches": true,
+      "note": "Original source balance retained; discrepancies require source review."
+    },
+    {
+      "sub_account_id": 4,
+      "month": "2026-01",
+      "opening_micro": "0",
+      "movement_micro": "52000",
+      "expected_micro": "52000",
+      "supplied_micro": "2000",
+      "difference_micro": "-50000",
+      "matches": false,
+      "note": "Original source balance retained; discrepancies require source review."
+    },
+    {
+      "sub_account_id": 4,
+      "month": "2026-02",
+      "opening_micro": "2000",
+      "movement_micro": "78000",
+      "expected_micro": "80000",
+      "supplied_micro": "80000",
+      "difference_micro": "0",
+      "matches": true,
+      "note": "Original source balance retained; discrepancies require source review."
+    },
+    {
+      "sub_account_id": 4,
+      "month": "2026-03",
+      "opening_micro": "80000",
+      "movement_micro": "-80000",
+      "expected_micro": "0",
+      "supplied_micro": "0",
+      "difference_micro": "0",
+      "matches": true,
+      "note": "Original source balance retained; discrepancies require source review."
+    },
+    {
+      "sub_account_id": 4,
+      "month": "2026-04",
+      "opening_micro": "0",
+      "movement_micro": "32000",
+      "expected_micro": "32000",
+      "supplied_micro": "32000",
+      "difference_micro": "0",
+      "matches": true,
+      "note": "Original source balance retained; discrepancies require source review."
+    },
+    {
+      "sub_account_id": 4,
+      "month": "2026-05",
+      "opening_micro": "32000",
+      "movement_micro": "-32000",
+      "expected_micro": "0",
+      "supplied_micro": "0",
+      "difference_micro": "0",
+      "matches": true,
+      "note": "Original source balance retained; discrepancies require source review."
+    },
+    {
+      "sub_account_id": 4,
+      "month": "2026-06",
+      "opening_micro": "0",
+      "movement_micro": "0",
+      "expected_micro": "0",
+      "supplied_micro": "0",
+      "difference_micro": "0",
+      "matches": true,
+      "note": "Original source balance retained; discrepancies require source review."
+    },
+    {
+      "sub_account_id": 4,
+      "month": "2026-07",
+      "opening_micro": "0",
+      "movement_micro": "0",
+      "expected_micro": "0",
+      "supplied_micro": "0",
+      "difference_micro": "0",
+      "matches": true,
+      "note": "Original source balance retained; discrepancies require source review."
+    },
+    {
+      "sub_account_id": 4,
+      "month": "2026-08",
+      "opening_micro": "0",
+      "movement_micro": "0",
+      "expected_micro": "0",
+      "supplied_micro": "0",
+      "difference_micro": "0",
+      "matches": true,
+      "note": "Original source balance retained; discrepancies require source review."
+    },
+    {
+      "sub_account_id": 4,
+      "month": "2026-09",
+      "opening_micro": "0",
+      "movement_micro": "0",
+      "expected_micro": "0",
+      "supplied_micro": "0",
+      "difference_micro": "0",
+      "matches": true,
+      "note": "Original source balance retained; discrepancies require source review."
+    },
+    {
+      "sub_account_id": 4,
+      "month": "2026-10",
+      "opening_micro": "0",
+      "movement_micro": "72000",
+      "expected_micro": "72000",
+      "supplied_micro": "72000",
+      "difference_micro": "0",
+      "matches": true,
+      "note": "Original source balance retained; discrepancies require source review."
+    },
+    {
+      "sub_account_id": 4,
+      "month": "2026-11",
+      "opening_micro": "72000",
+      "movement_micro": "-38000",
+      "expected_micro": "34000",
+      "supplied_micro": "34000",
+      "difference_micro": "0",
+      "matches": true,
+      "note": "Original source balance retained; discrepancies require source review."
+    },
+    {
+      "sub_account_id": 5,
+      "month": "2025-05",
+      "opening_micro": "802000",
+      "movement_micro": "4002036",
+      "expected_micro": "4804036",
+      "supplied_micro": "912000",
+      "difference_micro": "-3892036",
+      "matches": false,
+      "note": "Original GO+ balances are retained; unprinted debit counterparts can prevent a full rollforward."
+    },
+    {
+      "sub_account_id": 5,
+      "month": "2025-06",
+      "opening_micro": "912000",
+      "movement_micro": "3017979",
+      "expected_micro": "3929979",
+      "supplied_micro": "811500",
+      "difference_micro": "-3118479",
+      "matches": false,
+      "note": "Original GO+ balances are retained; unprinted debit counterparts can prevent a full rollforward."
+    },
+    {
+      "sub_account_id": 5,
+      "month": "2025-07",
+      "opening_micro": "811500",
+      "movement_micro": "4341885",
+      "expected_micro": "5153385",
+      "supplied_micro": "1148900",
+      "difference_micro": "-4004485",
+      "matches": false,
+      "note": "Original GO+ balances are retained; unprinted debit counterparts can prevent a full rollforward."
+    },
+    {
+      "sub_account_id": 5,
+      "month": "2025-08",
+      "opening_micro": "1148900",
+      "movement_micro": "3466613",
+      "expected_micro": "4615513",
+      "supplied_micro": "400500",
+      "difference_micro": "-4215013",
+      "matches": false,
+      "note": "Original GO+ balances are retained; unprinted debit counterparts can prevent a full rollforward."
+    },
+    {
+      "sub_account_id": 5,
+      "month": "2025-09",
+      "opening_micro": "400500",
+      "movement_micro": "5069766",
+      "expected_micro": "5470266",
+      "supplied_micro": "705900",
+      "difference_micro": "-4764366",
+      "matches": false,
+      "note": "Original GO+ balances are retained; unprinted debit counterparts can prevent a full rollforward."
+    },
+    {
+      "sub_account_id": 5,
+      "month": "2025-10",
+      "opening_micro": "705900",
+      "movement_micro": "10854748",
+      "expected_micro": "11560648",
+      "supplied_micro": "1202800",
+      "difference_micro": "-10357848",
+      "matches": false,
+      "note": "Original GO+ balances are retained; unprinted debit counterparts can prevent a full rollforward."
+    },
+    {
+      "sub_account_id": 5,
+      "month": "2025-11",
+      "opening_micro": "1202800",
+      "movement_micro": "31205513",
+      "expected_micro": "32408313",
+      "supplied_micro": "2856500",
+      "difference_micro": "-29551813",
+      "matches": false,
+      "note": "Original GO+ balances are retained; unprinted debit counterparts can prevent a full rollforward."
+    },
+    {
+      "sub_account_id": 5,
+      "month": "2025-12",
+      "opening_micro": "2856500",
+      "movement_micro": "6008642",
+      "expected_micro": "8865142",
+      "supplied_micro": "301400",
+      "difference_micro": "-8563742",
+      "matches": false,
+      "note": "Original GO+ balances are retained; unprinted debit counterparts can prevent a full rollforward."
+    },
+    {
+      "sub_account_id": 5,
+      "month": "2026-01",
+      "opening_micro": "301400",
+      "movement_micro": "9134613",
+      "expected_micro": "9436013",
+      "supplied_micro": "1067500",
+      "difference_micro": "-8368513",
+      "matches": false,
+      "note": "Original GO+ balances are retained; unprinted debit counterparts can prevent a full rollforward."
+    },
+    {
+      "sub_account_id": 5,
+      "month": "2026-02",
+      "opening_micro": "1067500",
+      "movement_micro": "36618532",
+      "expected_micro": "37686032",
+      "supplied_micro": "2379000",
+      "difference_micro": "-35307032",
+      "matches": false,
+      "note": "Original GO+ balances are retained; unprinted debit counterparts can prevent a full rollforward."
+    },
+    {
+      "sub_account_id": 5,
+      "month": "2026-03",
+      "opening_micro": "2379000",
+      "movement_micro": "11770874",
+      "expected_micro": "14149874",
+      "supplied_micro": "1076300",
+      "difference_micro": "-13073574",
+      "matches": false,
+      "note": "Original GO+ balances are retained; unprinted debit counterparts can prevent a full rollforward."
+    },
+    {
+      "sub_account_id": 5,
+      "month": "2026-04",
+      "opening_micro": "1076300",
+      "movement_micro": "4984838",
+      "expected_micro": "6061138",
+      "supplied_micro": "334600",
+      "difference_micro": "-5726538",
+      "matches": false,
+      "note": "Original GO+ balances are retained; unprinted debit counterparts can prevent a full rollforward."
+    },
+    {
+      "sub_account_id": 5,
+      "month": "2026-05",
+      "opening_micro": "334600",
+      "movement_micro": "7728588",
+      "expected_micro": "8063188",
+      "supplied_micro": "427900",
+      "difference_micro": "-7635288",
+      "matches": false,
+      "note": "Original GO+ balances are retained; unprinted debit counterparts can prevent a full rollforward."
+    },
+    {
+      "sub_account_id": 5,
+      "month": "2026-06",
+      "opening_micro": "427900",
+      "movement_micro": "3615793",
+      "expected_micro": "4043693",
+      "supplied_micro": "843900",
+      "difference_micro": "-3199793",
+      "matches": false,
+      "note": "Original GO+ balances are retained; unprinted debit counterparts can prevent a full rollforward."
+    },
+    {
+      "sub_account_id": 5,
+      "month": "2026-07",
+      "opening_micro": "843900",
+      "movement_micro": "3660467",
+      "expected_micro": "4504367",
+      "supplied_micro": "135100",
+      "difference_micro": "-4369267",
+      "matches": false,
+      "note": "Original GO+ balances are retained; unprinted debit counterparts can prevent a full rollforward."
+    },
+    {
+      "sub_account_id": 5,
+      "month": "2026-08",
+      "opening_micro": "135100",
+      "movement_micro": "3000672",
+      "expected_micro": "3135772",
+      "supplied_micro": "79700",
+      "difference_micro": "-3056072",
+      "matches": false,
+      "note": "Original GO+ balances are retained; unprinted debit counterparts can prevent a full rollforward."
+    },
+    {
+      "sub_account_id": 5,
+      "month": "2026-09",
+      "opening_micro": "79700",
+      "movement_micro": "1379807",
+      "expected_micro": "1459507",
+      "supplied_micro": "242600",
+      "difference_micro": "-1216907",
+      "matches": false,
+      "note": "Original GO+ balances are retained; unprinted debit counterparts can prevent a full rollforward."
+    },
+    {
+      "sub_account_id": 5,
+      "month": "2026-10",
+      "opening_micro": "242600",
+      "movement_micro": "2494492",
+      "expected_micro": "2737092",
+      "supplied_micro": "151500",
+      "difference_micro": "-2585592",
+      "matches": false,
+      "note": "Original GO+ balances are retained; unprinted debit counterparts can prevent a full rollforward."
+    },
+    {
+      "sub_account_id": 5,
+      "month": "2026-11",
+      "opening_micro": "151500",
+      "movement_micro": "1649428",
+      "expected_micro": "1800928",
+      "supplied_micro": "210600",
+      "difference_micro": "-1590328",
+      "matches": false,
+      "note": "Original GO+ balances are retained; unprinted debit counterparts can prevent a full rollforward."
+    }
+  ]
+}
