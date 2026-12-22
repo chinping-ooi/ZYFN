@@ -1,4 +1,5 @@
 "use client";
+import { uob_savings_is_likely_statement } from "@/lib/import/parsers/uob_savings";
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
@@ -69,6 +70,9 @@ import {
   type ImportWizardStep,
 } from "@/components/import/import_stepper";
 
+import { detect_fd_bank, parse_fd_statement, type FdImportResult } from "@/lib/import/fixed_deposits";
+import { DataTable } from "@/components/data_table/data_table";
+
 const IMPORTABLE = ACCOUNTS.filter(
   (a): a is typeof a & { account_id: number } => a.account_id != null,
 );
@@ -89,6 +93,7 @@ function suggest_account_from_pdf_text(
   current_ref: string,
   pdf_meta?: PdfDocMeta | null,
 ): string | null {
+  if (uob_savings_is_likely_statement(text)) return "UOB_SAVINGS";
   const meta = extract_pbe_card_meta(text);
   if (meta.suggested_account_ref) return meta.suggested_account_ref;
   const bias = current_ref || IMPORTABLE[0]?.account_ref || "PBE_SAVINGS";
@@ -102,6 +107,7 @@ function suggest_account_from_pdf_text(
   if (parser_id === "mbb_savings") return "MBB_SAVINGS";
   if (parser_id === "pbe_savings") return "PBE_SAVINGS";
   if (parser_id === "hlb_savings") return "HLB";
+  if (parser_id === "uob_savings") return "UOB_SAVINGS";
   return null;
 }
 
@@ -139,6 +145,7 @@ function StatChip({
 }
 
 export function ImportWizard() {
+  const [fd_import, set_fd_import] = useState<FdImportResult | null>(null);
   const [step, set_step] = useState<ImportWizardStep>("start");
   const [account_ref, set_account_ref] = useState("");
   const [file, set_file] = useState<File | null>(null);
@@ -204,11 +211,12 @@ export function ImportWizard() {
     (step === "map" || step === "preview" || step === "done");
 
   const counts = useMemo(() => {
+    if (fd_import) return { new_count: fd_import.rows.length, dup: 0, review: 0 };
     const new_count = rows.filter((r) => r.status === "new").length;
     const dup = rows.filter((r) => r.status === "duplicate").length;
     const review = rows.filter((r) => r.status === "needs_review").length;
     return { new_count, dup, review };
-  }, [rows]);
+  }, [rows, fd_import]);
 
   const account_summaries = useMemo(() => {
     if (!multi_account || parsed_accounts.length === 0) return [];
@@ -246,6 +254,13 @@ export function ImportWizard() {
         return;
       }
       auto_parse_key_ref.current = null;
+      set_fd_import(null);
+      set_account_ref("");
+      set_step("start");
+      set_rows([]);
+      set_result(null);
+      set_multi_account(false);
+      set_parsed_accounts([]);
       set_account_select_override(false);
       set_detected_upload_accounts([]);
       set_file(f);
@@ -275,10 +290,29 @@ export function ImportWizard() {
           set_pdf_text_cache(text);
           set_pdf_meta_cache(meta);
           set_ocr_pages(ocr);
+          const fd_bank = detect_fd_bank(text);
+          if (fd_bank) {
+            const parsed_fd = parse_fd_statement(text, fd_bank);
+            set_fd_import(parsed_fd);
+            set_account_ref(fd_bank === 'HLB' ? 'HLB' : fd_bank + '_SAVINGS');
+            set_parser_id(null);
+            set_mapping_skipped(true);
+            set_parse_warning('Statement date ' + parsed_fd.status_date + '. FD lifecycle status will remain Unknown until confirmed.');
+            set_step('preview');
+            return;
+          }
           const detection_corpus = statement_detection_corpus(text, meta);
           let detected_account_count = 0;
           const mbb = parse_mbb_card_statement(text);
-          if (mbb.accounts.length > 0) {
+          if (uob_savings_is_likely_statement(text)) {
+            const entry = IMPORTABLE.find(item => item.account_ref === 'UOB_SAVINGS');
+            if (!entry) throw new Error('UOB account configuration is missing.');
+            set_multi_account(false);
+            set_parsed_accounts([]);
+            set_detected_upload_accounts([{ account_id: entry.account_id, account_ref: entry.account_ref, account_label: entry.account_label }]);
+            set_account_ref(entry.account_ref);
+            detected_account_count = 1;
+          } else if (mbb.accounts.length > 0) {
             set_multi_account(true);
             set_parsed_accounts(mbb.accounts);
             set_detected_upload_accounts(mbb.accounts);
@@ -368,6 +402,7 @@ export function ImportWizard() {
             set_error(err.message);
             return;
           }
+          set_error(err instanceof Error ? err.message : "PDF extraction failed");
           set_upload_detection_warning(
             pdf_upload_detection_warning("", {
               detected_account_count: 0,
@@ -545,7 +580,7 @@ export function ImportWizard() {
   ]);
 
   useEffect(() => {
-    if (step !== "start") return;
+    if (step !== "start" || fd_import || error) return;
     if (!file || !source_kind) return;
     if (!multi_account && (account_id == null || !account_ref)) return;
     if (upload_locked) return;
@@ -554,6 +589,8 @@ export function ImportWizard() {
     auto_parse_key_ref.current = key;
     void parse_file();
   }, [
+    fd_import,
+    error,
     step,
     file,
     account_id,
@@ -599,6 +636,17 @@ export function ImportWizard() {
     set_busy(true);
     set_error(null);
     try {
+      if (fd_import) {
+        const response = await fetch('/api/import/fixed-deposits', {
+          method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(fd_import),
+        });
+        const body = await response.json();
+        if (!response.ok) throw new Error(body.error || 'FD import failed');
+        set_result({ inserted: body.inserted, skipped_duplicates: body.skipped, batch_id: null });
+        set_done_by_account([]);
+        set_step('done');
+        return;
+      }
       const to_payload = (subset: NormalizedImportRow[]) =>
         subset
           .filter((row) => row.status === "new")
@@ -692,9 +740,10 @@ export function ImportWizard() {
     } finally {
       set_busy(false);
     }
-  }, [account, file, source_kind, rows, account_ref, multi_account]);
+  }, [account, file, source_kind, rows, account_ref, multi_account, fd_import]);
 
   const reset_wizard = () => {
+    set_fd_import(null);
     set_step("start");
     set_file(null);
     set_pdf_text_cache(null);
@@ -720,6 +769,7 @@ export function ImportWizard() {
   };
 
   const clear_file = useCallback(() => {
+    set_fd_import(null);
     auto_parse_key_ref.current = null;
     set_file(null);
     set_source_kind(null);
@@ -760,7 +810,7 @@ export function ImportWizard() {
             <div className="flex flex-wrap items-center justify-between gap-3">
               <div className="min-w-0">
                 <h2 className="text-sm font-semibold text-zyfn-navy">
-                  Review transactions
+                  {fd_import ? "Review fixed deposits" : "Review transactions"}
                 </h2>
                 <div className="mt-1.5 flex flex-wrap gap-1.5">
                   {multi_account && account_summaries.length > 0 ? (
@@ -831,7 +881,7 @@ export function ImportWizard() {
                     ? "Saving…"
                     : counts.new_count === 0
                       ? "Nothing to save"
-                      : `Save ${counts.new_count} transactions`}
+                      : `Save ${counts.new_count} ${fd_import ? "fixed deposits" : "transactions"}`}
                 </button>
               </div>
             </div>
@@ -840,13 +890,23 @@ export function ImportWizard() {
                 {parse_warning}
               </p>
             ) : null}
-            {rows.length === 0 && !parse_warning ? (
+            {!fd_import && rows.length === 0 && !parse_warning ? (
               <p className="mt-2 text-[13px] text-zyfn-muted">
                 No rows to import. Go back and try another file or account.
               </p>
             ) : null}
           </section>
-          {show_preview_table ? (
+          {fd_import ? (
+            <AccountTableCard title="Parsed rows">
+              <DataTable label="FD import preview" scope={'fd-import-' + fd_import.bank} rows={fd_import.rows} date_key="start_date" inset={false} columns={[
+                { key: 'receipt_no', label: 'Reference' },
+                { key: 'start_date', label: 'Placement date', type: 'date' },
+                { key: 'maturity_date', label: 'Maturity date', type: 'date' },
+                { key: 'principal', label: 'Principal (RM)' },
+                { key: 'rate', label: 'Rate p.a.', type: 'percent' },
+              ]} />
+            </AccountTableCard>
+          ) : show_preview_table ? (
             <AccountTableCard title="Parsed rows">
               <TransactionDataTable
                 label="Import preview"
@@ -1183,7 +1243,7 @@ export function ImportWizard() {
             </>
           ) : (
             <p className="text-[15px] font-medium text-zyfn-navy">
-              Saved {result.inserted} transaction
+              Saved {result.inserted} {fd_import ? "fixed deposit" : "transaction"}
               {result.inserted === 1 ? "" : "s"} to {account?.account_label}
             </p>
           )}
@@ -1216,7 +1276,7 @@ export function ImportWizard() {
                 })
               : account ? (
                   <Link
-                    href={account_path(account)}
+                    href={fd_import ? "/fixed-deposits" : account_path(account)}
                     className="rounded-[3px] border border-zyfn-navy bg-zyfn-navy px-4 py-2 text-[13px] font-medium text-white"
                   >
                     View account
@@ -1252,7 +1312,7 @@ export function ImportWizard() {
               id="import-confirm-title"
               className="text-sm font-semibold text-zyfn-navy"
             >
-              Save transactions?
+              {fd_import ? "Save fixed deposits?" : "Save transactions?"}
             </h2>
             {multi_account && account_summaries.length > 0 ? (
               <ul className="mt-2 space-y-1.5 text-[13px] text-slate-700">
@@ -1269,7 +1329,7 @@ export function ImportWizard() {
               </ul>
             ) : (
               <p className="mt-2 text-[13px] text-slate-700">
-                Add {counts.new_count} transaction
+                Add {counts.new_count} {fd_import ? "fixed deposit" : "transaction"}
                 {counts.new_count === 1 ? "" : "s"} to {account?.account_label}?
                 Existing records will not be changed.
               </p>

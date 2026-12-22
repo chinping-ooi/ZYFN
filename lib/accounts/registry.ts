@@ -5,6 +5,7 @@ import type {
 } from "@/lib/accounts/types";
 
 export const ACCOUNTS: AccountRegistryEntry[] = [
+  {slug:'uob',route_prefix:'transactions',nav_group:'Bank Savings',title:'UOB',account_ref:'UOB_SAVINGS',account_label:'UOB ONE Account',account_id:10,kind:'bank'},
   {
     slug: "pbe",
     route_prefix: "transactions",

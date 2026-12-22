@@ -1,7 +1,7 @@
 /**
  * Prints inflows for a dashboard month and whether is_cash_flow_excluded applies.
  * Usage: npx tsx scripts/audit_dashboard_month.mjs [YYYY-MM]
- * Requires .env.local Supabase publishable credentials.
+ * Requires .env with server-only Supabase database credentials.
  */
 import { load_dashboard } from "../lib/dashboard/load_dashboard.ts";
 import { audit_month_income } from "../lib/dashboard/month_income_audit.ts";

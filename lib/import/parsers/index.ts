@@ -1,3 +1,4 @@
+import { uob_savings_parser } from "./uob_savings";
 import {
   hlb_parser,
   maybank_parser,
@@ -36,6 +37,7 @@ import type { ImportParsedAccount } from "@/lib/import/types";
 import type { StatementParser } from "@/lib/import/parsers/types";
 
 const PARSERS: StatementParser[] = [
+  uob_savings_parser,
   tng_wallet_parser,
   tng_text_parser,
   hlb_savings_parser,

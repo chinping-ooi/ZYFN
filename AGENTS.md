@@ -128,3 +128,9 @@ This version has breaking changes — APIs, conventions, and file structure may 
 This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
 
 <!-- END:nextjs-agent-rules -->
+
+- FD PDF import now has separate HLB/MBB/PBE register parsers and the existing statement-upload/preview/confirm flow. Apply `sql/zyfn_import_fixed_deposits.sql` for atomic register inserts, exact duplicate skips, and conflict rejection. New lifecycle status is unknown. Register snapshots do not create placement, withdrawal, or interest ledger transactions. Supplied sample PDFs verified with PDF.js text extraction; scanned-image OCR accuracy remains unverified.
+
+- FD processing must use the existing statement upload UI with automatic bank/type detection. Do not add separate FD upload controls or a dedicated FD upload panel.
+
+- UOB ONE savings uses account/sub-account ID 10 and ref UOB_SAVINGS, seeded by sql/zyfn_add_uob_account.sql. Dedicated UOB parser is in the existing PDF upload pipeline. Supplied November 2024 statement verified with PDF.js; direction requires reconciliation to printed balances.
